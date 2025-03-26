@@ -74,6 +74,34 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-posts_2025 .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-project','listing-execute','listing-bibliography','listing-csl','listing-language','listing-pagetitle','listing-description-meta','listing-author-meta','listing-website','listing-format','listing-date-format','listing-title-block-banner','listing-toc','listing-toc-title','listing-toc-location','listing-freeze','listing-title','listing-description','listing-author','listing-date','listing-categories','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-execute","listing-bibliography","listing-csl","listing-language","listing-pagetitle","listing-description-meta","listing-author-meta","listing-website","listing-format","listing-date-format","listing-title-block-banner","listing-toc","listing-toc-title","listing-toc-location","listing-freeze","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-posts_2025'] = new List('listing-posts_2025', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
     const listingTargetEl = window.document.querySelector('#listing-posts_2024 .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
@@ -239,11 +267,12 @@ window.Quarto = {
     <h2 id="toc-title">Year</h2>
    
   <ul>
-  <li><a href="#section" id="toc-section" class="nav-link active" data-scroll-target="#section">2024</a></li>
-  <li><a href="#section-1" id="toc-section-1" class="nav-link" data-scroll-target="#section-1">2023</a></li>
+  <li><a href="#section" id="toc-section" class="nav-link active" data-scroll-target="#section">2025</a></li>
+  <li><a href="#section-1" id="toc-section-1" class="nav-link" data-scroll-target="#section-1">2024</a></li>
+  <li><a href="#section-2" id="toc-section-2" class="nav-link" data-scroll-target="#section-2">2023</a></li>
   </ul>
 </nav>
-    <h5 class="quarto-listing-category-title">Kategori</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">Semua <span class="quarto-category-count">(6)</span></div><div class="category" data-category="biodiversity">biodiversity <span class="quarto-category-count">(2)</span></div><div class="category" data-category="citizen science">citizen science <span class="quarto-category-count">(1)</span></div><div class="category" data-category="conservation">conservation <span class="quarto-category-count">(2)</span></div><div class="category" data-category="data science">data science <span class="quarto-category-count">(2)</span></div><div class="category" data-category="data-viz">data-viz <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ecology">ecology <span class="quarto-category-count">(5)</span></div><div class="category" data-category="extinction">extinction <span class="quarto-category-count">(1)</span></div><div class="category" data-category="gis">gis <span class="quarto-category-count">(1)</span></div><div class="category" data-category="leaflet">leaflet <span class="quarto-category-count">(1)</span></div><div class="category" data-category="natural history">natural history <span class="quarto-category-count">(1)</span></div><div class="category" data-category="r">r <span class="quarto-category-count">(3)</span></div><div class="category" data-category="statistics">statistics <span class="quarto-category-count">(1)</span></div><div class="category" data-category="strava">strava <span class="quarto-category-count">(1)</span></div><div class="category" data-category="tutorial">tutorial <span class="quarto-category-count">(1)</span></div><div class="category" data-category="wildlife biology">wildlife biology <span class="quarto-category-count">(1)</span></div><div class="category" data-category="wildlife research">wildlife research <span class="quarto-category-count">(1)</span></div><div class="category" data-category="zoology">zoology <span class="quarto-category-count">(1)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Kategori</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">Semua <span class="quarto-category-count">(7)</span></div><div class="category" data-category="biodiversity">biodiversity <span class="quarto-category-count">(3)</span></div><div class="category" data-category="citizen science">citizen science <span class="quarto-category-count">(1)</span></div><div class="category" data-category="conservation">conservation <span class="quarto-category-count">(3)</span></div><div class="category" data-category="data science">data science <span class="quarto-category-count">(2)</span></div><div class="category" data-category="data-viz">data-viz <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ecology">ecology <span class="quarto-category-count">(6)</span></div><div class="category" data-category="extinction">extinction <span class="quarto-category-count">(1)</span></div><div class="category" data-category="gis">gis <span class="quarto-category-count">(1)</span></div><div class="category" data-category="leaflet">leaflet <span class="quarto-category-count">(1)</span></div><div class="category" data-category="natural history">natural history <span class="quarto-category-count">(1)</span></div><div class="category" data-category="nature connection">nature connection <span class="quarto-category-count">(1)</span></div><div class="category" data-category="r">r <span class="quarto-category-count">(3)</span></div><div class="category" data-category="statistics">statistics <span class="quarto-category-count">(1)</span></div><div class="category" data-category="strava">strava <span class="quarto-category-count">(1)</span></div><div class="category" data-category="tutorial">tutorial <span class="quarto-category-count">(1)</span></div><div class="category" data-category="wildlife biology">wildlife biology <span class="quarto-category-count">(1)</span></div><div class="category" data-category="wildlife research">wildlife research <span class="quarto-category-count">(1)</span></div><div class="category" data-category="zoology">zoology <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
 <main class="content quarto-banner-title-block column-page-left" id="quarto-document-content">
 
@@ -252,7 +281,53 @@ window.Quarto = {
 
 
 <section id="section" class="level2">
-<h2 class="anchored" data-anchor-id="section">2024</h2>
+<h2 class="anchored" data-anchor-id="section">2025</h2>
+<div id="listing-posts_2025" class="quarto-listing quarto-listing-container-custom">
+<div class="list blog">
+    
+    <div class="blog-entry" data-index="0" data-categories="biodiversity,nature connection,conservation,ecology" data-listing-date-sort="1804006800000" data-listing-file-modified-sort="1743013905071" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="727">
+        <div class="metadata">          
+            <p class="date listing-date">March 3, 2027</p>
+        </div>
+        <div class="body">
+            <p class="title listing-title"><a href="../blog/2025/03/27/kembali-ke-lapang/index.html">Ketika Sepatu Bot Digantikan Keyboard</a></p>
+
+            
+            <div class="post-categories listing-categories">
+                
+                <div class="post-category listing-category" onclick="window.quartoListingCategory('biodiversity'); return false;">
+                    biodiversity
+                </div>
+                
+                <div class="post-category listing-category" onclick="window.quartoListingCategory('nature connection'); return false;">
+                    nature connection
+                </div>
+                
+                <div class="post-category listing-category" onclick="window.quartoListingCategory('conservation'); return false;">
+                    conservation
+                </div>
+                
+                <div class="post-category listing-category" onclick="window.quartoListingCategory('ecology'); return false;">
+                    ecology
+                </div>
+                
+            </div>
+            
+
+            <p class="description listing-description">Mengapa Ahli Ekologi Perlu Kembali ke Lapangan</p>
+            
+        </div>
+        
+    </div>
+    
+</div>
+<div class="listing-no-matching d-none">
+Tidak ada yang cocok
+</div>
+</div>
+</section>
+<section id="section-1" class="level2">
+<h2 class="anchored" data-anchor-id="section-1">2024</h2>
 <div id="listing-posts_2024" class="quarto-listing quarto-listing-container-custom">
 <div class="list blog">
     
@@ -371,8 +446,8 @@ Tidak ada yang cocok
 </div>
 </div>
 </section>
-<section id="section-1" class="level2">
-<h2 class="anchored" data-anchor-id="section-1">2023</h2>
+<section id="section-2" class="level2">
+<h2 class="anchored" data-anchor-id="section-2">2023</h2>
 <div id="listing-posts_2023" class="quarto-listing quarto-listing-container-custom">
 <div class="list blog">
     

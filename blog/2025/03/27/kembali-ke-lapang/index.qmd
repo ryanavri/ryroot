@@ -1,0 +1,51 @@
+---
+title: "Ketika Sepatu Bot Digantikan Keyboard"
+description: "Mengapa Ahli Ekologi Perlu Kembali ke Lapangan"
+author:
+  - name: Ryan Avriandy
+date: "2025-27-03"
+categories:
+  - biodiversity
+  - nature connection
+  - conservation
+  - ecology
+bibliography: references.bib
+---
+
+## Ketika Ahli Ekologi Tak Lagi Menyatu dengan Alam
+
+Di pagi hari yang sejuk dan tenang, dulu para mahasiswa dan praktisi ekologi akan bangun bersama matahari, membawa buku catatan untuk melacak jejak hewan, menempelkan daun ke dalam jurnal, mengoleksi feses satwa liar untuk dianalisis, mendengarkan kicauan burung untuk identifikasi spesies, atau mengamati kehidupan liar yang berlangsung di hutan, rawa, atau padang rumput. Tapi hari ini, semakin banyak mahasiswa dan praktisi ekologi tanpa pernah menghabiskan waktu yang berarti di alam bebas.
+
+Dalam artikel terbaru yang diterbitkan di *Trends in Ecology & Evolution*, @soga2025 membahas kenyataan mengkhawatirkan dari apa yang mereka sebut sebagai "kepunahan pengalaman" (*extinction of experience*) di kalangan ahli ekologi sendiri. Istilah *extinction of experience* awalnya digunakan untuk menggambarkan keterputusan masyarakat umum dari alam, namun kini bahkan mereka yang dilatih untuk memahami dan melindungi dunia alam pun semakin kehilangan kontak langsung dengan lingkungan alami tempat mereka bekerja.
+
+### Dari Jejak di Hutan ke Layar Komputer
+
+Pergeseran ini disebabkan oleh beberapa faktor, seperti: keterbatasan dana untuk penelitian lapangan, tekanan untuk cepat menerbitkan, dan munculnya teknologi yang menjanjikan pengumpulan data yang lebih cepat. Kamera jebak, citra satelit, drone, eDNA dll. Semua teknologi baru ini memungkinkan para ahli ekologi untuk mengamati alam dari kejauhan, mengumpulkan data tanpa perlu menjejakkan kaki ke hutan. Tapi justru di sinilah persoalannya muncul: ketika interaksi langsung dengan alam digantikan oleh layar komputer, kita mulai memasuki era baru, di mana pemahaman kita tentang alam menjadi terdistorsi oleh jarak.
+
+Teknologi ini memang efisien, tetapi ada biayanya. Seperti yang dicatat @soga2025, kerja lapangan bukan hanya soal mengumpulkan data, tapi juga tentang membangkitkan rasa ingin tahu, menginspirasi pertanyaan, dan membangun literasi ekologi. Pengalaman langsung di lapangan adalah tempat asal banyak gagasan ekologi yang hebat. Ketika peneliti ticdak lagi menginjak tanah yang mereka pelajari, mereka berisiko kehilangan nuansa, tekstur, dan kompleksitas ekosistem yang hanya bisa diperoleh melalui keterlibatan langsung.
+
+Penurunan kerja lapangan ini bukan hal baru. Studi oleh @ríos-saldaña2018 menunjukkan bahwa studi berbasis lapangan dalam ilmu konservasi terus menurun, digantikan oleh pemodelan dan meta-analisis. Meskipun metode ini penting, ketergantungan yang berlebihan dapat mempersempit cakupan pertanyaan dan menjauhkan sains dari realitas keanekaragaman hayati yang sesungguhnya.
+
+### Dampak Diam-diam dari Keterputusan
+
+Konsekuensinya lebih dari sekadar keterbatasan ilmiah. Ketika mahasiswa dan praktisi ekologi tidak dilatih di lapangan, mereka kehilangan kesempatan untuk mengembangkan keterampilan observasi penting, seperti mengenali jejak hewan, mengidentifikasi spesies tumbuhan, atau menafsirkan perubahan ekosistem yang hanya dapat diamati langsung. Ini penting, bukan hanya untuk penelitian, tapi juga untuk pengelolaan, restorasi, dan kebijakan.
+
+Yang lebih mengkhawatirkan, @soga2025 memperingatkan tentang efek umpan balik: semakin sedikit mahasiswa dan praktisi yang terpapar kerja lapangan, maka semakin sedikit mentor yang terlatih di lapangan, semakin sedikit program yang berinvestasi dalam pendidikan di alam, dan akhirnya semakin sedikit ahli ekologi yang mampu terlibat dalam konteks nyata tempat konservasi berlangsung.
+
+![Penyebab dan konsekuensi dari menurunnya penelitian dan pendidikan ekologi berbasis kerja lapangan. Sumber: [@soga2025]](loop.png){fig-align="center"}
+
+Kepunahan pengalaman bukan hanya tentang hilangnya pengetahuan. Ini tentang hilangnya hubungan manusia dengan lanskap, spesies, dan komunitas. Tanpa hubungan ini, pekerjaan kita berisiko menjadi terlepas dari kenyataan, terlalu teknokratis, dan kurang menggugah bagi masyarakat.
+
+### Menemukan Kembali Alam Liar
+
+Tapi masih ada harapan. Para penulis tidak menyerukan kembali ke masa lalu yang romantis atau menolak teknologi. Sebaliknya, mereka mendorong keseimbangan baru: mengintegrasikan pembelajaran berbasis lapangan dengan teknologi baru, membayangkan kembali pendidikan ekologi yang canggih secara teknologi sekaligus berakar pada pengalaman nyata di lapang.
+
+Ini sejalan dengan seruan dari ilmuwan lain. @tewksbury2014 menekankan pentingnya pengetahuan tentang alam dalam pendidikan sains, mencatat bahwa penurunan perhatian terhadapnya membawa dampak nyata terhadap pemahaman dan kepedulian kita terhadap alam. Begitu pula, @miller2020 menyatakan bahwa kerja lapangan tetap penting dalam ekologi lanskap, karena ia menghubungkan model-model abstrak dengan dunia nyata yang hidup dan bernapas.
+
+Ada juga dimensi keadilan yang perlu dipertimbangkan. Dengan dukungan yang tepat, kerja lapangan dapat dibuat lebih inklusif bagi perempuan, penyandang disabilitas, dan kelompok yang kurang terwakili. Pengalaman lapangan bisa membangun komunitas, menghubungkan praktisi dengan pengetahuan lokal, dan menantang dominasi [*helicopter science*](https://theconversation.com/riset-gaya-helikopter-siapa-yang-untung-dari-riset-internasional-di-indonesia-102166) dengan memberdayakan peneliti untuk bekerja di wilayah mereka sendiri.
+
+### Apa yang Akan Hilang (dan Bisa Kita Dapatkan)
+
+Ketika krisis iklim dan keanekaragaman hayati semakin parah, kita butuh semua alat yang kita miliki. Pemodelan, sensor, satelit, dan AI akan berperan penting dalam kemajuan ilmu ekologi. Tapi begitu juga dengan sepatu penuh lumpur, gigitan nyamuk, dan jam-jam panjang mengamati dan mendengarkan suara-suara satwa di alam. Karena pada akhirnya, ekologi adalah ilmu tentang hubungan manusia dengan alam sekitarnya.
+
+Jika kita ingin menginspirasi generasi berikutnya untuk peduli, melindungi, dan memulihkan alam, kita perlu membuat mereka jatuh cinta pada alam liar. Dan cinta dimulai dari pengalaman.
