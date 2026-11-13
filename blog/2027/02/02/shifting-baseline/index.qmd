@@ -1,0 +1,62 @@
+---
+title: "Kunang-Kunang yang Hilang"
+description: "Mengenal *shifting baseline syndrome*, ketika setiap generasi menganggap alam yang rusak sebagai hal yang normal"
+author:
+  - name: Ryan Avriandy
+date: "2027-02-02"
+draft: true
+categories:
+  - conservation
+  - ecology
+  - nature connection
+  - psychology
+bibliography: references.bib
+---
+
+<!-- Saran: tambahkan foto atau ilustrasi di sini, lengkap dengan kredit © -->
+
+Coba tanyakan kepada orang tua atau kakek-nenekmu: kapan terakhir kali mereka melihat kunang-kunang beterbangan di halaman rumah? Mungkin mereka akan bercerita tentang malam-malam di masa kecil, ketika sawah dan pekarangan dipenuhi titik-titik cahaya yang berkedip. Lalu tanyakan kepada dirimu sendiri: kapan terakhir kali kamu melihatnya?
+
+Bagi banyak anak yang tumbuh di kota hari ini, kunang-kunang mungkin hanya ada di buku cerita. Dan yang lebih mengkhawatirkan, mereka tidak merasa kehilangan apa pun, karena memang tidak pernah tahu bahwa kunang-kunang pernah ada di sana.
+
+Fenomena inilah yang disebut dengan *shifting baseline syndrome*.
+
+# Dari cerita nelayan
+
+Istilah ini pertama kali diperkenalkan oleh ahli perikanan Daniel Pauly pada tahun 1995 [@pauly1995]. Pauly mengamati bahwa setiap generasi ilmuwan perikanan menggunakan kondisi stok ikan pada awal karier mereka sebagai patokan (*baseline*) "normal". Ketika stok ikan terus menurun, generasi berikutnya menggunakan kondisi yang sudah menurun itu sebagai patokan baru. Akibatnya, penurunan jangka panjang yang sebenarnya sangat drastis menjadi tidak terlihat.
+
+Bayangkan seorang nelayan muda yang hari ini senang menangkap ikan seukuran telapak tangan, tanpa tahu bahwa kakeknya dulu biasa menangkap ikan sebesar lengan di tempat yang sama. Bagi sang cucu, itu adalah "panen yang bagus".
+
+# *Generational amnesia*
+
+@soga2018 kemudian merangkum bahwa fenomena ini terjadi dalam dua bentuk:
+
+1.  ***Generational amnesia***; Pengetahuan tentang kondisi alam di masa lalu tidak diwariskan dari satu generasi ke generasi berikutnya. Setiap generasi "memulai dari nol" dengan kondisi yang mereka lihat saat ini.
+2.  ***Personal amnesia***; Bahkan dalam satu masa hidup, seseorang bisa lupa bagaimana kondisi alam di masa kecilnya, dan menganggap kondisi saat ini sebagai hal yang selalu begitu adanya.
+
+Konsekuensinya serius. Ketika patokan kita terus bergeser, kita menjadi semakin toleran terhadap kerusakan lingkungan. Target restorasi yang kita tetapkan pun menjadi semakin rendah, karena kita tidak tahu seperti apa kondisi alam yang "utuh" itu sebenarnya.
+
+# Contoh di sekitar kita
+
+Kita tidak perlu jauh-jauh mencari contohnya di Indonesia:
+
+-   **Harimau jawa**; Seperti yang pernah saya bahas di tulisan tentang [spesies Lazarus](../../../../2024/04/16/lazarusspecies/index.qmd), generasi kita tumbuh di Pulau Jawa tanpa harimau. Bagi kebanyakan orang, hutan Jawa tanpa harimau adalah hal yang normal.
+-   **Sungai di kota**; Banyak sungai di kota-kota besar kita yang kini keruh dan penuh sampah. Padahal, generasi sebelumnya mungkin masih ingat bermain dan memancing di sungai yang sama.
+-   **Burung di pekarangan**; Suara burung yang dulu ramai di pagi hari kini mungkin hanya menyisakan burung gereja dan burung kutilang, sementara banyak jenis lainnya menghilang karena perburuan untuk dipelihara di dalam sangkar.
+
+Fenomena ini sangat terkait dengan apa yang saya bahas di tulisan [Ketika Sepatu Bot Digantikan Keyboard](../../../../2025/03/27/kembali-ke-lapang/index.qmd), tentang kepunahan pengalaman (*extinction of experience*). Semakin jarang kita berinteraksi langsung dengan alam, semakin mudah patokan kita bergeser tanpa kita sadari.
+
+# Bagaimana melawannya?
+
+Kabar baiknya, *shifting baseline syndrome* bisa dilawan. Beberapa caranya antara lain:
+
+1.  **Mendokumentasikan alam hari ini**; Setiap foto, catatan pengamatan, atau unggahan di platform sains warga akan menjadi data berharga bagi generasi mendatang untuk mengetahui seperti apa alam di masa kita.
+2.  **Menggali data dan cerita masa lalu**; Spesimen museum, catatan sejarah, foto lama, hingga cerita dari orang-orang tua bisa membantu kita merekonstruksi kondisi alam di masa lalu.
+3.  **Berbicara lintas generasi**; Tanyakan kepada orang-orang yang lebih tua tentang alam di masa kecil mereka. Cerita-cerita tersebut adalah "data" yang tidak tercatat di jurnal mana pun.
+4.  **Mengajak anak-anak ke alam**; Pengalaman langsung di alam sejak kecil membentuk patokan yang lebih kaya tentang seperti apa alam yang sehat.
+
+# Penutup
+
+Bahaya terbesar dari *shifting baseline syndrome* adalah ia bekerja dalam diam. Tidak ada yang merasa kehilangan, karena tidak ada yang ingat apa yang pernah ada.
+
+Jadi, malam ini, coba tanyakan kepada orang tuamu tentang kunang-kunang, atau tentang burung, sungai dan hutan di masa kecil mereka. Siapa tahu, dari cerita-cerita tersebut, kamu akan menemukan patokan yang hilang, dan alasan baru untuk menjaga alam yang tersisa.

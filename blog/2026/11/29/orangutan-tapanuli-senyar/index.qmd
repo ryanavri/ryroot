@@ -1,0 +1,67 @@
+---
+title: "Empat Hari Hujan, Tujuh Persen Populasi"
+description: "Siklon Senyar dan pelajaran pahit dari orangutan tapanuli tentang hubungan iklim dan kepunahan"
+author:
+  - name: Ryan Avriandy
+date: "2026-11-29"
+draft: true
+categories:
+  - biodiversity
+  - conservation
+  - climate
+  - primates
+bibliography: references.bib
+---
+
+<!-- Saran: tambahkan foto orangutan tapanuli (Pongo tapanuliensis) atau citra satelit bekas longsor di Batang Toru, lengkap dengan kredit © -->
+
+Bayangkan sebuah kota kecil berpenduduk 800 orang. Lalu dalam empat hari, hujan deras turun tanpa henti, bukit-bukit longsor, dan sekitar 58 warganya hilang. Itu kira-kira 7% dari seluruh penduduk kota. Di koran nasional, tragedi seperti itu akan jadi berita utama berminggu-minggu.
+
+Sekarang ganti "kota kecil" dengan "seluruh spesies". Inilah yang terjadi pada orangutan tapanuli (*Pongo tapanuliensis*) di hutan Batang Toru, Sumatra Utara, ketika Siklon Senyar menerjang pada akhir November 2025, tepat setahun yang lalu.
+
+# Kera besar paling langka
+
+Orangutan tapanuli baru dideskripsikan sebagai spesies tersendiri pada tahun 2017 [@nater2017]. Ia sekaligus menjadi kera besar dengan populasi paling kecil di dunia, kurang dari 800 individu, yang semuanya hidup di satu bentang hutan pegunungan di Batang Toru. Bandingkan dengan orangutan sumatera atau kalimantan yang tersebar di wilayah yang jauh lebih luas.
+
+Dalam biologi konservasi, kondisi seperti ini punya sebutan sendiri: spesies dengan "semua telur dalam satu keranjang". Satu kejadian besar di satu lokasi, entah kebakaran, wabah penyakit, atau bencana alam, bisa langsung berdampak pada sebagian besar populasi dunia. Dan itulah yang terjadi.
+
+# Membaca bekas luka dari langit
+
+Pada Juni 2026, @meijaard2026 menerbitkan studi di jurnal *Current Biology* yang mencoba menghitung dampak Siklon Senyar terhadap orangutan tapanuli. Bagaimana caranya menghitung satwa yang hilang di hutan pegunungan yang sulit dijangkau? Jawabannya: dari langit.
+
+Tim peneliti menganalisis citra satelit, termasuk Sentinel-2, dan memetakan **lebih dari 50.000 bekas longsor** di lanskap tersebut. Sekitar **8.300 hektar** hutan di blok barat Batang Toru tersapu. Dengan menumpangkan peta longsor ini dengan perkiraan kepadatan orangutan, mereka memperkirakan sekitar **58 orangutan** mati langsung tertimbun longsor ([Mongabay, Juni 2026](https://news.mongabay.com/2026/06/climate-fueled-landslides-killed-an-estimated-58-tapanuli-orangutans-study-finds/)).
+
+Angka itu setara dengan sekitar 7% dari seluruh populasi spesies, atau sekitar 11% dari orangutan di blok barat. Dan ini kemungkinan masih perkiraan yang konservatif, karena belum memperhitungkan individu yang mati akibat runtuhnya tajuk di luar area yang terpetakan, kelaparan karena pohon pakan hilang, atau luka-luka.
+
+<!-- CEK: angka di atas berasal dari ringkasan berita; cocokkan dengan abstrak dan hasil di artikel asli -->
+
+# *Climate change made it worse*
+
+Bagian yang paling membuat saya merinding adalah analisis atribusi iklim dalam studi tersebut. Para peneliti, termasuk Friederike Otto yang dikenal lewat kajian atribusi cuaca ekstrem, memperkirakan bahwa pemanasan global akibat ulah manusia meningkatkan intensitas curah hujan siklon tersebut sebesar **9 hingga 50%**.
+
+Selama ini, kita sering membicarakan perubahan iklim sebagai ancaman yang bekerja pelan: pergeseran rentang sebaran, perubahan musim berbuah, atau naiknya muka air laut. Kasus orangutan tapanuli menunjukkan sisi lain yang lebih brutal. Perubahan iklim juga bekerja melalui kejadian ekstrem yang tiba-tiba, dan bagi spesies dengan populasi sangat kecil, satu kejadian saja sudah cukup untuk mendorongnya lebih dekat ke jurang kepunahan.
+
+Seperti yang dikatakan Otto, kasus ini menunjukkan betapa eratnya krisis iklim dan hilangnya keanekaragaman hayati. Dua krisis yang selama ini dibahas di dua konvensi PBB yang berbeda, ternyata bertemu di satu lereng bukit di Tapanuli.
+
+# Ancaman yang tidak ikut longsor
+
+Yang ironis, bencana alam ini datang di atas tekanan yang sudah ada sebelumnya. Di lanskap yang sama terdapat proyek PLTA Batang Toru dan tambang emas Martabe. Setelah bencana, proyek PLTA sempat dihentikan sementara, tetapi kemudian diizinkan berjalan kembali. Tambang emas juga mendapat persetujuan untuk beroperasi lagi pada Maret 2026, dengan rencana perluasan lubang tambang sekitar 50 hektar ke arah utara yang membutuhkan pembukaan hutan tambahan.
+
+<!-- CEK: status terbaru PLTA Batang Toru dan perluasan tambang Martabe dari sumber resmi -->
+
+Dalam ekologi populasi, ada konsep yang disebut *extinction vortex* atau pusaran kepunahan. Populasi kecil lebih rentan terhadap kejadian acak, kehilangan keragaman genetik, dan kesulitan pulih. Setiap pengurangan membuat populasi semakin kecil, dan semakin kecil populasi, semakin rentan ia terhadap pengurangan berikutnya. Bagi orangutan tapanuli, setiap hektar hutan dan setiap individu benar-benar berarti.
+
+# Apa yang bisa dilakukan?
+
+Kita tidak bisa menghentikan siklon. Tapi ada hal-hal yang bisa dikendalikan:
+
+-   **Mengurangi tekanan yang bisa dicegah.** Jika ancaman alami semakin sering dan semakin kuat, ruang untuk ancaman buatan manusia harus semakin kecil.
+-   **Menjaga konektivitas.** Menghubungkan blok barat, timur dan Sibual-buali melalui koridor hutan memberi populasi peluang untuk saling mengisi ketika satu blok terdampak bencana.
+-   **Memantau setelah bencana.** Kamera intai, survei sarang, dan pemantauan akustik dapat membantu memahami bagaimana populasi merespons. Data seperti inilah yang jarang tersedia ketika kita paling membutuhkannya.
+-   **Memasukkan risiko iklim dalam rencana aksi.** Rencana konservasi spesies perlu memperhitungkan kejadian ekstrem, bukan hanya ancaman perburuan dan alih fungsi lahan.
+
+# Penutup
+
+Kadang konservasi terasa seperti perlombaan melawan waktu. Kasus orangutan tapanuli mengingatkan bahwa perlombaan itu kini juga melawan cuaca. Empat hari hujan bisa menghapus apa yang butuh puluhan tahun untuk tumbuh kembali, karena orangutan betina hanya melahirkan satu anak setiap beberapa tahun.
+
+Jadi, setiap kali kamu mendengar tentang target iklim di COP, ingatlah lereng-lereng Batang Toru. Di sana, perubahan iklim bukan lagi proyeksi di grafik, tetapi bekas longsor yang terlihat dari luar angkasa.

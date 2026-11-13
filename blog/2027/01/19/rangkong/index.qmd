@@ -1,0 +1,59 @@
+---
+title: "Rangkong, Petani Hutan Tropis"
+description: "Bagaimana burung berparuh besar ini menanam hutan, dan mengapa kehilangannya bisa mengubah wajah hutan kita"
+author:
+  - name: Ryan Avriandy
+date: "2027-01-19"
+draft: true
+categories:
+  - ecology
+  - natural history
+  - seed dispersal
+  - wildlife biology
+bibliography: references.bib
+---
+
+<!-- Saran: tambahkan foto rangkong dari lapangan di sini, lengkap dengan kredit © -->
+
+Di [tulisan tentang diploendozoochory](../../../../2023/09/18/Diploendozoochory/index.qmd), kita sudah berkenalan dengan *the poop rider*, biji-bijian yang menumpang di saluran pencernaan satwa untuk berpindah jauh dari induknya. Kali ini, kita akan berkenalan dengan salah satu "pengemudi" terbaiknya di hutan tropis Asia: burung rangkong.
+
+Kalau kamu pernah mendengar suara kepakan sayap yang keras seperti suara mesin di atas kanopi hutan, kemungkinan besar itu adalah rangkong yang sedang terbang. Suaranya yang khas, paruhnya yang besar, dan tanduk (*casque*) di atas paruhnya membuat burung ini mudah dikenali, bahkan oleh orang yang bukan pengamat burung sekalipun.
+
+# *Farmers of the forest*
+
+Ada alasan mengapa sebuah buku klasik tentang ekologi rangkong Asia diberi judul *Farmers of the Forest* [@kinnaird2007]. Rangkong adalah pemakan buah, terutama buah ara (*Ficus*) dan berbagai buah hutan berbiji besar. Karena sebagian besar buah ditelan utuh, biji-bijian tersebut kemudian dimuntahkan atau dikeluarkan bersama kotorannya di lokasi lain, sering kali jauh dari pohon induknya [@kitamura2011].
+
+Yang membuat rangkong istimewa adalah kombinasi dua hal:
+
+1.  **Paruh yang besar**; Rangkong mampu menelan buah dan biji berukuran besar yang tidak bisa ditelan oleh burung-burung pemakan buah yang lebih kecil. Beberapa jenis pohon berbiji besar sangat bergantung pada satwa berukuran besar seperti rangkong untuk menyebarkan bijinya.
+2.  **Daya jelajah yang luas**; Rangkong bisa terbang jauh untuk mencari pohon yang sedang berbuah, sehingga biji yang dibawanya bisa tersebar hingga jarak yang jauh, bahkan melintasi lanskap.
+
+Dengan kata lain, rangkong bukan sekadar penikmat buah, tetapi "petani" yang menanam pohon-pohon baru di sepanjang jalur terbangnya.
+
+# *No hornbill, no big trees*
+
+Lalu apa yang terjadi jika rangkong hilang dari suatu hutan?
+
+Pohon-pohon berbiji besar yang bergantung pada rangkong akan kesulitan menyebarkan bijinya. Biji-biji tersebut akan jatuh di bawah pohon induknya, tempat di mana persaingan tinggi dan serangan hama serta penyakit lebih besar. Dalam jangka panjang, komposisi hutan bisa berubah: jenis-jenis pohon berbiji kecil yang disebarkan oleh burung kecil atau angin menjadi lebih dominan, sedangkan pohon-pohon besar berbiji besar perlahan berkurang.
+
+Perubahan ini tidak terjadi dalam satu atau dua tahun, melainkan dalam hitungan dekade. Itulah yang membuatnya berbahaya: hutannya mungkin masih terlihat hijau, tetapi proses regenerasinya sedang rusak secara diam-diam.
+
+# Indonesia, rumah para rangkong
+
+Indonesia adalah salah satu negara dengan keanekaragaman rangkong tertinggi di dunia, tersebar dari Sumatra, Jawa, Kalimantan, Sulawesi, Sumba, hingga Papua. Beberapa di antaranya adalah jenis endemik yang tidak ditemukan di tempat lain, seperti julang sumba (*Rhyticeros everetti*) dan julang sulawesi (*Rhyticeros cassidix*).
+
+Bagi banyak masyarakat, rangkong juga memiliki nilai budaya yang tinggi. Bagi masyarakat Dayak di Kalimantan, misalnya, burung enggang menjadi simbol yang sangat dihormati.
+
+Sayangnya, rangkong menghadapi ancaman serius. Hilangnya hutan membuat mereka kehilangan pohon-pohon besar berlubang yang menjadi tempat bersarang. Perburuan juga menjadi ancaman nyata, terutama bagi rangkong gading (*Rhinoplax vigil*), yang tanduknya padat dan diburu untuk diperdagangkan sebagai bahan ukiran. Akibat perburuan yang masif, IUCN menaikkan statusnya menjadi Kritis (*Critically Endangered*) pada tahun 2015.
+
+# *A family affair*
+
+Satu fakta unik tentang rangkong adalah cara mereka bersarang. Rangkong betina akan masuk ke dalam lubang pohon, lalu menutup pintu sarang dengan campuran lumpur, sisa makanan dan kotoran, hanya menyisakan celah kecil. Selama berminggu-minggu, sang betina dan anaknya sepenuhnya bergantung pada sang jantan yang mengantarkan makanan melalui celah tersebut.
+
+Ini berarti, jika sang jantan diburu atau mati, seluruh "keluarga" di dalam sarang bisa ikut mati kelaparan. Satu tembakan pemburu bisa menghilangkan lebih dari satu individu sekaligus.
+
+# Penutup
+
+Melindungi rangkong berarti melindungi proses yang membuat hutan tropis tetap beregenerasi. Ketika kita kehilangan rangkong, kita tidak hanya kehilangan satu jenis burung yang indah, tetapi juga kehilangan petani yang selama ribuan tahun telah menanam hutan kita secara cuma-cuma.
+
+Jadi, lain kali kamu mendengar suara kepakan sayap yang menderu di atas kanopi, berhentilah sejenak dan dongakkan kepala. Siapa tahu, kamu sedang menyaksikan seorang petani yang sedang berangkat kerja.

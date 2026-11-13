@@ -1,0 +1,117 @@
+---
+title: "Siapa yang Begadang di Hutan?"
+description: "Seri Panduan Survei Kehati bagian 4: pola aktivitas harian dan tumpang tindih waktu antarspesies dengan {activity} dan {overlap}"
+author:
+  - name: Ryan Avriandy
+date: "2027-06-29"
+draft: true
+categories:
+  - r
+  - camera trap
+  - behaviour
+  - tutorial
+bibliography: references.bib
+# Kode belum dijalankan. Setelah dicoba dan berhasil, hapus dua baris di bawah ini lalu render.
+execute:
+  eval: false
+---
+
+<!-- Saran: tambahkan dua foto kamera intai, satu siang dan satu malam (inframerah), lengkap dengan kredit © -->
+
+Hutan tropis itu seperti kota yang tidak pernah tidur. Ketika matahari terbit, burung-burung dan primata mengambil alih panggung. Saat senja tiba, giliran kelelawar, musang dan kucing hutan keluar dari persembunyiannya. Ada juga yang memilih jam-jam "tanggung", aktif saat fajar dan senja.
+
+Yang menarik, pembagian jam kerja ini bukan kebetulan. Bagi satwa mangsa, memilih waktu aktif yang berbeda dengan pemangsanya bisa berarti perbedaan antara hidup dan mati. Bagi dua spesies yang bersaing memperebutkan makanan yang sama, berbagi waktu bisa mengurangi pertengkaran.
+
+Kabar baiknya, kamu tidak perlu begadang di hutan untuk mempelajari ini. Setiap foto kamera intai sudah menyimpan informasi waktunya. Di bagian keempat seri [Panduan Survei Kehati](https://github.com/FaunaFlora-IP/PanduanKehati) ini, kita akan memanfaatkan informasi tersebut.
+
+# Waktu itu melingkar
+
+Sebelum masuk ke kode, ada satu konsep penting. Waktu dalam sehari bersifat **melingkar** (siklik). Pukul 23.59 dan 00.01 sebenarnya hanya berjarak dua menit, tetapi kalau kita hitung secara linear, jaraknya hampir 24 jam. Karena itu, analisis pola aktivitas menggunakan **statistik sirkular**, di mana waktu diubah menjadi sudut dalam satuan radian, dari 0 hingga 2π.
+
+Bayangkan jam dinding analog. Jarum jam yang berputar satu lingkaran penuh itulah satuan yang kita pakai.
+
+# Paket yang diperlukan
+
+```{r load_library, message=FALSE, warning=FALSE}
+library(camtrapR)
+library(activity)
+library(overlap)
+library(tidyverse)
+```
+
+Paket [`activity`](https://cran.r-project.org/package=activity) [@rowcliffe2014] digunakan untuk memperkirakan pola dan tingkat aktivitas, sedangkan paket [`overlap`](https://cran.r-project.org/package=overlap) [@ridout2009] untuk mengukur tumpang tindih antarspesies.
+
+# Menyiapkan data waktu
+
+Kita kembali memakai data contoh `recordTableSample` dari `camtrapR`, lalu mengubah waktu setiap deteksi menjadi radian.
+
+```{r prep}
+data(recordTableSample)
+
+rec <- recordTableSample %>%
+  mutate(time_rad = gettime(DateTimeOriginal,
+                            format = "%Y-%m-%d %H:%M:%S",
+                            scale = "radian"))
+
+# Jumlah deteksi independen per spesies
+count(rec, Species)
+```
+
+# Pola aktivitas satu spesies
+
+Kita mulai dengan kucing kuwuk (*Prionailurus bengalensis*, kode `PBE` di data contoh).
+
+```{r activity}
+t_pbe <- rec %>% filter(Species == "PBE") %>% pull(time_rad)
+
+act_pbe <- fitact(t_pbe, sample = "data", reps = 100)
+
+# Tingkat aktivitas: proporsi waktu dalam 24 jam saat spesies diperkirakan aktif
+act_pbe@act
+
+plot(act_pbe, yunit = "density", data = "none")
+```
+
+Kurva yang dihasilkan menunjukkan kepadatan deteksi sepanjang hari. Puncaknya menandakan jam-jam ketika spesies tersebut paling aktif. Nilai `act` adalah tingkat aktivitas (*activity level*), yaitu perkiraan proporsi waktu dalam sehari ketika spesies tersebut aktif.
+
+Satu peringatan penting: @rowcliffe2014 menyarankan setidaknya 100 hingga 200 deteksi independen agar estimasinya cukup presisi. Data contoh ini jauh lebih kecil, jadi anggap saja sebagai latihan. Argumen `reps` juga sebaiknya dinaikkan menjadi 1000 atau lebih untuk analisis yang sesungguhnya.
+
+# Tumpang tindih dua spesies
+
+Sekarang, mari kita bandingkan kucing kuwuk dengan musang tenggalung (*Viverra tangalunga*, kode `VTA`). Keduanya adalah karnivora kecil yang aktif di malam hari. Apakah mereka benar-benar berbagi jam kerja yang sama?
+
+```{r overlap_plot}
+t_vta <- rec %>% filter(Species == "VTA") %>% pull(time_rad)
+
+overlapPlot(t_pbe, t_vta, main = "", xlab = "Waktu", ylab = "Kepadatan")
+legend("topleft", legend = c("Kucing kuwuk", "Musang tenggalung"),
+       lty = c(1, 2), bty = "n")
+```
+
+Area yang diarsir adalah bagian di mana pola aktivitas keduanya tumpang tindih. Untuk mengukurnya, kita gunakan koefisien tumpang tindih Δ (delta), yang bernilai dari 0 (tidak tumpang tindih sama sekali) hingga 1 (identik).
+
+```{r overlap_est}
+# Dhat1 untuk sampel kecil (< 50), Dhat4 jika kedua sampel >= 50
+dhat <- overlapEst(t_pbe, t_vta, type = "Dhat1")
+dhat
+
+# Selang kepercayaan dengan bootstrap
+bs <- bootstrap(t_pbe, t_vta, nb = 1000, type = "Dhat1")
+bootCI(dhat, bs)["norm0", ]
+```
+
+Di Panduan Survei Kehati, kami memakai contoh yang lebih dramatis: harimau sumatera dan salah satu mangsa utamanya, babi berjenggot (*Sus barbatus*). Pertanyaannya klasik dalam ekologi predator dan mangsa: apakah babi menghindari jam aktif harimau, atau justru harimau menyesuaikan diri dengan jam aktif babi?
+
+# Hati-hati menafsirkan
+
+Ada beberapa jebakan yang sering muncul dalam analisis pola aktivitas:
+
+-   **Tumpang tindih tinggi tidak berarti interaksi tinggi.** Dua spesies bisa aktif di jam yang sama tetapi di lokasi yang berbeda. Tumpang tindih waktu hanya satu dimensi dari interaksi.
+-   **Jam bukan matahari.** Banda Aceh dan Pontianak sama-sama memakai WIB, tetapi matahari terbit di Banda Aceh jauh lebih siang. Pukul 06.00 di kedua kota itu punya kondisi cahaya yang berbeda, dengan selisih waktu terbit matahari hampir satu jam. Untuk survei lintas wilayah yang luas atau periode yang panjang, pertimbangkan untuk mengonversi waktu jam menjadi waktu matahari (*sun time*), misalnya dengan fungsi `solartime()` di paket `activity`.
+-   **Jam kamera harus benar.** Kedengarannya sepele, tetapi kamera yang jamnya belum diatur dengan benar setelah ganti baterai bisa membuat musang terlihat aktif di siang bolong. Selalu periksa jam kamera saat pemasangan dan pengambilan, seperti diatur dalam protokol Panduan Survei Kehati.
+
+# Penutup
+
+Pola aktivitas adalah salah satu analisis favorit saya, karena hasilnya sering kali langsung "bercerita". Dari satu grafik sederhana, kita bisa melihat bagaimana satwa membagi waktu di hutan, dan bagaimana gangguan manusia, misalnya perburuan atau lalu lalang kendaraan, bisa memaksa satwa menjadi lebih nokturnal.
+
+Di bagian terakhir seri ini, kita akan beralih dari mata ke telinga: memantau keanekaragaman hayati melalui suara dengan perekam akustik pasif.

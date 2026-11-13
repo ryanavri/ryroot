@@ -1,0 +1,74 @@
+---
+title: "Satu Kredit Itu Berapa Harimau?"
+description: "Kredit biodiversitas hanya sekuat data di belakangnya. Mengintip kerangka IAPB dan peran pemantauan lapangan"
+author:
+  - name: Ryan Avriandy
+date: "2027-03-09"
+draft: true
+categories:
+  - biodiversity credit
+  - nature finance
+  - monitoring
+  - biodiversity
+---
+
+<!-- Saran: tambahkan foto kamera intai/perekam suara terpasang di pohon, lengkap dengan kredit © -->
+
+Di [tulisan sebelumnya](../../../../2026/11/22/kredit-biodiversitas/index.qmd), saya menyinggung satu masalah mendasar dari kredit biodiversitas: satuannya tidak jelas. Kredit karbon punya satuan ton CO~2~e. Lalu kredit biodiversitas punya satuan apa? Hektar? Spesies? Harimau?
+
+Pertanyaan ini terdengar seperti lelucon, tetapi sebenarnya sangat serius. Di Yerevan, Oktober lalu, negara-negara anggota CBD bahkan memasukkan usulan Peru untuk mengkaji apakah kredit dan *offset* benar-benar menghasilkan manfaat tambahan (*additionality*) bagi alam ke dalam keputusan resmi. Artinya, keraguan itu sudah sampai di meja negosiasi.
+
+Kali ini, mari kita bahas sisi yang jarang dibicarakan di berita: bagaimana sebenarnya "satu kredit" diukur?
+
+# Kerangka IAPB
+
+Salah satu rujukan utama dalam diskusi ini adalah kerangka kerja dari *International Advisory Panel on Biodiversity Credits* (IAPB), yang diluncurkan di COP16 Cali pada Oktober 2024 ([Mongabay, Oktober 2024](https://news.mongabay.com/short-article/international-panel-launches-guidelines-for-high-integrity-biodiversity-credits)). Beberapa prinsip pentingnya:
+
+-   Kredit harus mewakili **hasil positif** bagi keanekaragaman hayati yang **diukur dan divalidasi** secara ketat, bukan sekadar kegiatan atau janji.
+-   Masyarakat adat dan komunitas lokal harus **terlibat dan menerima manfaat** dari proyek.
+-   Kredit **tidak boleh** digunakan sebagai *offset* untuk membenarkan dampak yang seharusnya bisa dihindari atau diminimalkan. *Offset* hanya diperbolehkan secara lokal dengan kriteria ketat, bukan lintas negara.
+
+IAPB juga mendukung 31 proyek percontohan di 21 negara untuk menguji bagaimana prinsip-prinsip ini bekerja di lapangan. Seperti kata salah satu ketuanya, Sylvie Goulard, mereka tidak ingin "hanya menghasilkan satu laporan lagi berisi ide-ide bagus".
+
+<!-- CEK: apakah ada proyek percontohan IAPB di Indonesia; cek daftar pilot di situs IAPB -->
+
+# Dari kegiatan ke hasil
+
+Prinsip "hasil, bukan kegiatan" ini adalah inti persoalannya. Bandingkan dua klaim berikut:
+
+1.  "Proyek ini telah menanam 10.000 pohon dan melatih 50 orang penjaga hutan."
+2.  "Okupansi beruang madu di lanskap proyek naik dari 0,35 menjadi 0,48 dalam lima tahun."
+
+Klaim pertama adalah **kegiatan** (*input* atau *output*). Klaim kedua adalah **hasil** (*outcome*). Kredit yang berintegritas tinggi seharusnya didasarkan pada klaim jenis kedua. Masalahnya, klaim jenis kedua jauh lebih sulit, lebih mahal, dan butuh waktu lebih lama untuk dibuktikan.
+
+Secara umum, metrik yang dipakai dalam berbagai metodologi kredit biodiversitas bisa dikelompokkan menjadi tiga:
+
+-   **Kondisi habitat**, misalnya luas dan kualitas tutupan vegetasi, struktur hutan, atau konektivitas. Ini relatif mudah diukur, termasuk dari satelit.
+-   **Spesies**, misalnya keberadaan, okupansi, atau kelimpahan spesies indikator atau spesies yang terancam punah.
+-   **Komunitas**, misalnya kekayaan jenis, komposisi spesies, atau indeks bioakustik.
+
+Kebanyakan skema memadukan ketiganya, karena masing-masing punya kelemahan. Hutan dengan tajuk utuh bisa saja kosong dari satwa akibat perburuan. Sebaliknya, satu spesies karismatik yang bertahan belum tentu mencerminkan kesehatan seluruh ekosistem.
+
+# Masalah deteksi yang tidak sempurna
+
+Di sinilah ilmu ekologi lapangan menjadi sangat penting. Ambil contoh klaim "spesies X ditemukan di 30% lokasi". Apakah itu berarti spesies X memang hanya ada di 30% lokasi? Belum tentu. Bisa jadi spesies itu ada di 60% lokasi, tetapi kita hanya berhasil mendeteksinya di separuhnya.
+
+Dalam ekologi, masalah ini dikenal sebagai **deteksi yang tidak sempurna** (*imperfect detection*). Kalau tidak diperhitungkan, perubahan yang kita lihat dari tahun ke tahun bisa saja hanya cerminan dari perubahan kemampuan kita mendeteksi, misalnya karena tim survei berganti, cuaca berbeda, atau jumlah kamera berkurang, bukan perubahan yang sebenarnya di alam.
+
+Bayangkan sebuah proyek kredit yang mengklaim keberhasilan karena "jumlah deteksi harimau naik dua kali lipat", padahal jumlah kamera intainya juga naik dua kali lipat. Tanpa analisis yang benar, kredit itu bisa dibayar untuk sesuatu yang tidak pernah terjadi.
+
+Model okupansi, *spatial capture-recapture*, dan kurva akumulasi spesies adalah beberapa alat yang dikembangkan untuk mengatasi masalah ini. Di beberapa tulisan berikutnya, saya akan membahas alat-alat tersebut satu per satu menggunakan R, dengan merujuk pada [Panduan Survei Kehati](https://github.com/FaunaFlora-IP/PanduanKehati) yang saya susun bersama tim di Fauna & Flora Indonesia Programme.
+
+<!-- CEK: pastikan tautan repositori Panduan Survei Kehati sudah publik sebelum tulisan ini terbit -->
+
+# Siapa yang memegang data?
+
+Satu lagi pertanyaan yang sering terlewat: siapa yang memiliki dan mengendalikan data pemantauan? Jika data hanya dipegang oleh pengembang proyek, sulit bagi pihak lain untuk memverifikasi klaimnya. Sebaliknya, jika data dibuka sepenuhnya, ada risiko lokasi spesies yang rentan terhadap perburuan ikut terbuka.
+
+Jalan tengahnya bisa berupa data yang disimpan dalam format standar seperti *Darwin Core*, diverifikasi oleh pihak ketiga, dan dibagikan dengan tingkat ketelitian lokasi yang disesuaikan dengan tingkat kerentanan spesies.
+
+# Penutup
+
+Jadi, satu kredit itu berapa harimau? Jawaban jujurnya: belum ada yang tahu pasti, dan mungkin memang tidak akan pernah ada satu jawaban untuk semua tempat. Yang pasti, kredit biodiversitas hanya akan sekuat data di belakangnya.
+
+Kalau kamu seorang surveior, analis data, atau mahasiswa yang sedang belajar ekologi kuantitatif, inilah saatnya keterampilanmu dibutuhkan. Pasar ini akan tumbuh, dengan atau tanpa kita. Lebih baik kita ikut memastikan bahwa angka-angkanya benar.

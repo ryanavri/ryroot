@@ -1,0 +1,61 @@
+---
+title: "Dari Belém ke Antalya"
+description: "Apa yang dibawa pulang dari COP30 di Amazon, dan apa yang perlu kamu pantau di COP31"
+author:
+  - name: Ryan Avriandy
+date: "2026-11-05"
+draft: true
+categories:
+  - climate
+  - policy
+  - forest
+  - nature finance
+---
+
+<!-- Saran: tambahkan foto hutan Amazon/Indonesia atau suasana COP, lengkap dengan kredit © -->
+
+Setahun lalu, untuk pertama kalinya, konferensi iklim PBB digelar di "rumah" hutan hujan tropis terbesar di dunia: Belém, di mulut Sungai Amazon. Banyak yang menjulukinya *Forest COP*. Harapannya tinggi, hutan akhirnya akan menjadi bintang utama, bukan hanya catatan kaki di antara negosiasi energi dan keuangan.
+
+Minggu depan, tepatnya 9 sampai 20 November 2026, para negosiator kembali berkumpul untuk COP31 di Antalya, Türkiye. Sebelum kamu tenggelam dalam banjir berita dari sana, mari kita mundur sejenak. Apa sebenarnya yang dihasilkan Belém, dan apa yang masih menggantung?
+
+# *What happened in Belém*
+
+Keputusan utama COP30 diberi nama *Global Mutirão*. *Mutirão* adalah kata dalam bahasa Portugis untuk kerja bakti bersama, mirip dengan semangat gotong royong kita. Setelah hampir 24 jam negosiasi tertutup, negara-negara menyepakati beberapa hal ([C2ES, 2025](https://www.c2es.org/document/key-negotiations-related-outcomes-of-the-un-climate-conference-in-belem)):
+
+-   **Pendanaan adaptasi** didorong untuk "setidaknya tiga kali lipat" pada tahun 2035.
+-   **59 indikator** untuk Tujuan Global Adaptasi (*Global Goal on Adaptation*) diadopsi, dipangkas dari daftar awal sekitar 100 indikator.
+-   **Mekanisme transisi berkeadilan** (*just transition mechanism*) disepakati untuk dibentuk, tetapi fungsi dan cakupannya baru akan diputuskan di Antalya.
+-   Sebuah *Global Implementation Accelerator* dan *Belém Mission to 1.5* diluncurkan untuk menjaga target 1,5°C tetap "dalam jangkauan".
+
+Lalu apa yang *tidak* ada? Peta jalan untuk beralih dari bahan bakar fosil. Lebih dari 80 negara mendukung seruan untuk itu, tetapi kalimatnya tidak berhasil masuk ke teks keputusan resmi. Sebagai gantinya, Presiden COP30 André Corrêa do Lago berjanji memimpin dua peta jalan di luar jalur negosiasi formal: satu untuk transisi dari energi fosil, dan satu lagi untuk **menghentikan deforestasi**.
+
+# Hutan di atas meja
+
+Untuk kita yang bekerja di bidang kehutanan dan konservasi, berita terbesar dari Belém justru lahir di luar ruang negosiasi. Brasil meluncurkan *Tropical Forest Forever Facility* (TFFF), sebuah dana investasi raksasa yang dirancang untuk "membayar" negara-negara tropis yang berhasil menjaga hutannya tetap berdiri. Indonesia ikut menjanjikan US\$1 miliar, setara dengan janji Brasil sendiri.
+
+TFFF ini cukup menarik dan cukup rumit, jadi saya akan membahasnya di tulisan tersendiri. Yang jelas, untuk pertama kalinya, hutan yang *tetap berdiri* diperlakukan sebagai sesuatu yang layak dibayar, bukan hanya hutan yang *batal ditebang*.
+
+# Apa yang perlu dipantau di Antalya?
+
+COP31 punya pengaturan yang tidak biasa. Türkiye menjadi tuan rumah dan memegang kursi kepresidenan, sementara Australia, yang awalnya juga mengincar posisi tuan rumah, mendapat peran sebagai mitra yang memimpin jalannya negosiasi ([UNRIC](https://unric.org/en/unfccc-cop31-the-road-to-antalya/)). Ibarat satu rumah dengan dua kepala keluarga. Kita lihat saja seberapa kompak keduanya.
+
+Ada beberapa hal yang menurut saya patut kamu pantau:
+
+1.  **Mekanisme transisi berkeadilan.** Belém hanya menyepakati "akan ada mekanismenya". Antalya harus mengisi kerangka kosong itu. Bagi negara seperti Indonesia yang masih bergantung pada batu bara dan sedang membangun industri nikel, isi mekanisme ini sangat menentukan.
+2.  **Nasib peta jalan deforestasi.** Apakah peta jalan yang dijanjikan Presidensi COP30 akan dilaporkan kemajuannya, dan apakah ada negara yang mau mengikatkan diri padanya?
+3.  **Target pendanaan TFFF.** TFFF menargetkan US\$10 miliar dana awal dari pemerintah pada akhir 2026. Per akhir September, dana yang terkumpul baru sekitar US\$7,3 miliar ([Climate Home News, 29 September 2026](https://www.climatechangenews.com/2026/09/29/brazil-confident-new-rainforest-fund-tfff-10bn-fund-finance/)). Antalya adalah panggung terakhir tahun ini untuk menutup kekurangannya.
+4.  **Hubungan iklim dan keanekaragaman hayati.** Seminggu lalu, COP17 Keanekaragaman Hayati di Yerevan berakhir. Apakah dua konvensi ini akhirnya mau "saling sapa", atau tetap berjalan sendiri-sendiri?
+
+<!-- CEK: tambahkan posisi delegasi Indonesia di COP31 dan status Second NDC Indonesia dari sumber resmi KLH/BPLH sebelum terbit -->
+
+# Kenapa kita perlu peduli?
+
+Mungkin kamu bertanya, apa hubungannya negosiasi di Türkiye dengan hutan di Jambi atau mangrove di Demak? Jawabannya ada pada uang dan aturan. Keputusan di COP menentukan ke mana aliran dana iklim mengalir, standar apa yang dipakai untuk menghitung karbon hutan, dan sejauh mana masyarakat adat dan lokal dilibatkan. Semua itu pada akhirnya turun ke tapak, ke desa, ke petak hutan yang kita survei.
+
+Satu hal yang saya pelajari dari Belém: retorika tentang hutan memang semakin keras, tetapi angka deforestasi tidak turun hanya karena pidato. Yang menentukan adalah apa yang terjadi setelah para delegasi pulang.
+
+# Penutup
+
+Jadi, kalau minggu depan kamu melihat berita tentang Antalya, coba tanyakan tiga hal: berapa uangnya, siapa yang menerima, dan bagaimana hasilnya diukur. Tiga pertanyaan sederhana ini biasanya cukup untuk memisahkan janji dari kemajuan.
+
+Saya akan mencoba merangkum hasil COP31 setelah konferensi selesai. Sampai jumpa di tulisan berikutnya!

@@ -1,0 +1,119 @@
+---
+title: "Membaca Pergerakan Satwa dari Movebank"
+description: "Seri data ekologi bagian 4: mengunduh dan memvisualisasikan data pelacakan satwa dengan {move2}"
+author:
+  - name: Ryan Avriandy
+date: "2027-06-01"
+draft: true
+categories:
+  - r
+  - movement ecology
+  - gis
+  - tutorial
+# Kode belum dijalankan. Setelah dicoba dengan akun Movebank milikmu, hapus dua baris di bawah ini lalu render.
+execute:
+  eval: false
+---
+
+Di dua tulisan sebelumnya, kita bermain dengan data perjumpaan: di mana dan kapan suatu jenis ditemukan. Di bagian terakhir seri [mengakses data ekologi](../../../../2024/04/16/ecologydatainr/index.qmd) ini, kita akan beralih ke jenis data yang lebih "hidup": data pergerakan satwa.
+
+[Movebank](https://www.movebank.org/cms/movebank-main) adalah basis data global untuk data pelacakan satwa, yang dikelola oleh Max Planck Institute of Animal Behavior. Di dalamnya tersimpan jutaan titik lokasi dari kalung GPS, penanda satelit, dan berbagai alat pelacak lainnya, mulai dari burung migran, kelelawar, hingga gajah.
+
+Kalau kamu sudah mengikuti tutorial [menganimasikan rute GPX](../../../../2026/11/01/animasi-gpx/index.qmd), konsepnya sebenarnya mirip: rangkaian titik koordinat dengan waktu. Bedanya, kali ini yang berjalan bukan kita, melainkan satwa.
+
+# Menyiapkan akses
+
+Untuk mengunduh data, kamu perlu:
+
+1.  Membuat akun di [Movebank](https://www.movebank.org/).
+2.  Memilih studi yang datanya bisa diunduh publik. Sebagian studi bersifat tertutup atau hanya bisa diakses dengan izin pemilik data.
+3.  Menyetujui syarat penggunaan (*license terms*) dari studi tersebut, biasanya cukup dilakukan sekali melalui situs Movebank.
+
+Paket yang kita gunakan adalah [`move2`](https://bartk.gitlab.io/move2/), penerus paket `move` yang kini sudah tidak dikembangkan lagi. Paket `move2` dibangun di atas `sf`, sehingga data pergerakan bisa diolah layaknya data spasial biasa.
+
+```{r load_library, message=FALSE, warning=FALSE}
+library(move2)
+library(tidyverse)
+library(sf)
+library(units)
+```
+
+Simpan kredensial Movebank sekali saja. Kata sandi akan diminta secara interaktif dan disimpan dengan aman di sistem operasi, bukan di dalam skrip.
+
+```{r credentials}
+movebank_store_credentials("username_movebank_kamu")
+```
+
+# Mengunduh data
+
+Sebagai contoh, kita gunakan studi albatros Galapagos yang sering dipakai sebagai contoh dalam dokumentasi `move2`. Kamu bisa mengganti `study_id` dengan studi lain yang menarik bagimu, cukup cari studinya di situs Movebank dan salin nomor ID-nya.
+
+```{r download, message=FALSE, warning=FALSE}
+albatros <- movebank_download_study(study_id = 2911040,
+                                    sensor_type_id = "gps")
+
+albatros
+```
+
+Objek yang dihasilkan adalah objek `move2`, yang pada dasarnya adalah objek `sf` dengan tambahan informasi tentang individu (*track*) dan waktu.
+
+```{r info, message=FALSE, warning=FALSE}
+# Jumlah individu yang dilacak
+mt_n_tracks(albatros)
+
+# Rentang waktu pelacakan
+range(mt_time(albatros))
+```
+
+# Membersihkan data
+
+Data pelacakan sering mengandung titik tanpa koordinat atau titik ganda pada waktu yang sama. Kita bersihkan terlebih dahulu sebelum dianalisis.
+
+```{r clean, message=FALSE, warning=FALSE}
+albatros <- albatros %>%
+  filter(!st_is_empty(.)) %>%       # buang titik tanpa koordinat
+  mt_filter_unique()                # buang titik ganda per individu dan waktu
+```
+
+# Memetakan jalur pergerakan
+
+Fungsi `mt_track_lines()` mengubah titik-titik lokasi menjadi garis jalur untuk setiap individu.
+
+```{r map, message=FALSE, warning=FALSE}
+jalur <- mt_track_lines(albatros)
+
+ggplot() +
+  geom_sf(data = jalur, aes(colour = .data[[mt_track_id_column(albatros)]]),
+          linewidth = 0.4) +
+  labs(title = "Jalur pergerakan albatros Galapagos",
+       colour = "Individu") +
+  theme_bw()
+```
+
+# Kecepatan dan jarak tempuh
+
+Seperti saat kita menghitung kecepatan dari data GPX, `move2` menyediakan fungsi untuk menghitung jarak dan kecepatan antartitik, lengkap dengan satuannya.
+
+```{r speed, message=FALSE, warning=FALSE}
+albatros <- albatros %>%
+  mutate(jarak = mt_distance(.),
+         kecepatan = set_units(mt_speed(.), "km/h"))
+
+albatros %>%
+  st_drop_geometry() %>%
+  group_by(individu = .data[[mt_track_id_column(albatros)]]) %>%
+  summarise(total_km = sum(set_units(jarak, "km"), na.rm = TRUE),
+            kecepatan_median = median(kecepatan, na.rm = TRUE))
+```
+
+Dari sini, kita sudah bisa menjawab pertanyaan sederhana seperti: individu mana yang paling jauh bergerak? Seberapa cepat mereka terbang? Untuk analisis lanjutan, data ini bisa digunakan untuk menghitung wilayah jelajah, mengidentifikasi lokasi istirahat dan mencari makan, hingga melihat bagaimana satwa merespons perubahan lanskap.
+
+# Etika data pergerakan
+
+Data pergerakan satwa, terutama spesies terancam, adalah data yang sangat sensitif. Lokasi sarang, tempat beristirahat, atau jalur rutin satwa bisa disalahgunakan oleh pemburu. Karena itu, selalu patuhi syarat penggunaan dari pemilik data, jangan membagikan ulang koordinat mentah tanpa izin, dan kutip studi yang datanya kamu gunakan.
+
+# Penutup
+
+Dengan `move2`, data pergerakan satwa dari seluruh dunia bisa kita akses dan analisis langsung dari R. Kalau kamu ingin tantangan tambahan, coba gabungkan tutorial ini dengan tutorial [animasi rute GPX](../../../../2026/11/01/animasi-gpx/index.qmd) sebelumnya. Bayangkan melihat perjalanan seekor albatros melintasi samudra, diputar ulang dalam beberapa detik.
+
+Dengan tulisan ini, seri mengakses data ekologi resmi selesai: GBIF, iNaturalist, eBird, dan Movebank. Semoga keempatnya bisa menjadi bekal untuk mulai berlatih menganalisis data ekologi dengan R.

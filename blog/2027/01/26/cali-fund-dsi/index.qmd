@@ -1,0 +1,65 @@
+---
+title: "Sepuluh Ribu Dolar untuk Seluruh Genom Dunia"
+description: "Cali Fund dan informasi sekuens digital: siapa yang seharusnya membayar ketika DNA dari hutan kita berubah menjadi produk bernilai miliaran?"
+author:
+  - name: Ryan Avriandy
+date: "2027-01-26"
+draft: true
+categories:
+  - biodiversity
+  - nature finance
+  - policy
+  - genetics
+---
+
+<!-- Saran: tambahkan ilustrasi untai DNA dengan latar hutan, atau foto pengambilan sampel jaringan di lapangan, lengkap dengan kredit © -->
+
+Coba buka GenBank, salah satu basis data sekuens DNA terbesar di dunia. Di sana kamu bisa menemukan jutaan sekuens genetik dari berbagai makhluk hidup, mulai dari bakteri tanah hingga katak pohon dari Papua. Semuanya bisa diunduh gratis, dari mana saja, oleh siapa saja.
+
+Bagi ilmuwan, ini adalah anugerah. Tapi bagi negara-negara megabiodiversitas seperti Indonesia, ada pertanyaan yang mengganjal: jika sebuah perusahaan farmasi atau bioteknologi menggunakan sekuens dari spesies endemik kita untuk mengembangkan obat atau produk bernilai miliaran, apa yang kembali ke hutan dan masyarakat asal spesies tersebut?
+
+# Apa itu DSI?
+
+*Digital Sequence Information* (DSI), atau informasi sekuens digital, adalah istilah dalam Konvensi Keanekaragaman Hayati (CBD) untuk data genetik yang sudah berbentuk digital, misalnya sekuens DNA dan RNA yang disimpan di basis data daring.
+
+Masalahnya begini. Protokol Nagoya mengatur pembagian keuntungan (*access and benefit sharing*) dari pemanfaatan sumber daya genetik. Jadi, kalau kamu ingin membawa sampel tumbuhan dari Indonesia untuk diteliti di luar negeri, ada izin dan perjanjian yang harus dibuat. Tapi begitu sampel itu disekuensing dan datanya diunggah ke basis data, aturan tersebut menjadi kabur. Data digital bisa diunduh tanpa perlu menyentuh satu pun sampel fisik.
+
+Ini seperti celah hukum yang besar. Untuk menutupnya, negara-negara anggota CBD menyepakati sebuah mekanisme multilateral di COP16 di Cali, Kolombia, pada 2024, lengkap dengan dana khususnya: **Cali Fund**.
+
+# Cara kerja Cali Fund
+
+Idenya sederhana. Perusahaan besar yang memanfaatkan DSI, misalnya di bidang farmasi, kosmetik, pertanian dan bioteknologi, diharapkan menyumbang ke Cali Fund dengan tarif indikatif **1% dari keuntungan atau 0,1% dari pendapatan**. Dana tersebut kemudian disalurkan untuk konservasi dan pemanfaatan berkelanjutan keanekaragaman hayati, dengan setengahnya diperuntukkan bagi masyarakat adat dan komunitas lokal ([Carbon Brief, 2026](https://www.carbonbrief.org/cop17-key-outcomes-agreed-at-the-un-biodiversity-conference-in-yerevan)).
+
+Kata kuncinya adalah "diharapkan". Kontribusi ke Cali Fund bersifat **sukarela**.
+
+# *Show me the money (again)*
+
+Lalu berapa yang sudah terkumpul? Saat COP17 dibuka di Yerevan pada Oktober 2026, isi Cali Fund baru sekitar **US\$6.000**. Di akhir konferensi, total janji kontribusi naik menjadi **US\$10.565**, dengan dana yang benar-benar disetor kurang dari US\$9.000. Dan belum ada satu pun perusahaan besar pengguna DSI yang menyumbang.
+
+Ya, kamu tidak salah baca. Sepuluh ribu dolar. Itu kira-kira setara dengan harga satu unit mobil bekas, untuk dana yang dimaksudkan sebagai imbalan atas pemanfaatan informasi genetik dari seluruh keanekaragaman hayati dunia.
+
+Keputusan COP17 menyebutkan bahwa komite pengarah dapat mulai menyalurkan dana "secara luar biasa" jika kontribusi sudah mencapai US\$150 juta. Dengan laju seperti sekarang, angka itu masih sangat jauh.
+
+<!-- CEK: angka US$6.000 dan US$10.565 dengan laman resmi Cali Fund (cbd.int / califund.org) -->
+
+Sebagai tandingan, kalangan industri meluncurkan *Biodiversity Foundation Initiative*, sebuah dana filantropi terpisah. Perwakilan masyarakat adat mengkritiknya sebagai upaya untuk menghindari Cali Fund.
+
+# Kenapa ini penting bagi Indonesia?
+
+Indonesia adalah salah satu "gudang" sumber daya genetik terbesar di dunia. Dari mikroba di sumber air panas, jamur di hutan dataran rendah, hingga spons di terumbu karang. Banyak dari spesies tersebut belum pernah dideskripsikan, apalagi disekuensing.
+
+Ketika sekuens dari spesies-spesies ini masuk ke basis data global, ada dua sisi yang perlu dijaga. Pertama, keterbukaan data penting untuk sains, termasuk untuk peneliti Indonesia sendiri. Kita juga mengunduh sekuens dari basis data yang sama untuk identifikasi spesies, misalnya dalam studi DNA lingkungan (eDNA) atau *barcoding*. Kedua, keadilan juga penting. Jika ada keuntungan komersial, sebagian harus kembali untuk menjaga alam tempat spesies tersebut berasal.
+
+Cali Fund mencoba menjembatani dua kepentingan ini tanpa menutup akses data. Konsepnya bagus. Masalahnya, konsep sebagus apa pun tidak berjalan tanpa uang.
+
+# Pelajaran dari sepuluh ribu dolar
+
+Kasus Cali Fund menunjukkan satu pelajaran penting dalam pendanaan alam: **mekanisme sukarela cenderung menghasilkan kontribusi yang sukarela pula kecilnya**. Selama tidak ada kewajiban, misalnya lewat regulasi nasional di negara tempat perusahaan beroperasi, insentif untuk menyumbang akan tetap lemah.
+
+Sebagian besar pembahasan DSI kini didorong ke pertemuan antarsesi menjelang COP18 di Ekuador pada 2028. Ada waktu dua tahun untuk memperbaikinya.
+
+# Penutup
+
+Setiap kali saya mengunggah sekuens atau mengunduh data dari basis data global, saya teringat bahwa di balik deretan huruf A, T, G dan C itu ada hutan, laut, dan masyarakat yang menjaganya. Informasi genetik mungkin bisa disalin tanpa batas, tetapi habitat tempat spesies itu hidup tidak bisa.
+
+Jadi, pertanyaan untuk dua tahun ke depan sederhana saja: apakah Cali Fund akan tumbuh menjadi dana yang berarti, atau tetap menjadi catatan kaki senilai harga mobil bekas?

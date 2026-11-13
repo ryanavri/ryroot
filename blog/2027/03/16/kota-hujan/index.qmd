@@ -1,0 +1,52 @@
+---
+title: "Kota Hujan, Rumah bagi Siapa?"
+description: "Melihat Bogor sebagai habitat: dari Kebun Raya, sempadan Ciliwung, hingga pohon di pinggir jalan"
+author:
+  - name: Ryan Avriandy
+date: "2027-03-16"
+draft: true
+categories:
+  - urban ecology
+  - biodiversity
+  - conservation
+  - natural history
+---
+
+<!-- Saran: tambahkan foto sendiri dari Kebun Raya Bogor atau sempadan Ciliwung di sini, lengkap dengan kredit © -->
+<!-- CEK: bagian pengalaman pribadi di tulisan ini masih umum; tambahkan cerita atau pengamatanmu sendiri di Bogor -->
+
+Blog ini menyebut dirinya ditulis oleh seorang ahli ekologi satwa liar dari "kota hujan". Di dua tulisan sebelumnya, kita sudah membahas [mengapa biodiversitas kota penting](../../../02/16/biodiversitas-kota/index.qmd) dan [bagaimana warga bisa ikut mendokumentasikannya](../../02/sains-warga-halaman/index.qmd). Kali ini, mari kita melihat lebih dekat ke salah satu kota: Bogor.
+
+Bogor dikenal dengan curah hujannya yang tinggi, udaranya yang sejuk, dan tentu saja, Kebun Raya-nya. Tapi pernahkah kita bertanya, selain manusia, siapa saja yang menjadikan kota ini sebagai rumah?
+
+# Kebun Raya, jantung hijau kota
+
+Kebun Raya Bogor didirikan pada tahun 1817, menjadikannya salah satu kebun raya tertua di Asia Tenggara. Awalnya dibangun sebagai tempat koleksi dan penelitian tumbuhan, kini kebun raya ini juga menjadi salah satu ruang hijau terpenting di tengah kota.
+
+Bagi satwa, Kebun Raya adalah pulau habitat di tengah lautan permukiman. Pohon-pohon tua yang besar menyediakan tempat bersarang dan bertengger bagi burung. Pohon-pohon berbuah menjadi sumber pakan bagi burung pemakan buah dan kelelawar. Kolam dan aliran air menjadi tempat hidup capung, ikan dan amfibi. Kebun Raya juga pernah dikenal sebagai tempat bertenggernya koloni kalong (*Pteropus vampyrus*), kelelawar buah berukuran besar yang menjadi pemandangan khas di kawasan ini.
+
+<!-- CEK: status koloni kalong di Kebun Raya Bogor saat ini; tambahkan sumber jika ada -->
+
+Bagi para pengamat burung pemula, Kebun Raya juga menjadi "ruang kelas" yang ideal. Banyak pengamat burung di Indonesia yang pertama kali belajar mengenali jenis-jenis burung di sini.
+
+# Sungai sebagai koridor
+
+Selain Kebun Raya, Bogor juga dilalui oleh sungai-sungai seperti Ciliwung dan Cisadane. Sempadan sungai yang masih bervegetasi memiliki peran penting sebagai koridor hijau, jalur yang memungkinkan satwa bergerak di antara kantong-kantong habitat yang tersebar di kota.
+
+Sayangnya, banyak bagian sempadan sungai yang kini dipenuhi bangunan, sehingga koridor tersebut terputus. Padahal, menjaga dan memulihkan vegetasi di sepanjang sungai tidak hanya bermanfaat bagi satwa, tetapi juga mengurangi risiko longsor dan banjir, yang sangat relevan bagi kota dengan curah hujan setinggi Bogor.
+
+# Pohon di pinggir jalan
+
+Jangan remehkan pohon-pohon di pinggir jalan dan di halaman rumah. Bagi burung kecil seperti burung madu, cabai, atau kacamata, pohon-pohon tersebut adalah "batu loncatan" untuk berpindah dari satu taman ke taman lain. Pemilihan jenis pohon juga sangat menentukan. Pohon lokal yang berbunga dan berbuah akan lebih banyak didatangi satwa dibandingkan pohon hias yang tidak menghasilkan pakan.
+
+# Tantangan kota hujan
+
+Seperti kota-kota lain di Indonesia, Bogor juga menghadapi tekanan dari pertumbuhan penduduk dan pembangunan. Kawasan hijau di pinggiran kota berubah menjadi perumahan, sementara lalu lintas dan polusi terus meningkat. Perburuan burung untuk dipelihara juga masih menjadi ancaman bagi burung-burung kicau di kota.
+
+Di sinilah peran warga menjadi penting. Data dari sains warga bisa membantu kita memahami jenis apa saja yang masih bertahan, di mana mereka ditemukan, dan bagaimana perubahan kota memengaruhi mereka.
+
+# Penutup
+
+Kota hujan bukan hanya rumah bagi manusia, tetapi juga bagi burung, kelelawar, capung, kupu-kupu, dan banyak makhluk lainnya yang sering luput dari perhatian kita. Menjaga mereka berarti menjaga identitas kota itu sendiri.
+
+Jika kamu tinggal di Bogor, atau kota mana pun, coba kunjungi taman atau ruang hijau terdekat minggu ini. Dengarkan, lihat, dan catat. Siapa tahu, kamu akan mengenal kotamu dengan cara yang benar-benar baru.

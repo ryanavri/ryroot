@@ -1,0 +1,117 @@
+---
+title: "Mengolah Data eBird di R"
+description: "Seri data ekologi bagian 3: dari data pengamatan burung menjadi frekuensi perjumpaan dengan {auk}"
+author:
+  - name: Ryan Avriandy
+date: "2027-05-04"
+draft: true
+categories:
+  - r
+  - data science
+  - birdwatching
+  - tutorial
+# Kode belum dijalankan. Setelah dicoba dengan data EBD milikmu sendiri, hapus dua baris di bawah ini lalu render.
+execute:
+  eval: false
+---
+
+Melanjutkan seri [mengakses data ekologi](../../../../2024/04/16/ecologydatainr/index.qmd), kali ini kita akan bermain dengan data dari para pengamat burung, yaitu [eBird](https://ebird.org/home), yang dikelola oleh [Cornell Lab of Ornithology](https://www.birds.cornell.edu/home/).
+
+Apa yang membuat eBird berbeda dari iNaturalist atau GBIF? Jawabannya ada pada satu konsep sederhana: daftar lengkap (*complete checklist*). Ketika seorang pengamat mengirimkan daftar lengkap, ia menyatakan bahwa semua jenis burung yang ia lihat atau dengar selama pengamatan sudah dicatat. Artinya, jenis yang tidak tercatat dalam daftar tersebut bisa dianggap tidak terdeteksi.
+
+Kedengarannya sepele, tetapi ini sangat penting. Dengan daftar lengkap, kita tidak hanya tahu di mana suatu jenis ditemukan (*presence*), tetapi juga di mana ia dicari namun tidak ditemukan (*absence*). Data *presence-absence* seperti ini jauh lebih bernilai untuk analisis, misalnya untuk menghitung frekuensi perjumpaan atau membangun model distribusi.
+
+# Menyiapkan data
+
+Berbeda dengan tutorial sebelumnya, data eBird tidak diunduh langsung melalui API, melainkan melalui permintaan akses:
+
+1.  Masuk ke akun eBird, lalu ajukan permintaan akses ke [eBird Basic Dataset (EBD)](https://science.ebird.org/en/use-ebird-data/download-ebird-data-products). Permintaan biasanya disetujui dalam beberapa hari.
+2.  Setelah disetujui, unduh *custom download* untuk negara Indonesia agar ukuran filenya tidak terlalu besar. Pastikan juga mengunduh **data sampling** (*sampling event data*), yang berisi informasi semua daftar pengamatan, termasuk yang tidak mencatat jenis target kita.
+3.  Ekstrak file `.txt` ke dalam folder proyekmu.
+
+Paket yang kita gunakan adalah [`auk`](https://cornelllabofornithology.github.io/auk/), yang dikembangkan oleh tim eBird. Paket ini menggunakan program AWK untuk menyaring file teks berukuran sangat besar dengan cepat. Pengguna Linux dan macOS sudah memiliki AWK, sedangkan pengguna Windows perlu memasang [Cygwin](https://www.cygwin.com/) terlebih dahulu.
+
+```{r load_library, message=FALSE, warning=FALSE}
+library(auk)
+library(tidyverse)
+library(lubridate)
+library(sf)
+library(mapview)
+```
+
+# Menyaring data
+
+Dalam contoh ini, kita akan melihat cekakak jawa (*Halcyon cyanoventris*), burung endemik Jawa dan Bali yang cukup sering dijumpai di sawah, kebun dan pinggiran kota. Sesuaikan nama file di bawah ini dengan nama file EBD yang kamu unduh.
+
+```{r filter, message=FALSE, warning=FALSE}
+f_ebd <- "ebd_ID_relXXX-2027.txt"                   # file pengamatan
+f_sed <- "ebd_ID_relXXX-2027_sampling.txt"          # file sampling
+
+ebd_filter <- auk_ebd(f_ebd, file_sampling = f_sed) %>%
+  auk_species("Javan Kingfisher") %>%                # nama Inggris atau ilmiah
+  auk_country("ID") %>%                              # Indonesia
+  auk_date(c("2015-01-01", "2026-12-31")) %>%        # rentang waktu
+  auk_complete()                                     # hanya daftar lengkap
+
+auk_filter(ebd_filter,
+           file = "ebd_cekakak.txt",
+           file_sampling = "sed_cekakak.txt")
+```
+
+Proses penyaringan ini mungkin memerlukan beberapa menit, tergantung ukuran file. Setelah selesai, kita membaca hasilnya dan menggabungkan keduanya menjadi data *presence-absence* menggunakan `auk_zerofill()`.
+
+```{r zerofill, message=FALSE, warning=FALSE}
+cekakak <- auk_zerofill("ebd_cekakak.txt",
+                        sampling_events = "sed_cekakak.txt",
+                        collapse = TRUE)
+
+cekakak %>%
+  count(species_observed)
+```
+
+Kolom `species_observed` kini berisi `TRUE` jika cekakak jawa tercatat dalam daftar, dan `FALSE` jika tidak.
+
+# Frekuensi perjumpaan per bulan
+
+Salah satu analisis paling sederhana namun informatif adalah frekuensi perjumpaan: dari seluruh daftar lengkap, berapa persen yang mencatat jenis target?
+
+```{r freq, message=FALSE, warning=FALSE}
+cekakak %>%
+  mutate(bulan = month(observation_date, label = TRUE)) %>%
+  group_by(bulan) %>%
+  summarise(n_daftar = n(),
+            frekuensi = mean(species_observed)) %>%
+  ggplot(aes(x = bulan, y = frekuensi)) +
+  geom_col(fill = "#3093CF") +
+  scale_y_continuous(labels = scales::percent) +
+  labs(title = "Frekuensi perjumpaan cekakak jawa per bulan",
+       x = NULL, y = "Persentase daftar lengkap") +
+  theme_bw()
+```
+
+Untuk jenis penetap seperti cekakak jawa, kita tidak berharap ada pola musiman yang kuat. Coba bandingkan dengan jenis burung migran, misalnya kirik-kirik laut atau trinil, yang frekuensi perjumpaannya akan meningkat tajam pada bulan-bulan migrasi.
+
+# Peta daftar pengamatan
+
+```{r map, message=FALSE, warning=FALSE}
+cekakak_sf <- cekakak %>%
+  st_as_sf(coords = c("longitude", "latitude"), crs = 4326)
+
+mapview(cekakak_sf, zcol = "species_observed",
+        layer.name = "Tercatat",
+        map.types = c("OpenStreetMap", "Esri.WorldImagery"))
+```
+
+Peta ini menunjukkan semua lokasi daftar lengkap, baik yang mencatat cekakak jawa maupun yang tidak. Titik-titik `FALSE` sama pentingnya dengan titik `TRUE`, karena menunjukkan di mana burung ini dicari tetapi tidak ditemukan.
+
+# Catatan penting
+
+Data eBird memiliki banyak variasi dalam upaya pengamatan. Ada pengamat yang hanya mengamati 5 menit, ada yang berjalan berjam-jam. Untuk analisis yang lebih serius, sebaiknya batasi data berdasarkan durasi, jarak tempuh dan jumlah pengamat, serta gunakan kolom-kolom tersebut sebagai variabel dalam model. Panduan lengkapnya bisa dibaca di buku daring [Best Practices for Using eBird Data](https://ebird.github.io/ebird-best-practices/).
+
+Jangan lupa juga untuk mengutip data eBird dengan benar sesuai versi EBD yang kamu gunakan. Format kutipannya tersedia di halaman unduhan data.
+
+# Penutup
+
+Data eBird membuka peluang analisis yang lebih kuat berkat konsep daftar lengkap. Dari data sederhana para pengamat burung, kita bisa menghitung frekuensi perjumpaan, melihat pola musiman, hingga membangun model distribusi spesies.
+
+Di bagian terakhir seri ini, kita akan beralih dari data perjumpaan ke data pergerakan satwa dengan Movebank. Sementara itu, jika kamu pengamat burung, cobalah kirimkan daftar lengkap setiap kali mengamati, sekecil apa pun daftarnya.

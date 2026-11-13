@@ -1,0 +1,52 @@
+---
+title: "Sains Warga dari Halaman Rumah"
+description: "Cara sederhana warga kota ikut mendokumentasikan keanekaragaman hayati di sekitarnya"
+author:
+  - name: Ryan Avriandy
+date: "2027-03-02"
+draft: true
+categories:
+  - citizen science
+  - urban ecology
+  - biodiversity
+  - birdwatching
+---
+
+<!-- Saran: tambahkan foto pengamatan di sekitar rumah atau tangkapan layar aplikasi di sini, lengkap dengan kredit © -->
+
+Di tulisan [Sains Warga](../../../../2024/12/03/sains-warga/index.qmd), saya bercerita tentang Wells Cooke, seorang guru yang pada tahun 1880 mengajak para pengamat burung amatir untuk mencatat migrasi burung. Catatan-catatan sederhana itu, lebih dari seratus tahun kemudian, menjadi data berharga untuk memahami dampak perubahan iklim.
+
+Kabar baiknya, untuk menjadi bagian dari sains warga, kamu tidak perlu pergi ke hutan belantara. Kamu bisa memulainya dari tempat yang paling dekat: halaman rumah, taman kota, atau bahkan jendela kamarmu.
+
+# Mengapa data dari kota penting?
+
+Mungkin kamu bertanya, "Untuk apa mencatat burung gereja dan kupu-kupu di halaman rumah? Bukankah itu jenis-jenis yang umum?"
+
+Justru di situlah nilainya. Spesies umum sering kali paling jarang dicatat, karena dianggap tidak menarik. Padahal, perubahan populasi spesies umum bisa menjadi tanda awal perubahan lingkungan yang lebih besar. Selain itu, data dari kawasan perkotaan di Indonesia masih sangat sedikit dibandingkan dengan negara-negara lain. Setiap catatan yang kamu buat ikut mengisi kekosongan tersebut.
+
+Data sains warga dari kota juga bisa membantu pemerintah daerah dan perencana kota mengetahui taman mana yang paling kaya keanekaragaman hayatinya, jenis pohon apa yang paling banyak dikunjungi burung, atau di mana koridor hijau perlu dibangun.
+
+# *Start small*
+
+Berikut beberapa cara sederhana untuk memulai:
+
+1.  **Foto, unggah, identifikasi**; Aplikasi seperti [iNaturalist](https://www.inaturalist.org/) memungkinkan kamu mengunggah foto tumbuhan, serangga, atau satwa apa pun yang kamu temukan. Komunitas akan membantu mengidentifikasi jenisnya. Kamu tidak perlu tahu nama spesiesnya untuk mulai berkontribusi.
+2.  **Hitung burung di pagi hari**; Luangkan 10 hingga 15 menit untuk mencatat jenis dan jumlah burung yang kamu lihat atau dengar, lalu unggah ke [Burungnesia](https://play.google.com/store/apps/details?id=com.sikebo.burungnesia.citizenScience2&hl=en) atau [eBird](https://ebird.org/home). Lakukan secara rutin di tempat yang sama, karena data berulang jauh lebih berharga dibandingkan satu kali pengamatan.
+3.  **Amati kupu-kupu dan capung**; Serangga-serangga ini mudah dikenali dan sensitif terhadap perubahan lingkungan. Platform seperti [Kupunesia](https://play.google.com/store/apps/details?id=org.kupunesia&hl=id) bisa menjadi tempat untuk membagikan temuanmu.
+4.  **Ikut tantangan bersama**; Setiap tahun, kota-kota di seluruh dunia berpartisipasi dalam [City Nature Challenge](https://www.citynaturechallenge.org/), sebuah "kompetisi" persahabatan antarkota untuk mendokumentasikan sebanyak mungkin pengamatan alam dalam beberapa hari. Ini adalah cara yang menyenangkan untuk mulai sekaligus bertemu sesama pengamat di kotamu.
+
+# Tips agar datamu lebih bermakna
+
+Agar pengamatanmu benar-benar berguna bagi ilmu pengetahuan, ada beberapa hal kecil yang perlu diperhatikan:
+
+-   **Aktifkan lokasi dan waktu**; Data tanpa informasi lokasi dan waktu yang akurat sangat sulit digunakan.
+-   **Ambil foto yang jelas**; Jika memungkinkan, ambil beberapa foto dari sudut berbeda untuk memudahkan identifikasi.
+-   **Catat juga yang "biasa"**; Jangan hanya mencatat jenis yang langka atau menarik. Spesies umum juga penting.
+-   **Jangan ganggu satwa**; Jaga jarak, jangan memindahkan sarang, dan jangan memberi makan satwa liar hanya untuk mendapatkan foto.
+-   **Lindungi spesies sensitif**; Untuk spesies yang terancam perburuan atau perdagangan, sebaiknya sembunyikan lokasi tepatnya. Sebagian besar platform menyediakan fitur untuk mengaburkan koordinat.
+
+# Penutup
+
+Sains warga mengajarkan kita bahwa setiap orang bisa berkontribusi pada ilmu pengetahuan. Tidak perlu gelar, tidak perlu peralatan mahal, cukup rasa ingin tahu dan sedikit waktu.
+
+Jadi, akhir pekan ini, coba ambil ponselmu dan berjalan-jalan di sekitar rumah. Potret satu tumbuhan liar, satu serangga, dan satu burung. Unggah ke salah satu platform tersebut. Siapa tahu, catatanmu hari ini akan menjadi data berharga bagi peneliti seratus tahun lagi, seperti catatan para pengamat burung yang diajak oleh Wells Cooke.

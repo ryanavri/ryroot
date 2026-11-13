@@ -1,0 +1,66 @@
+---
+title: "Pulih di Atas, Belum Tentu Pulih Sampai ke Akar"
+description: "Mengapa keanekaragaman hayati di bawah tanah sering luput dari penilaian pemulihan ekosistem"
+author:
+  - name: Ryan Avriandy
+date: "2026-12-01"
+draft: true
+categories:
+  - biodiversity
+  - ecology
+  - restoration
+  - soil ecology
+bibliography: references.bib
+---
+
+<!-- Saran: tambahkan foto sendiri di sini, misalnya serasah daun atau cacing tanah dari lapangan, lengkap dengan kredit © -->
+
+Waktu kecil, sebelum pergi memancing, saya selalu menggali tanah di belakang rumah untuk mencari cacing. Ada satu hal yang saya pelajari tanpa sadar: tanah yang gembur, lembap dan penuh serasah hampir selalu "ramai" penghuninya, sedangkan tanah yang keras dan gersang biasanya kosong. Saat itu saya belum tahu, bahwa pengamatan sederhana itu ternyata menyentuh salah satu pertanyaan besar dalam ekologi modern.
+
+Bulan Oktober lalu, @thakur2026 menerbitkan sebuah kajian di jurnal *Nature Reviews Biodiversity* yang membahas fenomena *decoupling*, atau "putusnya hubungan", antara keanekaragaman hayati di atas tanah dan di bawah tanah. Singkatnya: pola keanekaragaman yang kita lihat pada tumbuhan dan satwa, belum tentu sama dengan pola keanekaragaman organisme tanah di bawahnya.
+
+# *Out of sight, out of mind*
+
+Ketika berbicara tentang keanekaragaman hayati, yang terbayang biasanya adalah harimau, rangkong, anggrek, atau pohon-pohon raksasa. Padahal, sebagian besar kehidupan di daratan justru tersembunyi di bawah kaki kita: bakteri, jamur, nematoda, tungau, ekor pegas (*Collembola*), semut, rayap, hingga cacing tanah.
+
+Organisme tanah ini bukan sekadar "penghuni pelengkap". Mereka menguraikan serasah, mendaur ulang nutrisi, membentuk struktur tanah, menyimpan karbon, bahkan menentukan tumbuhan mana yang bisa tumbuh dengan baik di suatu tempat [@bardgett2014]. Bisa dibilang, merekalah mesin yang membuat ekosistem di atasnya tetap berjalan.
+
+Masalahnya, karena tidak terlihat, mereka juga paling jarang diukur.
+
+# *The upside down*
+
+Kalau kamu penggemar serial *Stranger Things*, kamu mungkin ingat dunia *Upside Down*: sebuah dunia paralel yang berada tepat di bawah dunia nyata, tetapi punya aturan mainnya sendiri. Keanekaragaman hayati tanah kurang lebih seperti itu.
+
+@cameron2019 membandingkan peta keanekaragaman global organisme di atas tanah dengan organisme di bawah tanah, dan menemukan banyak ketidakcocokan (*mismatch*). Wilayah yang kaya spesies tumbuhan dan vertebrata, tidak selalu menjadi wilayah dengan keanekaragaman organisme tanah yang tinggi, dan sebaliknya. Artinya, kawasan lindung yang dirancang berdasarkan keberadaan satwa dan tumbuhan, belum tentu ikut melindungi "dunia bawah" yang paling kaya.
+
+@thakur2026 kemudian merangkum mengapa kedua dunia ini bisa berjalan sendiri-sendiri. Organisme di atas dan di bawah tanah disaring oleh faktor lingkungan yang berbeda, memiliki sejarah gangguan yang berbeda, memanfaatkan sumber energi yang berbeda, dan berinteraksi dengan cara yang berbeda pula. Akibatnya, ketika lingkungan berubah, keduanya bisa merespons dengan arah dan kecepatan yang tidak sama.
+
+Perlu dicatat, tulisan tersebut adalah sebuah sintesis dan kerangka konseptual, bukan hasil eksperimen lapangan baru. Namun justru di situlah nilainya: ia mengumpulkan banyak bukti yang sebelumnya tersebar, lalu menunjukkan bahwa pola ini bersifat umum.
+
+# Contoh dari Jambi
+
+Kita tidak perlu jauh-jauh mencari contohnya. Di Jambi, @barnes2014 membandingkan komunitas makroinvertebrata serasah di hutan hujan tropis, hutan karet, perkebunan karet dan perkebunan kelapa sawit. Mereka tidak hanya menghitung jumlah jenis, tetapi juga menghitung aliran energi di dalam jaring makanan tanah, yang menggambarkan seberapa besar "pekerjaan" ekologis yang dilakukan oleh komunitas tersebut.
+
+Hasilnya, konversi hutan menjadi perkebunan monokultur menurunkan aliran energi di jaring makanan tanah secara drastis, hingga sekitar setengahnya pada perkebunan kelapa sawit. Artinya, yang hilang bukan hanya daftar spesies, tetapi juga fungsi, seperti penguraian serasah dan siklus nutrisi.
+
+Bayangkan jika area tersebut kemudian direstorasi. Dalam beberapa tahun, tajuk pohon mungkin sudah kembali menutup, citra satelit terlihat hijau, dan kamera jebak mulai merekam satwa kembali. Tapi apakah komunitas di dalam tanahnya juga sudah pulih? Inilah pertanyaan yang sering tidak ditanyakan.
+
+# *Green is not enough*
+
+Di Indonesia, keberhasilan restorasi, baik di bekas tambang, lahan gambut, maupun hutan terdegradasi, umumnya dinilai dari hal-hal yang mudah dilihat dan diukur: persentase tutupan tajuk, jumlah pohon yang hidup, atau kehadiran satwa. Semua indikator itu penting, tetapi kajian @thakur2026 mengingatkan bahwa membaiknya satu komponen tidak menjamin pulihnya komponen lain.
+
+Lalu apa yang bisa dilakukan? Beberapa langkah sederhana sebenarnya bisa diintegrasikan ke dalam pemantauan yang sudah ada:
+
+1.  **Tumbuhan**; Kekayaan jenis asli, permudaan alami, dan struktur vegetasi, seperti yang biasa dilakukan.
+2.  **Mamalia dan burung**; Okupansi dan komposisi komunitas dari kamera jebak atau survei suara.
+3.  **Fauna tanah**; Perangkap sumuran (*pitfall trap*) atau ekstraksi serasah untuk semut, kumbang, *Collembola* dan cacing tanah.
+4.  **Mikroorganisme tanah**; Komposisi jamur dan bakteri, yang kini semakin terjangkau dianalisis menggunakan eDNA tanah.
+5.  **Proses ekosistem**; Laju dekomposisi serasah, misalnya dengan metode kantong serasah (*litter bag*) atau *tea bag index* yang murah dan mudah.
+
+Tidak semua titik pemantauan harus mengukur semuanya. Mengambil sampel tanah di sebagian plot vegetasi permanen saja sudah cukup untuk melihat apakah pemulihan di atas dan di bawah tanah berjalan seiring, atau justru berjalan sendiri-sendiri.
+
+# Penutup
+
+Nama blog ini, Ryroot, terinspirasi dari akar: bagian yang tersembunyi di dalam tanah, namun menjadi tonggak kehidupan tumbuhan. Kajian ini seolah mengingatkan hal yang sama. Hutan yang tampak hijau dari atas belum tentu sehat sampai ke akarnya.
+
+Jadi, lain kali kamu berjalan di hutan, coba sesekali berhenti dan singkap sedikit serasah di bawah kakimu. Siapa tahu, kamu sedang melihat bagian ekosistem yang paling sibuk bekerja, sekaligus yang paling sering kita lupakan.

@@ -1,0 +1,63 @@
+---
+title: "Kredit Biodiversitas: Pasar Baru untuk Alam?"
+description: "Catatan dari COP17 tentang kredit keanekaragaman hayati, peluang dan jebakannya"
+author:
+  - name: Ryan Avriandy
+date: "2026-11-22"
+draft: true
+categories:
+  - biodiversity
+  - conservation
+  - nature finance
+  - policy
+---
+
+<!-- Saran: tambahkan foto atau ilustrasi di sini, lengkap dengan kredit © -->
+
+Kalau kamu mengikuti isu lingkungan, istilah "kredit karbon" mungkin sudah tidak asing lagi. Perusahaan membeli kredit dari proyek yang menyerap atau mencegah emisi karbon, misalnya proyek perlindungan hutan. Sekarang, ada "adik" baru yang sedang naik daun: kredit keanekaragaman hayati, atau kredit biodiversitas (*biodiversity credit*).
+
+Pada 27 Oktober 2026, di sela-sela [COP17 Konvensi Keanekaragaman Hayati](https://www.cbd.int/) di Yerevan, Armenia, Komisi Eropa meluncurkan inisiatif bernama *Friends of Credits for Nature and Biodiversity*, sebuah forum kerja sama antarpemerintah untuk mendorong investasi yang kredibel bagi alam melalui kredit alam. Yang menarik bagi kita, Indonesia tercatat sebagai salah satu negara anggotanya, bersama antara lain Australia, Jepang, Kanada, Cile, Botswana dan beberapa negara Eropa ([Komisi Eropa, 28 Oktober 2026](https://environment.ec.europa.eu/news/eu-launches-friends-credits-nature-and-biodiversity-2026-10-28_en)).
+
+Jadi, apa sebenarnya kredit biodiversitas itu, dan apakah ini kabar baik bagi hutan kita?
+
+# *A ton of what?*
+
+Kredit karbon punya satu keunggulan besar: satuannya jelas. Satu kredit setara dengan satu ton karbon dioksida (CO~2~e) yang dihindari atau diserap. Satu ton CO~2~ di Kalimantan, secara iklim, dampaknya sama dengan satu ton CO~2~ di Brasil.
+
+Keanekaragaman hayati tidak sesederhana itu. Satu hektar hutan dataran rendah di Kalimantan tidak bisa ditukar dengan satu hektar padang rumput di Afrika, apalagi dengan satu hektar kebun monokultur. Setiap ekosistem punya spesies, fungsi dan nilai yang berbeda. Inilah tantangan terbesar kredit biodiversitas: bagaimana mengukur dan "menghitung" sesuatu yang pada dasarnya unik?
+
+Berbagai lembaga sedang mencoba menjawab pertanyaan ini. Salah satunya adalah [International Advisory Panel on Biodiversity Credits (IAPB)](https://www.iapbiocredits.org/), yang mengembangkan kerangka kerja dan prinsip-prinsip pasar kredit biodiversitas yang berintegritas tinggi. Umumnya, satu kredit dikaitkan dengan hasil yang terukur di lapangan, misalnya peningkatan kondisi habitat atau keberadaan spesies tertentu, dalam luasan dan jangka waktu tertentu.
+
+# Kontribusi, bukan izin merusak
+
+Salah satu perdebatan terpenting adalah untuk apa kredit tersebut digunakan. Ada dua pendekatan yang sangat berbeda:
+
+1.  **Kontribusi**; Pembeli mendanai upaya pelestarian alam sebagai bentuk tanggung jawab, tanpa mengklaim bahwa kerusakan yang mereka buat di tempat lain telah "lunas".
+2.  **Offset (kompensasi)**; Pembeli menggunakan kredit untuk mengimbangi kerusakan yang mereka timbulkan, misalnya akibat pembukaan lahan.
+
+Banyak pihak mengingatkan bahwa pendekatan kedua sangat berisiko untuk keanekaragaman hayati. Spesies yang punah di satu lokasi tidak bisa digantikan oleh spesies lain di lokasi yang berbeda. Hutan primer yang ditebang tidak bisa "ditukar" dengan hutan tanaman muda. Jika tidak diatur dengan ketat, kredit biodiversitas bisa berubah menjadi izin untuk merusak.
+
+# Peluang bagi Indonesia
+
+Meski penuh tantangan, kredit biodiversitas juga membawa peluang. Selama ini, banyak upaya konservasi yang sangat bergantung pada dana hibah yang terbatas dan berjangka pendek. Jika dirancang dengan baik, kredit biodiversitas bisa menjadi sumber pendanaan jangka panjang bagi:
+
+-   Masyarakat adat dan lokal yang menjaga hutan di wilayahnya.
+-   Kawasan bernilai konservasi tinggi di luar kawasan lindung, yang selama ini sering tidak mendapat dukungan pendanaan.
+-   Pemantauan keanekaragaman hayati jangka panjang, yang justru menjadi syarat utama kredibilitas pasar ini.
+
+Poin terakhir ini menarik. Pasar kredit biodiversitas yang kredibel membutuhkan data lapangan yang kuat: kamera jebak, survei burung, data okupansi, eDNA, dan pemantauan habitat. Artinya, kebutuhan akan ahli ekologi lapangan dan analis data keanekaragaman hayati justru akan semakin besar.
+
+# Hal yang perlu dikawal
+
+Ada beberapa pertanyaan yang perlu terus kita tanyakan setiap kali mendengar proyek kredit biodiversitas:
+
+-   **Siapa yang mendapat manfaat?** Apakah masyarakat yang tinggal dan menjaga kawasan tersebut ikut menerima bagian yang adil, dan apakah mereka memberikan persetujuan sejak awal?
+-   **Apa yang diukur?** Apakah indikatornya benar-benar mencerminkan keanekaragaman hayati, atau hanya tutupan pohon?
+-   **Siapa yang memverifikasi?** Apakah data dan metodenya terbuka untuk diperiksa pihak lain?
+-   **Apakah ini tambahan?** Apakah proyek tersebut benar-benar menghasilkan manfaat yang tidak akan terjadi tanpa adanya pendanaan kredit?
+
+# Penutup
+
+Kredit biodiversitas masih sangat muda, dan aturan mainnya sedang disusun saat ini juga. Bergabungnya Indonesia dalam forum internasional ini menunjukkan bahwa kita akan menjadi bagian dari proses tersebut, bukan sekadar penonton.
+
+Sebagai negara megabiodiversitas, Indonesia punya banyak yang bisa ditawarkan, tetapi juga banyak yang dipertaruhkan. Tugas kita, baik sebagai peneliti, praktisi maupun masyarakat, adalah memastikan bahwa pasar baru ini benar-benar bekerja untuk alam, bukan sebaliknya.

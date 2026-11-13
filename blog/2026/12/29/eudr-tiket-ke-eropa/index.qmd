@@ -1,0 +1,65 @@
+---
+title: "Tiket Masuk ke Eropa: Bebas Deforestasi"
+description: "Regulasi anti-deforestasi Uni Eropa akhirnya mulai berlaku. Apa artinya bagi sawit, kopi, kakao dan petani kecil kita?"
+author:
+  - name: Ryan Avriandy
+date: "2026-12-29"
+draft: true
+categories:
+  - policy
+  - forest
+  - palm oil
+  - supply chain
+---
+
+<!-- Saran: tambahkan foto kebun sawit/kopi rakyat berbatasan dengan hutan, lengkap dengan kredit © -->
+
+Pernah membeli cokelat batangan di supermarket dan bertanya-tanya, dari mana asal kakaonya? Atau minum kopi sambil membayangkan kebun di lereng gunung tempat bijinya dipetik? Mulai besok, pertanyaan seperti itu bukan lagi sekadar rasa penasaran, tetapi kewajiban hukum, setidaknya untuk produk yang masuk ke Uni Eropa.
+
+Setelah dua kali ditunda, *EU Deforestation Regulation* (EUDR) dijadwalkan mulai berlaku pada **30 Desember 2026** ([Mayer Brown, Februari 2026](https://www.mayerbrown.com/en/insights/publications/2026/02/eu-regulation-on-deforestation-free-products-eudr-what-lies-ahead-in-2026)). Bagi Indonesia, salah satu eksportir sawit, kopi, kakao, karet dan kayu terbesar di dunia, ini adalah kabar yang tidak bisa diabaikan.
+
+<!-- CEK: pastikan tidak ada penundaan atau perubahan lagi menjelang 30 Desember 2026; cek juga tanggal untuk usaha mikro dan kecil -->
+
+# Apa itu EUDR?
+
+Secara singkat, EUDR mewajibkan perusahaan yang menjual atau mengekspor tujuh komoditas ke pasar Uni Eropa untuk membuktikan bahwa produk mereka:
+
+1.  **Bebas deforestasi**, artinya tidak berasal dari lahan yang dibuka dari hutan setelah **31 Desember 2020**.
+2.  **Legal**, sesuai dengan hukum di negara produsen, termasuk soal hak atas tanah dan hak masyarakat adat.
+3.  **Dapat ditelusuri**, dilengkapi dengan koordinat geografis lahan tempat komoditas tersebut diproduksi.
+
+Tujuh komoditas tersebut adalah sapi, kakao, kopi, kelapa sawit, karet, kedelai dan kayu, termasuk produk turunannya seperti cokelat, kulit, furnitur dan kertas.
+
+Bagian yang paling menantang adalah poin ketiga. Bayangkan satu tangki minyak sawit di pelabuhan Dumai. Isinya bisa berasal dari ribuan kebun, mulai dari perkebunan besar hingga kebun rakyat seluas dua hektar. EUDR meminta semua titik kebun itu bisa dilacak.
+
+# Dua kali tertunda
+
+EUDR sebenarnya sudah disahkan pada 2023 dan awalnya dijadwalkan berlaku akhir 2024. Namun, karena tekanan dari negara produsen, pelaku usaha, dan sebagian negara anggota Uni Eropa sendiri, penerapannya ditunda setahun, lalu ditunda lagi lewat amandemen pada Desember 2025. Amandemen tersebut juga meminta Komisi Eropa melakukan kajian penyederhanaan, yang tenggatnya April 2026.
+
+Indonesia dan Malaysia termasuk negara yang paling vokal mengkritik regulasi ini. Kritiknya beragam, mulai dari tuduhan diskriminasi terhadap sawit, beban administrasi yang berat, hingga kekhawatiran bahwa petani kecil akan tersingkir dari rantai pasok.
+
+# Bagaimana nasib petani kecil?
+
+Ini menurut saya pertanyaan yang paling penting. Sekitar 40% kebun sawit di Indonesia dikelola oleh petani kecil. Banyak di antara mereka yang belum memiliki sertifikat lahan, apalagi data koordinat kebun yang rapi.
+
+<!-- CEK: angka proporsi kebun sawit rakyat (sekitar 40%) dengan data Ditjenbun/BPS terbaru -->
+
+Kalau tidak didampingi, ada risiko bahwa perusahaan pembeli memilih jalan pintas: hanya membeli dari kebun besar yang datanya lengkap, dan meninggalkan petani kecil. Hasilnya bisa ironis. Regulasi yang bertujuan melindungi hutan malah membuat petani kecil kehilangan akses pasar, lalu menjual ke pembeli yang tidak peduli asal-usul produknya.
+
+Di sisi lain, EUDR juga bisa menjadi dorongan untuk hal-hal yang memang sudah lama dibutuhkan: pemetaan kebun rakyat, kepastian hak atas tanah, dan sistem penelusuran yang lebih transparan. Beberapa inisiatif dari pemerintah, asosiasi, dan lembaga swadaya masyarakat sudah mulai memetakan kebun petani kecil.
+
+# Satelit sebagai polisi hutan
+
+Bagian yang menarik bagi kita yang suka bermain dengan data spasial adalah bagaimana EUDR akan diawasi. Kunci utamanya adalah perbandingan antara koordinat kebun dan peta tutupan hutan per 31 Desember 2020. Kalau sebuah kebun berada di lahan yang masih berhutan pada tanggal tersebut, produk dari kebun itu tidak boleh masuk Uni Eropa.
+
+Di sini, data seperti peta tutupan hutan global, peringatan deforestasi berbasis satelit (misalnya GLAD dan RADD), serta citra Sentinel dan Landsat menjadi sangat penting. Saya sempat membahas sebagian data ini di tulisan [Membaca Titik Panas](../../../11/08/membaca-titik-panas/index.qmd).
+
+Tapi satelit juga punya keterbatasan. Definisi "hutan" bisa berbeda antara satu peta dan peta lainnya. Kebun campur atau agroforestri yang rimbun bisa saja terbaca sebagai hutan, sementara hutan yang sudah terdegradasi bisa terbaca sebagai bukan hutan. Perbedaan definisi ini bisa menentukan nasib ekspor satu desa.
+
+# Penutup
+
+EUDR bukan satu-satunya solusi untuk deforestasi, dan juga bukan regulasi yang sempurna. Uni Eropa hanya menyerap sebagian dari ekspor sawit Indonesia, dan sebagian besar sisanya mengalir ke pasar yang tidak punya aturan serupa.
+
+Tapi EUDR mengirimkan sinyal yang jelas: di masa depan, asal-usul sebuah produk akan sama pentingnya dengan harga dan kualitasnya. Pertanyaannya, apakah kita akan menjadikan ini kesempatan untuk membenahi tata kelola lahan dan mendampingi petani kecil, atau hanya menganggapnya sebagai hambatan dagang?
+
+Jadi, lain kali kamu menikmati secangkir kopi, coba pikirkan: kalau kopimu bisa bicara, bisakah ia menunjukkan titik koordinat kebunnya?

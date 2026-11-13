@@ -1,0 +1,78 @@
+---
+title: "Melunasi Utang Lama Sawit"
+description: "Mengenal RaCP, mekanisme RSPO untuk memulihkan dan mengompensasi hutan yang dibuka tanpa kajian NKT, dan versi barunya"
+author:
+  - name: Ryan Avriandy
+date: "2027-01-12"
+draft: true
+categories:
+  - conservation
+  - palm oil
+  - policy
+  - restoration
+---
+
+<!-- Saran: tambahkan foto area konservasi di dalam konsesi sawit, atau peta perubahan tutupan lahan (LUCA), lengkap dengan kredit © -->
+
+Bayangkan kamu baru bergabung dengan sebuah klub, lalu diberi tahu bahwa ada aturan yang seharusnya sudah kamu patuhi sejak bertahun-tahun lalu. Dan kamu ternyata melanggarnya. Apa yang harus dilakukan? Pura-pura tidak tahu, atau mengakui lalu melunasi "utang" tersebut?
+
+Kira-kira itulah situasi yang dihadapi banyak perusahaan sawit anggota *Roundtable on Sustainable Palm Oil* (RSPO). Dan jawaban RSPO atas pertanyaan tersebut adalah sebuah prosedur dengan nama yang cukup panjang: *Remediation and Compensation Procedure*, atau RaCP.
+
+# Dari mana "utang" itu berasal?
+
+Sejak November 2005, prinsip dan kriteria RSPO mensyaratkan bahwa sebelum membuka lahan baru, perusahaan harus melakukan kajian **Nilai Konservasi Tinggi** (NKT, atau *High Conservation Value*/HCV). Kajian ini bertujuan untuk mengidentifikasi area yang penting bagi keanekaragaman hayati, jasa ekosistem, dan kebutuhan masyarakat, sehingga area tersebut tidak dibuka.
+
+Masalahnya, tidak semua perusahaan melakukan kajian ini sebelum membuka lahan. Lahan yang dibuka tanpa kajian NKT setelah November 2005 inilah yang disebut sebagai pembukaan lahan yang tidak sesuai (*non-compliant land clearance*). Dan di situlah "utang konservasi" itu muncul.
+
+RaCP diperkenalkan pada **9 Mei 2014** untuk mengatur bagaimana utang tersebut dihitung dan dilunasi ([RSPO](https://rspo.org/?p=144)). Sejak tanggal itu, pembukaan lahan tanpa kajian NKT oleh anggota RSPO dapat berujung pada pengeluaran dari keanggotaan.
+
+# Menghitung utang dari citra satelit
+
+Langkah pertama dalam RaCP adalah pengakuan. Perusahaan harus mengungkapkan area yang dibuka tanpa kajian NKT. Setelah itu, dilakukan *Land Use Change Analysis* (LUCA), yaitu analisis perubahan tutupan lahan menggunakan citra satelit dari beberapa periode waktu. Hasil LUCA diperiksa dan diverifikasi oleh ahli GIS independen.
+
+Dari LUCA, bisa diketahui seperti apa kondisi lahan sebelum dibuka: apakah hutan primer, hutan terdegradasi, semak belukar, atau kebun campur. Setiap kondisi vegetasi diberi bobot (koefisien) sebagai pendekatan nilai konservasinya. Bobot ini kemudian dikalikan dengan luas area dan disesuaikan dengan periode pembukaan lahan:
+
+-   November 2005 hingga November 2007
+-   November 2007 hingga akhir 2009
+-   1 Januari 2010 hingga 9 Mei 2014
+-   Setelah 9 Mei 2014
+
+Semakin baru waktu pembukaannya, dan semakin tinggi nilai vegetasinya, semakin besar pula kewajiban konservasi yang harus dibayar. Hasil akhirnya dinyatakan dalam satuan hektar, yang disebut sebagai kewajiban konservasi akhir (*Final Conservation Liability*).
+
+Menariknya, menurut statistik RSPO, kurang dari 4% lahan yang dibuka tanpa kajian NKT melibatkan hilangnya hutan berkualitas tinggi. Sebagian besar justru berupa vegetasi terdegradasi, semak, atau kebun campur. Tapi perlu dicatat, statistik ini terakhir diperbarui pada November 2019.
+
+<!-- CEK: cari statistik RaCP terbaru (luas kewajiban dan jumlah perusahaan) dari RaCP tracker -->
+
+# Cara melunasi
+
+Setelah kewajibannya dihitung, perusahaan bisa memilih satu atau kombinasi dari tiga cara:
+
+1.  **Remediasi di dalam lokasi**, misalnya memulihkan sempadan sungai atau area NKT yang terlanjur dibuka di dalam konsesi.
+2.  **Remediasi bersama pihak terdampak**, misalnya bersama masyarakat yang kehilangan akses terhadap sumber daya.
+3.  **Proyek konservasi kompensasi**, yaitu mendanai atau melaksanakan proyek konservasi, bisa di dalam maupun di luar konsesi.
+
+Rencana kompensasi ini dinilai oleh evaluator independen dan disetujui oleh panel kompensasi RSPO.
+
+# Kritik dan pelajaran
+
+Sebagai ekolog, saya punya perasaan campur aduk tentang RaCP. Di satu sisi, ini adalah salah satu dari sedikit mekanisme di sektor swasta yang benar-benar memaksa perusahaan "membayar" kerusakan masa lalunya. Tanpa RaCP, utang tersebut mungkin akan dilupakan begitu saja.
+
+Di sisi lain, ada pertanyaan-pertanyaan yang sama dengan yang sering muncul di diskusi kredit biodiversitas:
+
+-   **Apakah hektar bisa ditukar dengan hektar?** Satu hektar hutan rawa gambut yang dibuka di Riau tentu tidak sama nilainya dengan satu hektar hutan yang dilindungi di Kalimantan.
+-   **Bagaimana memastikan hasilnya?** Proyek kompensasi berjalan bertahun-tahun. Siapa yang memantau, dan dengan indikator apa? Tutupan pohon saja, atau juga keberadaan satwa?
+-   **Berapa lama prosesnya?** Kajian independen terhadap pelaksanaan RaCP 2015 menunjukkan bahwa banyak kasus berjalan lambat ([RSPO, 2020](https://rspo.org/wp-content/uploads/rspo_racp_review_2020.pdf)).
+
+# RaCP versi 2
+
+Kabar terbarunya, RSPO sedang menyiapkan **RaCP versi 2**. Revisi ini dikerjakan oleh *Compensation Task Force 2* sejak 2019 untuk menyelaraskan prosedur dengan prinsip dan kriteria RSPO terbaru, termasuk pembukaan lahan tanpa kajian NKT dan *High Carbon Stock* (HCS). Fokusnya adalah memperjelas langkah prosedur, memperkuat mekanisme jaminan mutu, dan membuatnya lebih praktis untuk diterapkan.
+
+Sosialisasi RaCP v2 untuk anggota pekebun digelar di Jakarta pada 5 November 2026, dan rencananya akan dilanjutkan dengan konsultasi publik ([RSPO, 2026](https://rspo.org/socialisation-session-on-the-development-progress-of-the-rspo-remediation-and-compensation-procedure-version-2-racp-v2/)). Versi khusus untuk petani kecil juga sedang direncanakan.
+
+<!-- CEK: isi perubahan RaCP v2 setelah draf dibuka untuk konsultasi publik; perbarui bagian ini -->
+
+# Penutup
+
+RaCP mengajarkan satu hal penting: konservasi tidak hanya soal mencegah kerusakan di masa depan, tetapi juga soal mengakui dan memperbaiki kerusakan di masa lalu. Tapi keberhasilannya sangat bergantung pada satu hal yang sering terlupakan, yaitu pemantauan jangka panjang.
+
+Jadi, kalau kamu bekerja di bidang survei keanekaragaman hayati, proyek kompensasi seperti ini adalah ladang kerja yang penting. Karena tanpa data lapangan yang kuat, "utang yang sudah dilunasi" hanya akan menjadi angka hektar di atas kertas.

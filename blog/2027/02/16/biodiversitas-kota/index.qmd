@@ -1,0 +1,48 @@
+---
+title: "Biodiversitas Kota: Alam yang Hidup di Antara Beton"
+description: "Mengapa keanekaragaman hayati di perkotaan penting, bagi satwa maupun bagi kita"
+author:
+  - name: Ryan Avriandy
+date: "2027-02-16"
+draft: true
+categories:
+  - biodiversity
+  - urban ecology
+  - conservation
+  - nature connection
+bibliography: references.bib
+---
+
+<!-- Saran: tambahkan foto satwa kota (burung, capung, kupu-kupu) dari sekitar rumah di sini, lengkap dengan kredit © -->
+
+Ketika mendengar kata keanekaragaman hayati, pikiran kita biasanya langsung melayang ke hutan hujan Kalimantan, terumbu karang Raja Ampat, atau padang savana Sumba. Jarang sekali yang terpikir tentang taman kota, pohon di pinggir jalan, atau selokan di depan rumah.
+
+Padahal, kota bukanlah gurun ekologis. Di antara gedung, jalan dan permukiman, ada burung yang bersarang, kelelawar yang berburu serangga, capung yang bertelur di kolam, dan tumbuhan liar yang tumbuh di sela trotoar. Tulisan ini adalah awal dari seri kecil tentang biodiversitas kota: mengapa ia penting, dan bagaimana kita bisa ikut menjaganya.
+
+# *Concrete jungle, literally*
+
+Kota memang mengubah alam secara drastis. Studi global oleh @aronson2014 terhadap lebih dari seratus kota di dunia menemukan bahwa kota rata-rata hanya mempertahankan sebagian kecil kepadatan jenis burung dan tumbuhan dibandingkan dengan perkiraan kondisi alaminya. Hilangnya tutupan vegetasi menjadi salah satu pendorong utamanya.
+
+Namun, studi yang sama juga menunjukkan hal yang menarik: kota-kota di dunia masih menyimpan sebagian jenis asli dari wilayahnya masing-masing. Artinya, kota belum sepenuhnya kehilangan "identitas" alamnya, dan keberadaan ruang hijau sangat menentukan seberapa banyak yang tersisa.
+
+Lebih mengejutkan lagi, @ives2016 menemukan bahwa di Australia, kota-kota justru menjadi rumah bagi banyak spesies terancam punah, bahkan secara proporsional lebih banyak dibandingkan wilayah non-perkotaan. Hal ini terjadi karena kota sering dibangun di lokasi yang secara alami kaya akan keanekaragaman hayati, seperti di pesisir, lembah sungai, atau dataran subur. Sisa-sisa habitat di dalam kota menjadi benteng terakhir bagi spesies-spesies tersebut.
+
+# Mengapa biodiversitas kota penting?
+
+Ada setidaknya tiga alasan mengapa kita perlu peduli dengan alam di kota:
+
+1.  **Untuk satwa dan tumbuhan**; Seperti yang disebutkan di atas, sisa habitat di kota bisa menjadi tempat penting bagi spesies asli, termasuk spesies terancam. Taman kota, hutan kota, sempadan sungai dan bahkan pekarangan rumah juga bisa menjadi "batu loncatan" (*stepping stones*) bagi satwa yang bergerak melintasi lanskap.
+2.  **Untuk kesehatan kota itu sendiri**; Pohon dan ruang hijau menurunkan suhu, menyerap air hujan, mengurangi banjir, menyaring polusi udara, dan meredam kebisingan. Serangga penyerbuk membantu kebun dan pertanian kota, sedangkan burung dan kelelawar membantu mengendalikan populasi serangga.
+3.  **Untuk kita, manusia**; Bagi sebagian besar penduduk, kota adalah satu-satunya tempat mereka berinteraksi dengan alam. Pengalaman sederhana seperti mendengar kicau burung di pagi hari atau melihat kupu-kupu di taman adalah pintu masuk pertama untuk mencintai alam, sekaligus obat bagi *extinction of experience* yang pernah saya bahas di tulisan [Ketika Sepatu Bot Digantikan Keyboard](../../../../2025/03/27/kembali-ke-lapang/index.qmd).
+
+# Konteks Indonesia
+
+Indonesia adalah negara yang tumbuh dengan cepat, dan semakin banyak penduduknya tinggal di kawasan perkotaan. Undang-Undang Penataan Ruang (UU No. 26 Tahun 2007) mengamanatkan bahwa setiap kota menyediakan ruang terbuka hijau (RTH) minimal 30% dari luas wilayahnya, dengan 20% di antaranya berupa RTH publik. Namun, di banyak kota besar, target tersebut masih jauh dari tercapai.
+
+Selain itu, kualitas ruang hijau juga penting, bukan hanya luasnya. Taman yang hanya berisi rumput dan tanaman hias impor tentu berbeda nilainya bagi satwa dibandingkan dengan taman yang ditanami pohon buah lokal, semak berbunga, dan dibiarkan memiliki sudut-sudut yang "liar".
+
+# Penutup
+
+Kota tidak harus menjadi musuh alam. Dengan perencanaan yang baik, kota bisa menjadi tempat di mana manusia dan satwa liar hidup berdampingan.
+
+Di tulisan berikutnya, saya akan membahas bagaimana kita, sebagai warga kota, bisa ikut berkontribusi dalam mendokumentasikan dan menjaga keanekaragaman hayati di sekitar kita, bahkan hanya dari halaman rumah. Sementara itu, coba perhatikan sekelilingmu besok pagi. Berapa jenis burung yang bisa kamu dengar dari jendela?

@@ -1,0 +1,122 @@
+---
+title: "Sudah Cukupkah Surveimu?"
+description: "Seri Panduan Survei Kehati bagian 1: kurva akumulasi spesies dan estimasi kekayaan jenis dengan {iNEXT} di R"
+author:
+  - name: Ryan Avriandy
+date: "2027-04-20"
+draft: true
+categories:
+  - r
+  - biodiversity
+  - monitoring
+  - tutorial
+bibliography: references.bib
+# Kode belum dijalankan. Setelah dicoba dan berhasil, hapus dua baris di bawah ini lalu render.
+execute:
+  eval: false
+---
+
+<!-- Saran: tambahkan foto tim survei burung di titik hitung, lengkap dengan kredit © -->
+
+Setiap kali pulang dari survei lapangan, ada satu pertanyaan yang selalu menghantui saya: *apakah kami sudah menemukan semuanya?* Kami mungkin mencatat 63 jenis burung dalam satu minggu. Tapi apakah itu berarti di lokasi tersebut memang hanya ada 63 jenis? Atau sebenarnya ada 90 jenis, dan kami hanya belum beruntung bertemu sisanya?
+
+Pertanyaan ini bukan sekadar rasa penasaran. Di [tulisan tentang kredit biodiversitas](../../../03/09/mengukur-kredit-biodiversitas/index.qmd), saya menyinggung bahwa membandingkan jumlah spesies dari dua survei dengan usaha yang berbeda bisa sangat menyesatkan. Untungnya, ada alat yang dirancang khusus untuk menjawab pertanyaan ini: **kurva akumulasi spesies**.
+
+Tulisan ini adalah bagian pertama dari seri yang merujuk pada [Panduan Survei Kehati](https://github.com/FaunaFlora-IP/PanduanKehati), panduan survei keanekaragaman hayati yang kami susun di Fauna & Flora Indonesia Programme. Panduannya sendiri cukup lengkap dan teknis, jadi di blog ini saya akan mencoba membahasnya dengan cara yang lebih santai.
+
+# *The more you look, the more you find*
+
+Logika kurva akumulasi spesies sangat sederhana. Di awal survei, hampir setiap individu yang kamu catat adalah spesies baru. Lalu pelan-pelan, kamu mulai bertemu spesies yang sama berulang kali. Kurva jumlah spesies terhadap usaha survei akan naik tajam di awal, lalu melandai, dan idealnya mendatar.
+
+Kalau kurvanya sudah mendatar, artinya tambahan usaha survei tidak lagi menghasilkan banyak spesies baru. Survei kamu kemungkinan sudah cukup mewakili. Tapi kalau kurvanya masih menanjak, artinya masih banyak spesies yang menunggu untuk ditemukan.
+
+# Paket yang diperlukan
+
+Kita akan menggunakan paket [`iNEXT`](https://cran.r-project.org/package=iNEXT) [@hsieh2016], yang mengimplementasikan metode rarefaksi dan ekstrapolasi berbasis bilangan Hill [@chao2014]. Untuk estimator kekayaan jenis, kita juga akan memakai `SpadeR`.
+
+```{r load_library, message=FALSE, warning=FALSE}
+library(tidyverse)
+library(iNEXT)
+library(SpadeR)
+```
+
+# Memuat data
+
+Data yang digunakan adalah data simulasi survei burung dengan metode titik hitung yang juga dipakai di Panduan Survei Kehati. Datanya tersedia di GitHub, jadi kamu bisa langsung mencobanya.
+
+```{r load_data}
+download.file("https://github.com/ryanavri/Biodive-survey/raw/main/data_clean.RData",
+              "data_clean.RData", mode = "wb")
+load("data_clean.RData")
+
+# 'raw' berisi data burung, satu baris untuk satu individu yang tercatat
+glimpse(raw)
+```
+
+Perlu diingat, data ini adalah **data simulasi**. Hasilnya hanya untuk ilustrasi dan tidak menggambarkan kondisi lokasi mana pun.
+
+# Membuat kurva akumulasi
+
+`iNEXT` membutuhkan data kelimpahan, yaitu jumlah individu untuk setiap spesies. Kita cukup menghitungnya dengan `count()`.
+
+```{r inext_all}
+abund <- raw %>%
+  count(Scientific.Name) %>%
+  column_to_rownames(var = "Scientific.Name")
+
+out1 <- iNEXT(abund,
+              q = 0,                  # q = 0 berarti kekayaan jenis
+              datatype = "abundance",
+              conf = 0.95,
+              nboot = 100)            # tingkatkan untuk analisis sesungguhnya
+
+ggiNEXT(out1, type = 1) +
+  labs(x = "Jumlah individu", y = "Kekayaan jenis kumulatif") +
+  theme_bw()
+```
+
+Garis tebal pada grafik menunjukkan kurva hasil rarefaksi (interpolasi) berdasarkan data yang benar-benar kita kumpulkan. Garis putus-putus adalah ekstrapolasi, yaitu perkiraan jumlah spesies jika usaha survei ditambah, sedangkan area berbayang adalah selang kepercayaan 95%.
+
+Kalau kurvanya masih menanjak di ujung, seperti pada data simulasi ini, kamu bisa menyimpulkan bahwa survei belum menangkap seluruh kekayaan jenis di lokasi tersebut.
+
+# Berapa spesies yang belum ditemukan?
+
+Untuk memperkirakan jumlah spesies yang "seharusnya" ada, kita bisa memakai beberapa estimator, misalnya Chao1 [@chao1984]. Estimator ini bekerja dengan logika yang cukup elegan: spesies yang hanya tercatat satu kali (*singleton*) dan dua kali (*doubleton*) memberi petunjuk tentang berapa banyak spesies yang tidak tercatat sama sekali. Semakin banyak *singleton*, semakin besar kemungkinan masih ada spesies yang terlewat.
+
+```{r chao}
+out2 <- SpadeR::ChaoSpecies(abund, datatype = "abundance", k = 10, conf = 0.95)
+out2$Species_table
+```
+
+Di Panduan Survei Kehati, data simulasi ini menghasilkan estimasi hingga sekitar 90-an spesies, dari 63 spesies yang benar-benar tercatat. Artinya, mungkin sepertiga spesies di lokasi tersebut belum kita temui.
+
+<!-- CEK: setelah kode dijalankan, ganti angka di paragraf atas dengan hasil sebenarnya -->
+
+# Membandingkan antarlokasi
+
+Kegunaan lain `iNEXT` yang sangat penting adalah membandingkan kekayaan jenis antarlokasi secara adil. Misalnya, transek A mencatat 40 spesies dari 300 individu, sedangkan transek B mencatat 35 spesies dari 120 individu. Mana yang lebih kaya?
+
+Membandingkan angka mentah 40 dan 35 tidak adil, karena usahanya berbeda. Dengan `iNEXT`, kita bisa membandingkan keduanya pada jumlah individu yang sama, atau pada tingkat kelengkapan sampel (*sample coverage*) yang sama.
+
+```{r inext_transect}
+abund_tr <- raw %>%
+  count(Transect, Scientific.Name) %>%
+  pivot_wider(names_from = Transect, values_from = n, values_fill = 0) %>%
+  column_to_rownames(var = "Scientific.Name")
+
+out3 <- iNEXT(abund_tr, q = 0, datatype = "abundance", nboot = 100)
+
+# Kurva berdasarkan jumlah individu
+ggiNEXT(out3, type = 1) + theme_bw()
+
+# Kurva berdasarkan kelengkapan sampel
+ggiNEXT(out3, type = 3) + theme_bw()
+```
+
+Grafik dengan `type = 3` menunjukkan kekayaan jenis terhadap kelengkapan sampel. Membandingkan lokasi pada kelengkapan yang sama, misalnya 95%, sering kali lebih adil daripada membandingkan pada jumlah individu yang sama [@chao2012].
+
+# Penutup
+
+Kurva akumulasi spesies adalah salah satu alat paling sederhana sekaligus paling jujur dalam survei keanekaragaman hayati. Ia memaksa kita mengakui keterbatasan data kita sendiri. Jadi, sebelum menulis "di lokasi ini ditemukan 63 jenis burung" di laporanmu, coba tambahkan satu kalimat lagi: "dan diperkirakan masih ada sekian jenis yang belum terdeteksi".
+
+Di bagian berikutnya, kita akan beralih ke data kamera intai menggunakan paket `camtrapR`. Sampai jumpa!

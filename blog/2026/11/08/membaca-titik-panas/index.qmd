@@ -1,0 +1,56 @@
+---
+title: "Membaca Angka Titik Panas"
+description: "Catatan dari karhutla Oktober 2026, dan mengapa jumlah hotspot tidak sama dengan jumlah api"
+author:
+  - name: Ryan Avriandy
+date: "2026-11-08"
+draft: true
+categories:
+  - forest fire
+  - conservation
+  - remote sensing
+  - wildlife
+bibliography: references.bib
+---
+
+<!-- Saran: tambahkan foto atau peta sebaran hotspot di sini, lengkap dengan kredit © -->
+
+Akhir Oktober 2026, linimasa berita kita kembali diwarnai kata yang sudah terlalu akrab: karhutla. Dalam hitungan hari, angka titik panas (*hotspot*) nasional naik-turun seperti grafik saham. Pada 22 Oktober, Kementerian Kehutanan mencatat 1.350 *hotspot* dengan tingkat kepercayaan tinggi, dengan Kalimantan Tengah sebagai penyumbang terbesar. Dua hari kemudian, angkanya turun menjadi 317, lalu turun lagi menjadi 147 pada 25 Oktober ([Kemenhut, 25 Oktober 2026](https://www.kehutanan.go.id/news/hotspot-turun-1-019-titik-operasi-karhutla-dan-perlindungan-satwa-tetap-diperkuat-2)).
+
+Kabar turunnya angka tentu melegakan. Tapi sebagai orang yang sehari-hari bergelut dengan data, saya selalu tergelitik dengan satu pertanyaan: sebenarnya, apa yang dihitung oleh angka-angka itu?
+
+# *Hotspot is not a fire*
+
+Titik panas adalah anomali suhu yang terdeteksi oleh sensor satelit, seperti MODIS pada satelit Terra dan Aqua, atau VIIRS pada satelit SNPP dan NOAA-20. Ketika satu piksel citra jauh lebih panas dibanding sekitarnya, sistem akan menandainya sebagai *hotspot*.
+
+Artinya, satu *hotspot* belum tentu satu kebakaran. Satu kebakaran besar bisa terdeteksi sebagai puluhan titik, sedangkan kebakaran kecil di bawah tajuk atau tertutup asap tebal bisa sama sekali tidak terdeteksi. Di sisi lain, sumber panas lain seperti suar gas atau atap pabrik juga kadang ikut terdeteksi. Itulah mengapa Kemenhut sendiri menekankan bahwa angka tersebut adalah indikasi, yang tetap memerlukan verifikasi di lapangan.
+
+Satelit juga hanya "memotret" pada jam tertentu ketika melintas. Jika awan atau asap menutupi suatu wilayah, atau api sedang mengecil saat satelit lewat, maka api tersebut tidak tercatat pada hari itu.
+
+# *The fire beneath*
+
+Hal yang paling sering terlupakan adalah gambut. Api di lahan gambut tidak selalu menyala di permukaan. Ia bisa membara perlahan di bawah tanah, merambat di lapisan gambut yang kering, dan muncul kembali di tempat lain beberapa hari kemudian. Api seperti ini sering tidak cukup panas di permukaan untuk terdeteksi satelit, tetapi tetap menghasilkan asap pekat.
+
+Karena itu, turunnya angka *hotspot* setelah hujan atau operasi modifikasi cuaca belum tentu berarti apinya sudah padam. Pemadaman di gambut baru benar-benar tuntas ketika lapisan gambutnya kembali basah. Pada tahun 2015, kebakaran besar di Indonesia, yang sebagian besar terjadi di lahan gambut, melepaskan emisi karbon terbesar sejak 1997 [@huijnen2016]. Pelajaran dari tahun itu masih sangat relevan hingga hari ini.
+
+# Satwa di tengah asap
+
+Di balik angka-angka tersebut, ada penghuni hutan yang terdampak langsung. Kemenhut melaporkan bahwa sejak awal Agustus hingga pertengahan Oktober 2026, sebanyak 51 individu orangutan diselamatkan dari area terdampak kebakaran di Ketapang dan Kayong Utara, Kalimantan Barat. Pada 24 Oktober, dua orangutan jantan bernama Adil dan Gigih dilepasliarkan kembali setelah dievakuasi dari sebuah perkebunan sawit di Desa Laman Satong.
+
+Kisah penyelamatan seperti ini selalu menyentuh. Namun, penyelamatan hanyalah langkah darurat. Jika habitatnya terus terbakar atau terfragmentasi, satwa-satwa ini akan kembali terdesak keluar hutan, dan siklus yang sama akan terulang tahun depan.
+
+# Apa yang bisa kita lakukan dengan data ini?
+
+Data *hotspot* bersifat terbuka dan bisa diakses siapa saja, misalnya melalui [SiPongi](https://sipongi.kehutanan.go.id/) milik Kemenhut atau [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/). Dengan sedikit analisis, angka harian tersebut bisa diubah menjadi informasi yang lebih bermakna bagi pengelolaan, misalnya:
+
+1.  **Kebaruan**; Membedakan titik yang baru muncul dalam 24 jam terakhir dengan titik di lokasi yang sama dari hari-hari sebelumnya.
+2.  **Persistensi**; Mengidentifikasi kluster titik yang terus berulang dalam beberapa hari, yang bisa menjadi tanda api gambut yang belum padam.
+3.  **Paparan**; Melihat titik mana yang berada di dalam atau dekat kawasan konservasi, lahan gambut, atau habitat satwa penting, sehingga verifikasi lapangan bisa diprioritaskan.
+
+Di tulisan berikutnya, saya akan berbagi cara mengunduh dan memetakan data NASA FIRMS menggunakan R, sebagai langkah awal membangun sistem peringatan dini sederhana.
+
+# Penutup
+
+Angka *hotspot* adalah alat yang sangat berguna, tetapi ia bukan cerita lengkap. Turunnya angka bukan berarti masalah selesai, dan naiknya angka belum tentu berarti kebakaran baru. Yang kita butuhkan adalah kemampuan membaca angka tersebut dengan kritis, lalu memadukannya dengan informasi lapangan.
+
+Dan tentu saja, cara terbaik memadamkan api adalah tidak menyalakannya sejak awal. Jika kamu melihat asap, api, atau aktivitas pembakaran lahan di sekitarmu, segera laporkan kepada pihak berwenang.

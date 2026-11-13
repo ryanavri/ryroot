@@ -1,0 +1,68 @@
+---
+title: "Dibayar karena Tidak Menebang"
+description: "Mengenal Tropical Forest Forever Facility, dana abadi hutan tropis yang Indonesia ikut danai sebesar US$1 miliar"
+author:
+  - name: Ryan Avriandy
+date: "2026-12-08"
+draft: true
+categories:
+  - nature finance
+  - forest
+  - policy
+  - climate
+---
+
+<!-- Saran: tambahkan foto tajuk hutan dataran rendah dari drone, atau diagram alur dana TFFF, lengkap dengan kredit © -->
+
+Selama ini, hutan yang berdiri tegak sering kali "kalah harga" dibandingkan hutan yang ditebang. Kayu bisa dijual, lahan bisa ditanami sawit atau ditambang. Sedangkan hutan yang dibiarkan utuh? Manfaatnya besar, mulai dari air bersih, udara, hingga rumah bagi ribuan spesies, tapi tidak ada yang mengirimkan tagihan untuk jasa-jasa tersebut.
+
+Bagaimana kalau ada yang membayar negara-negara tropis hanya karena hutannya tetap berdiri? Itulah ide dasar dari *Tropical Forest Forever Facility* (TFFF), yang diluncurkan Brasil di COP30 Belém, setahun lalu. Dan Indonesia ikut menjanjikan dana sebesar US\$1 miliar, atau sekitar Rp16 triliun.
+
+# Bukan hibah, tapi investasi
+
+Kalau kamu membayangkan TFFF sebagai kotak donasi raksasa, bayangan itu kurang tepat. TFFF lebih mirip dana abadi (*endowment*) yang dikelola seperti dana investasi. Cara kerjanya kira-kira begini ([REDD-Monitor](https://reddmonitor.substack.com/p/the-tropical-forest-forever-facility-c2f); [TFFF FAQ, Juni 2026](https://tfff.earth/wp-content/uploads/2026/06/TFFF-FAQs-June-23-2026.pdf)):
+
+1.  Pemerintah dan filantropi menyetor "modal sponsor", dengan target jangka panjang sekitar US\$25 miliar.
+2.  Modal sponsor ini menjadi jaminan untuk menarik investor institusi dan swasta, dengan target sekitar US\$100 miliar. Totalnya menjadi sekitar US\$125 miliar.
+3.  Dana tersebut diinvestasikan, sebagian besar dalam obligasi negara berkembang, dengan harapan imbal hasil lebih tinggi dari biaya pinjamannya.
+4.  Selisih keuntungan (*spread*) inilah yang dibayarkan ke negara-negara tropis, maksimal sekitar US\$4 per hektar hutan yang masih berdiri setiap tahunnya.
+
+Analogi sederhananya, TFFF itu seperti deposito besar. Pokoknya tetap disimpan, dan hanya bunganya yang dibagikan untuk hutan.
+
+# Syarat dan ketentuan berlaku
+
+Tidak semua negara otomatis mendapat bayaran. Negara penerima harus menjaga laju deforestasinya di bawah 0,5% per tahun dan menunjukkan tren yang menurun. Pembayaran juga dipotong untuk setiap hektar hutan yang hilang atau terdegradasi, sehingga ada insentif untuk menjaga, bukan hanya untuk melapor.
+
+Satu ketentuan yang menurut saya patut diapresiasi: piagam yang disepakati dewan TFFF pada Juli 2026 menyebutkan bahwa **20% dari pembayaran** ke negara tropis harus disalurkan langsung kepada masyarakat adat dan komunitas lokal ([Climate Home News, 29 September 2026](https://www.climatechangenews.com/2026/09/29/brazil-confident-new-rainforest-fund-tfff-10bn-fund-finance/)). Mereka adalah penjaga hutan yang sering kali paling sedikit menerima manfaat dari skema pendanaan iklim.
+
+<!-- CEK: ambang deforestasi 0,5%, besaran potongan per hektar, dan mekanisme pemantauan dengan dokumen resmi TFFF -->
+
+# Indonesia: penerima sekaligus penyumbang
+
+Posisi Indonesia di TFFF cukup unik. Sebagai pemilik hutan tropis terbesar ketiga di dunia, Indonesia berpotensi menjadi salah satu penerima manfaat terbesar. Tapi di saat yang sama, Indonesia juga menjadi salah satu penyumbang modal terbesar dengan janji US\$1 miliar, setara dengan Brasil.
+
+Langkah ini memancing pertanyaan. Beberapa pengamat mempertanyakan dari mana sumber dananya dan bagaimana skema penyalurannya, mengingat ruang fiskal yang terbatas ([Katadata](https://katadata.co.id/amp/ekonomi-hijau/investasi-hijau/69391116665f0/indonesia-janjikan-rp16-triliun-ke-tfff-sumber-pendanaan-belum-jelas/)). Di sisi lain, ada juga yang melihatnya sebagai langkah diplomasi yang cerdas: Indonesia ingin duduk di meja sebagai mitra yang setara, bukan hanya sebagai penerima bantuan.
+
+# Masih jauh dari target
+
+Per akhir September 2026, TFFF baru mengamankan sekitar US\$7,3 miliar dari pemerintah, masih kurang US\$2,7 miliar dari target US\$10 miliar pada akhir tahun ini. Target ini penting, karena janji Norwegia sebesar US\$3 miliar bergantung pada tercapainya angka tersebut.
+
+Selain itu, para ahli memperkirakan pembayaran pertama ke negara-negara hutan kemungkinan **baru terjadi sekitar tahun 2028**, karena butuh waktu untuk menghimpun modal dan menghasilkan keuntungan investasi pertama ([Climate Home News, 20 Maret 2026](https://www.climatechangenews.com/2026/03/20/cop30-rainforest-fund-unlikely-to-make-first-payments-until-2028/)).
+
+<!-- CEK: perbarui angka pendanaan dengan hasil COP31 Antalya (9–20 November 2026) -->
+
+# Catatan kritis
+
+Sebagai skema baru, TFFF juga tidak lepas dari kritik:
+
+-   **Risiko investasi.** Pembayaran untuk hutan bergantung pada kinerja obligasi di pasar negara berkembang. Jika pasar sedang buruk, bayaran untuk hutan bisa menyusut, padahal investor dibayar lebih dulu.
+-   **Besaran insentif.** US\$4 per hektar per tahun mungkin cukup menarik untuk hutan yang memang tidak terancam, tapi apakah cukup untuk bersaing dengan keuntungan sawit atau tambang di hutan yang benar-benar terancam?
+-   **Apa yang diukur.** Tutupan hutan dari satelit adalah indikator yang praktis, tetapi hutan yang tajuknya utuh belum tentu satwanya masih ada. Fenomena hutan kosong (*empty forest*) akibat perburuan tidak akan terlihat dari citra satelit.
+
+Poin terakhir ini yang paling dekat dengan pekerjaan kita sebagai ekolog lapangan. Skema seperti TFFF akan jauh lebih kredibel jika dilengkapi dengan data keanekaragaman hayati dari darat: kamera intai, survei burung, perekam akustik, dan pengetahuan masyarakat setempat.
+
+# Penutup
+
+TFFF adalah eksperimen besar untuk menjawab pertanyaan lama: bisakah hutan yang berdiri lebih bernilai daripada hutan yang ditebang? Jawabannya belum ada, dan mungkin baru akan terlihat beberapa tahun lagi.
+
+Yang jelas, kalau skema ini berhasil, ia bisa mengubah cara dunia membiayai konservasi. Dan kalau gagal, setidaknya kita akan belajar banyak tentang apa yang tidak boleh diulang. Mari kita kawal bersama, terutama memastikan bahwa 20% untuk masyarakat adat dan lokal benar-benar sampai ke tangan yang tepat.

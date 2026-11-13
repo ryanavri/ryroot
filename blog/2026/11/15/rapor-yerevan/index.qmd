@@ -1,0 +1,66 @@
+---
+title: "Rapor Merah dari Yerevan"
+description: "COP17 Konvensi Keanekaragaman Hayati baru saja selesai. Dunia tertinggal di 22 dari 23 target, lalu apa?"
+author:
+  - name: Ryan Avriandy
+date: "2026-11-15"
+draft: true
+categories:
+  - biodiversity
+  - policy
+  - conservation
+  - nature finance
+---
+
+<!-- Saran: tambahkan infografis 23 target KMGBF atau foto lanskap Armenia/Indonesia, lengkap dengan kredit © -->
+
+Ingat masa sekolah ketika pembagian rapor tengah semester? Rasanya deg-degan, karena rapor itu bukan nilai akhir, tetapi cukup untuk tahu apakah kamu masih bisa mengejar ketertinggalan sebelum ujian akhir. Nah, akhir Oktober lalu dunia baru saja menerima rapor semacam itu untuk alam.
+
+Pada 19 sampai 31 Oktober 2026, negara-negara anggota Konvensi Keanekaragaman Hayati (CBD) berkumpul di Yerevan, Armenia, untuk COP17. Ini adalah pertemuan pertama yang secara resmi meninjau kemajuan *Kunming-Montreal Global Biodiversity Framework* (KMGBF), kesepakatan tahun 2022 yang berisi 23 target untuk tahun 2030. Hasilnya? Merah di hampir semua mata pelajaran.
+
+<!-- CEK: tanggal pembukaan COP17 (19 Oktober?) dengan situs resmi https://www.cbd.int/conferences/2026 -->
+
+# *Report card: 1 out of 23*
+
+Laporan global yang menjadi dasar peninjauan menyimpulkan bahwa dunia **tertinggal di 22 dari 23 target**. Keputusan peninjauan yang diadopsi di Yerevan "mencatat dengan keprihatinan mendalam" bahwa tanpa percepatan, target-target tersebut "tidak akan tercapai" pada 2030 ([Carbon Brief, 2026](https://www.carbonbrief.org/cop17-key-outcomes-agreed-at-the-un-biodiversity-conference-in-yerevan)).
+
+Beberapa angka dari laporan tersebut cukup menggambarkan situasinya:
+
+-   Hanya **45%** negara yang menerbitkan rencana aksi keanekaragaman hayati nasional (NBSAP) tepat waktu untuk diperhitungkan dalam peninjauan.
+-   **83%** negara sudah mengirimkan setidaknya satu target nasional.
+-   **66%** negara menyusun laporan nasionalnya.
+
+Menariknya, sistem warna dalam rapor ini bersifat relatif, bukan absolut. Warna hijau atau kuning ditentukan berdasarkan posisi suatu negara dibandingkan nilai tertinggi dan terendah di setiap indikator. Artinya, nilai 43% bisa saja berwarna hijau di satu indikator dan kuning di indikator lain. Jadi, kalau ada yang bangga dengan "rapor hijau", sebaiknya kita tanyakan dulu: hijau dibandingkan siapa?
+
+Respons bersama terhadap rapor ini kemudian dikenal sebagai *Yerevan Pathway*, yaitu bagian dari keputusan peninjauan yang mendesak negara-negara untuk mempercepat aksi dan menaikkan ambisinya.
+
+# *Show me the money*
+
+Seperti biasa, perdebatan paling panas ada di soal uang. KMGBF menargetkan negara maju menyalurkan setidaknya US\$20 miliar per tahun untuk alam ke negara berkembang pada 2025. Target ini terlewat.
+
+Kelompok negara JUSCANZ (antara lain Jepang, Amerika Serikat, Kanada, Australia dan Selandia Baru) mendorong agar daftar negara penyumbang diperluas, misalnya dengan memasukkan Tiongkok, Arab Saudi, Qatar atau India. Kompromi akhirnya cukup lunak: negara yang ingin dianggap sebagai penyumbang cukup "menyatakan minat" sebelum COP18. Kontribusi dari negara berkembang tetap bersifat sukarela.
+
+Lalu bagaimana dengan dana baru khusus keanekaragaman hayati, yang sudah lama diminta negara berkembang? Keputusannya ditunda lagi ke COP18 di Ekuador pada 2028. Di sisi lain, Sekretariat CBD mencatat hampir US\$2 miliar komitmen pendanaan baru selama konferensi, termasuk sekitar US\$560 juta melalui GEF-9 dan dana GBFF, serta US\$500 juta melalui *Species Recovery Alliance* ([Sekretariat CBD, 31 Oktober 2026](https://www.cbd.int/doc/press/2026/pr-2026-10-31-cop17-en.pdf)).
+
+Sebagai perbandingan, pemerintah di seluruh dunia diperkirakan menghabiskan hingga US\$1,8 triliun per tahun untuk subsidi yang berpotensi merusak alam. Target 18 KMGBF meminta subsidi tersebut dikurangi setidaknya US\$500 miliar per tahun pada 2030. Satu kelompok baru, *Friends of Target 18*, dibentuk di Yerevan untuk mendorongnya.
+
+# Kabar lain dari Yerevan
+
+Ada beberapa keputusan lain yang patut kamu ketahui:
+
+-   **Badan tetap untuk masyarakat adat.** Badan subsidiari Pasal 8(j) yang dibentuk di Cali pada 2024 akhirnya punya aturan main, yang diberi nama *Sevan Guidelines*.
+-   **Indikator dan metrik "State of Nature".** Ini terdengar teknis, tetapi penting bagi kita yang bekerja dengan data lapangan. Indikator inilah yang nantinya menentukan bagaimana kemajuan konservasi diukur dan dilaporkan.
+-   **Kredit biodiversitas.** Uni Eropa meluncurkan forum *Friends of Credits for Nature and Biodiversity*, dan Indonesia termasuk salah satu negara pendukungnya. Saya sudah membahasnya di [tulisan sebelumnya](../../22/kredit-biodiversitas/index.qmd).
+-   **Iklim dan keanekaragaman hayati.** Pedoman sukarela untuk solusi berbasis alam (*nature-based solutions*) diadopsi. Namun, rujukan pada laporan IPBES tentang perubahan transformatif justru dihapus dari teks, dan sebagian pengamat menilai ada kemunduran dibandingkan kesepakatan di Cali.
+
+# Bagaimana dengan Indonesia?
+
+Indonesia sempat disorot di Yerevan, sayangnya bukan karena prestasi. Para aktivis mengangkat nasib orangutan tapanuli, kera besar paling langka di dunia, yang populasinya diperkirakan berkurang sekitar 7% akibat longsor setelah Siklon Senyar menerjang Sumatra pada November 2025. Saya akan menulis lebih jauh tentang ini dalam waktu dekat.
+
+<!-- CEK: status dan isi IBSAP (NBSAP Indonesia) terbaru serta target nasional yang sudah dikirim ke CBD -->
+
+# Penutup
+
+Rapor tengah semester memang bukan akhir segalanya. Masih ada empat tahun menuju 2030. Tapi kita juga tahu bagaimana rasanya mengejar ketertinggalan di semester akhir: jarang berhasil kalau cara belajarnya tidak berubah.
+
+Pertanyaan untuk kita semua, baik peneliti, praktisi maupun pembuat kebijakan, adalah sederhana: apa yang akan kita lakukan *berbeda* mulai besok? Karena alam tidak membaca dokumen keputusan COP, alam hanya merespons apa yang terjadi di lapangan.

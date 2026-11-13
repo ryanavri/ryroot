@@ -1,0 +1,67 @@
+---
+title: "Ketika Alam Masuk Laporan Keuangan"
+description: "ISSB sedang menyusun panduan pengungkapan risiko alam bagi perusahaan. Apa itu, dan kenapa ekolog perlu peduli?"
+author:
+  - name: Ryan Avriandy
+date: "2027-02-09"
+draft: true
+categories:
+  - nature finance
+  - policy
+  - business
+  - biodiversity
+---
+
+<!-- Saran: tambahkan ilustrasi laporan tahunan perusahaan dengan latar hutan/sungai, lengkap dengan kredit © -->
+
+Laporan tahunan perusahaan biasanya berisi angka-angka yang membuat sebagian besar dari kita mengantuk: pendapatan, laba bersih, utang, aset. Tapi beberapa tahun terakhir, ada bab baru yang semakin tebal di laporan-laporan tersebut, yaitu laporan keberlanjutan. Awalnya isinya soal emisi karbon. Sekarang, giliran alam yang mulai diminta masuk.
+
+Pada Oktober 2026, *International Sustainability Standards Board* (ISSB), lembaga yang menyusun standar pelaporan keberlanjutan global, menerbitkan rancangan panduan baru: *Practice Statement 1 Nature-related Disclosures*. Masa konsultasi publiknya berakhir pada **19 Februari 2027**, sepuluh hari dari sekarang ([IFRS Foundation](https://www.ifrs.org/projects/work-plan/biodiversity-ecosystems-and-ecosystem-services/ed-cl-nature-related-disclosures/)).
+
+Kenapa ekolog lapangan seperti saya perlu peduli dengan dokumen akuntansi? Mari kita bahas.
+
+# Dari karbon ke keanekaragaman hayati
+
+Untuk memahami langkah ISSB ini, kita perlu mundur sedikit. Pada 2023, ISSB menerbitkan dua standar pertamanya: IFRS S1 tentang pengungkapan keberlanjutan secara umum, dan IFRS S2 tentang iklim. Banyak negara mulai mengadopsinya, termasuk Indonesia.
+
+<!-- CEK: status adopsi IFRS S1/S2 di Indonesia (PSPK oleh DSPK IAI) dan tanggal efektifnya -->
+
+Di tahun yang sama, *Taskforce on Nature-related Financial Disclosures* (TNFD) merilis rekomendasinya: kerangka kerja bagi perusahaan untuk melaporkan ketergantungan, dampak, risiko dan peluang yang berkaitan dengan alam. Salah satu alat utamanya adalah pendekatan **LEAP**:
+
+-   **L**ocate: di mana bisnis kita bersentuhan dengan alam?
+-   **E**valuate: apa saja ketergantungan dan dampaknya?
+-   **A**ssess: apa risiko dan peluangnya bagi bisnis?
+-   **P**repare: bagaimana kita meresponsnya dan melaporkannya?
+
+Rancangan ISSB yang baru ini banyak mengambil dari kerja TNFD. Bedanya, panduan ISSB akan menjadi bagian dari sistem standar akuntansi global, sehingga peluangnya untuk diadopsi oleh regulator di berbagai negara jauh lebih besar.
+
+# Bukan standar baru, tapi panduan
+
+Perlu dicatat, rancangan ini berbentuk *Practice Statement*, bukan standar baru. Ia memberikan panduan tentang bagaimana perusahaan dapat melaporkan informasi terkait alam di bawah IFRS S1, yang sebenarnya sudah mewajibkan pengungkapan semua risiko keberlanjutan yang material, termasuk yang berkaitan dengan alam. ISSB juga menanyakan dalam konsultasinya apakah materi ini sebaiknya tetap menjadi panduan atau dijadikan standar tersendiri.
+
+Bagi orang awam, perbedaan ini mungkin terdengar remeh. Tapi dalam dunia regulasi, perbedaan antara "panduan" dan "standar" bisa menentukan apakah sesuatu itu wajib atau sekadar dianjurkan.
+
+# Kenapa ekolog perlu peduli?
+
+Ingat angka dari [laporan IPBES](../../../../2026/12/22/ipbes-bisnis-alam/index.qmd) tentang bisnis dan keanekaragaman hayati? Kurang dari 1% perusahaan yang tercatat di bursa melaporkan seberapa penting alam bagi bisnis mereka. Kalau panduan ISSB ini diadopsi secara luas, angka itu berpotensi naik drastis.
+
+Dan ketika ribuan perusahaan mulai diminta melaporkan kondisi alam di sekitar operasinya, mereka akan membutuhkan:
+
+-   **Data dasar** (*baseline*) keanekaragaman hayati di lokasi operasi dan rantai pasoknya.
+-   **Indikator** yang bisa dipantau dari waktu ke waktu, misalnya tutupan habitat, kekayaan jenis, atau okupansi spesies kunci.
+-   **Metode** yang bisa diulang dan diverifikasi oleh pihak ketiga.
+-   **Orang** yang mampu merancang survei, mengelola data, dan menginterpretasikannya.
+
+Itu semua adalah pekerjaan ekolog. Selama ini, survei keanekaragaman hayati di konsesi sering dianggap sebagai syarat administrasi untuk AMDAL atau sertifikasi. Ke depan, data tersebut bisa menjadi bagian dari informasi yang dibaca oleh investor dan bank.
+
+# Hati-hati dengan *greenwashing*
+
+Tentu saja, ada risikonya. Pelaporan yang lebih banyak tidak otomatis berarti alam yang lebih baik. Perusahaan bisa saja melaporkan dengan sangat rapi, lengkap dengan grafik dan peta yang indah, sementara di lapangan tidak ada yang berubah.
+
+Ada juga risiko bahwa indikator yang dipilih hanya yang mudah diukur, misalnya luas kawasan konservasi di dalam konsesi, bukan yang benar-benar mencerminkan kondisi keanekaragaman hayati. Di sinilah peran ilmuwan dan praktisi menjadi penting: memastikan bahwa yang dilaporkan bukan hanya angka yang bagus, tetapi angka yang bermakna.
+
+# Penutup
+
+Saya selalu percaya bahwa salah satu alasan alam terus rusak adalah karena nilainya tidak pernah muncul di neraca. Langkah ISSB ini mungkin terlihat kecil dan sangat teknis, tetapi ia bisa menjadi pintu masuk agar alam mulai diperhitungkan dalam keputusan bisnis.
+
+Jadi, kalau kamu seorang ekolog, mungkin sudah saatnya belajar sedikit tentang bahasa akuntansi. Dan kalau kamu bekerja di bidang keuangan, mungkin sudah saatnya ikut ke lapangan sesekali. Karena ke depan, dua dunia ini akan semakin sering bertemu.

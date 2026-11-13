@@ -1,0 +1,67 @@
+---
+title: "Rp33 untuk Merusak, Rp1 untuk Memulihkan"
+description: "Membaca laporan IPBES tentang bisnis dan keanekaragaman hayati, dan kenapa ini penting bagi Indonesia"
+author:
+  - name: Ryan Avriandy
+date: "2026-12-22"
+draft: true
+categories:
+  - biodiversity
+  - nature finance
+  - policy
+  - science
+bibliography: references.bib
+---
+
+<!-- Saran: tambahkan grafik perbandingan aliran dana US$7,3 triliun vs US$220 miliar, atau foto lanskap industri dan hutan, lengkap dengan kredit © -->
+
+Kalau kamu mengikuti isu iklim, pasti kenal IPCC, panel ilmuwan yang laporannya selalu jadi rujukan di setiap konferensi iklim. Tapi tahukah kamu bahwa keanekaragaman hayati juga punya "IPCC"-nya sendiri? Namanya IPBES, singkatan dari *Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services*.
+
+Februari lalu, di sebuah bekas stasiun kereta di Manchester, Inggris, lebih dari 150 pemerintah menyetujui laporan terbaru IPBES tentang **bisnis dan keanekaragaman hayati** [@ipbes2026business]. Laporan ini mungkin tidak seheboh laporan iklim, tetapi isinya menurut saya sangat penting, terutama bagi negara seperti Indonesia yang ekonominya sangat bergantung pada alam.
+
+# Angka yang bikin geleng-geleng
+
+Mari mulai dari angka yang paling mencolok. Pada tahun 2023, aliran dana global yang berdampak **negatif langsung** terhadap alam diperkirakan mencapai **US\$7,3 triliun**. Sekitar US\$4,9 triliun berasal dari sektor swasta, dan sekitar US\$2,4 triliun dari subsidi pemerintah yang merusak lingkungan.
+
+Sementara itu, dana yang mengalir ke kegiatan yang **positif** bagi alam hanya sekitar **US\$220 miliar** ([Nature-based Solutions Initiative, Februari 2026](https://www.naturebasedsolutionsinitiative.org/news/ipbes12-business-biodiversity/)).
+
+Kalau dihitung, perbandingannya sekitar 33 banding 1. Artinya, untuk setiap Rp1 yang dikeluarkan untuk memulihkan alam, ada sekitar Rp33 yang mengalir untuk merusaknya. Ibarat menimba air dari perahu bocor dengan sendok, sementara lubangnya terus diperbesar.
+
+<!-- CEK: angka US$7,3 triliun, US$4,9 triliun, US$2,4 triliun dan US$220 miliar dengan Summary for Policymakers IPBES -->
+
+# Semua bisnis bergantung pada alam
+
+Pesan utama laporan ini sebenarnya sederhana: **semua bisnis bergantung pada dan berdampak terhadap keanekaragaman hayati**. Bukan hanya perusahaan kayu atau perkebunan. Bank yang memberi kredit ke perkebunan, perusahaan makanan yang membeli minyak sawit, bahkan perusahaan teknologi yang membutuhkan air untuk mendinginkan pusat datanya.
+
+Laporan ini juga menyebut bahwa era memperlakukan kerusakan alam sebagai "eksternalitas", yaitu biaya yang ditanggung pihak lain dan tidak masuk hitungan perusahaan, sudah harus berakhir. Hilangnya keanekaragaman hayati adalah **risiko sistemik** bagi bisnis itu sendiri. Ketika penyerbuk hilang, hasil panen turun. Ketika hutan di hulu rusak, pasokan air untuk pabrik terganggu.
+
+Masalahnya, kurang dari **1%** perusahaan yang tercatat di bursa melaporkan seberapa penting alam bagi bisnis mereka. Kita tidak bisa mengelola sesuatu yang tidak pernah kita ukur.
+
+# Lalu apa yang harus dilakukan?
+
+Yang saya suka dari laporan ini, IPBES tidak berhenti di diagnosis. Laporan ini merangkum **25 langkah praktis untuk bisnis** dan lebih dari **100 langkah** untuk pemerintah, lembaga keuangan dan masyarakat sipil. Beberapa di antaranya:
+
+-   **Mengukur dan melaporkan** ketergantungan serta dampak terhadap alam, bukan hanya emisi karbon.
+-   **Menghindari dulu, baru memulihkan.** Prinsip hierarki mitigasi tetap menjadi kunci: hindari, minimalkan, pulihkan, dan baru terakhir kompensasi.
+-   **Mengalihkan subsidi** yang merusak ke kegiatan yang memulihkan.
+-   **Melihat peluang** dalam restorasi dan solusi berbasis alam, yang juga bisa menjadi sumber bisnis baru.
+
+Laporan ini juga menyoroti satu fakta yang sangat relevan bagi Indonesia: pembangunan industri mengancam sekitar 60% wilayah masyarakat adat di dunia, dan hampir seperempat wilayah adat menghadapi tekanan tinggi dari eksploitasi sumber daya.
+
+# Satu dari rangkaian laporan
+
+Laporan bisnis ini melengkapi dua laporan IPBES sebelumnya yang disetujui di Windhoek, Namibia, pada Desember 2024. Laporan *Nexus* membahas keterkaitan antara keanekaragaman hayati, air, pangan, kesehatan dan perubahan iklim [@ipbes2024nexus]. Sedangkan laporan *Transformative Change* membahas perubahan mendasar dalam cara kita memandang dan berinteraksi dengan alam [@ipbes2024transformative].
+
+Sayangnya, seperti yang saya tulis di [Rapor Merah dari Yerevan](../../../11/15/rapor-yerevan/index.qmd), rujukan pada laporan perubahan transformatif justru dihapus dari teks keputusan COP17. Ini menunjukkan bahwa jarak antara sains dan kebijakan masih cukup lebar.
+
+# Apa artinya bagi Indonesia?
+
+Ekonomi Indonesia sangat bergantung pada sektor berbasis lahan dan laut: perkebunan, kehutanan, pertambangan, perikanan. Artinya, risiko yang disebut IPBES bukanlah risiko abstrak bagi kita. Ketika pembeli dan investor global mulai meminta data tentang dampak terhadap alam, perusahaan Indonesia yang tidak siap bisa kehilangan pasar.
+
+Di sisi lain, ini juga peluang. Kebutuhan akan data keanekaragaman hayati yang kredibel akan semakin besar. Pengetahuan tentang cara melakukan survei, mengelola data, dan menganalisisnya, yang sering saya bahas di blog ini, akan semakin dibutuhkan, bukan hanya di dunia akademik, tapi juga di dunia bisnis.
+
+# Penutup
+
+Perbandingan 33 banding 1 itu terus terngiang di kepala saya. Kita sering merasa kekurangan dana untuk konservasi, padahal masalahnya mungkin bukan pada jumlah uang di dunia, tapi pada arah alirannya.
+
+Jadi, lain kali kamu mendengar perusahaan mengklaim "ramah lingkungan", coba tanyakan: berapa yang dikeluarkan untuk alam, dan berapa yang dikeluarkan *dari* alam? Laporan IPBES ini memberi kita alat untuk mulai bertanya.

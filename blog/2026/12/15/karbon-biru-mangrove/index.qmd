@@ -1,0 +1,64 @@
+---
+title: "Karbon Biru di Akar Mangrove"
+description: "Mengapa hutan mangrove Asia Tenggara begitu penting bagi iklim, dan mengapa memulihkannya tidak semudah menanam bibit"
+author:
+  - name: Ryan Avriandy
+date: "2026-12-15"
+draft: true
+categories:
+  - blue carbon
+  - climate change
+  - conservation
+  - mangrove
+bibliography: references.bib
+---
+
+<!-- Saran: tambahkan foto mangrove dari lapangan di sini, lengkap dengan kredit © -->
+
+Hampir setiap tahun, linimasa media sosial kita dipenuhi foto kegiatan "tanam mangrove". Rombongan berseragam, sepatu bot penuh lumpur, dan ratusan bibit *Rhizophora* yang ditancapkan berbaris rapi di pinggir pantai. Kegiatannya tentu baik. Tapi pernahkah kamu bertanya, berapa banyak dari bibit itu yang masih hidup setahun kemudian? Dan mengapa mangrove begitu sering disebut-sebut dalam pembicaraan tentang perubahan iklim?
+
+Jawabannya ada pada dua kata: karbon biru.
+
+# Apa itu karbon biru?
+
+Karbon biru (*blue carbon*) adalah karbon yang diserap dan disimpan oleh ekosistem pesisir bervegetasi, yaitu mangrove, padang lamun, dan rawa payau (*salt marsh*) [@mcleod2011]. Disebut "biru" untuk membedakannya dengan karbon "hijau" yang disimpan oleh hutan daratan.
+
+Yang membuat ekosistem ini istimewa bukanlah luasnya. Luas mangrove dunia hanya sebagian sangat kecil dari luas hutan daratan. Keistimewaannya ada pada kemampuan menyimpan karbon dalam jumlah yang sangat besar per hektarnya, dan menyimpannya dalam waktu yang sangat lama.
+
+# *The mud vault*
+
+Studi klasik oleh @donato2011 mengukur cadangan karbon di 25 hutan mangrove di kawasan Indo-Pasifik, termasuk Indonesia. Hasilnya, hutan mangrove menyimpan rata-rata sekitar 1.000 ton karbon per hektar, menjadikannya salah satu hutan terkaya karbon di daerah tropis.
+
+Bagian yang menarik, sebagian besar karbon tersebut tidak berada di batang atau daun, melainkan terkubur di dalam lumpur. Tanah mangrove yang tergenang air laut miskin oksigen, sehingga sisa-sisa akar dan serasah terurai sangat lambat. Selama ratusan hingga ribuan tahun, karbon terus menumpuk di bawah lapisan lumpur, seperti brankas yang terkunci rapat. Pada banyak lokasi, porsi karbon di dalam tanah ini mencapai sebagian besar dari total cadangan karbon ekosistemnya.
+
+Konsekuensinya, ketika mangrove ditebang dan tanahnya digali, misalnya untuk tambak, brankas itu terbuka. Karbon yang tersimpan selama berabad-abad bisa terlepas ke atmosfer dalam hitungan tahun.
+
+# Indonesia, raksasa karbon biru
+
+Kalau berbicara tentang mangrove, Indonesia adalah pemain utama. Asia Tenggara merupakan salah satu kawasan dengan hutan mangrove terluas di dunia, dan Indonesia memiliki porsi terbesar di dalamnya.
+
+@murdiyarso2015 memperkirakan hutan mangrove Indonesia menyimpan sekitar 3,14 miliar ton karbon, kira-kira sepertiga dari cadangan karbon ekosistem pesisir dunia. Namun, studi yang sama juga menunjukkan sisi gelapnya: Indonesia telah kehilangan sebagian besar hutan mangrovenya dalam tiga dekade terakhir, terutama akibat konversi menjadi tambak. Hilangnya mangrove ini menyumbang emisi yang tidak sedikit, sehingga mencegah kerusakan mangrove yang tersisa merupakan salah satu cara paling efektif bagi Indonesia untuk mengurangi emisi dari sektor lahan.
+
+Pesannya sederhana: melindungi mangrove yang masih ada jauh lebih murah dan lebih efektif dibandingkan menanam kembali yang sudah hilang.
+
+# *Planting is not restoring*
+
+Lalu bagaimana dengan rehabilitasi? Di sinilah tantangannya. Menanam bibit adalah bagian yang paling mudah. Bagian yang sulit adalah memastikan bibit itu tumbuh menjadi hutan.
+
+Banyak kegiatan penanaman gagal karena bibit ditanam di lokasi yang salah, misalnya di dataran lumpur yang terlalu dalam tergenang, atau di area yang memang secara alami bukan habitat mangrove. Kegagalan lain datang dari faktor non-biologis yang justru sering lebih menentukan:
+
+1.  **Kepemilikan lahan**; Siapa pemilik lahan bekas tambak tersebut? Apakah pemiliknya bersedia lahannya dikembalikan menjadi hutan?
+2.  **Hak atas karbon**; Jika kelak ada pendanaan karbon, siapa yang berhak menerima manfaatnya?
+3.  **Pendanaan jangka panjang**; Pemeliharaan dan pemantauan butuh biaya bertahun-tahun, bukan hanya pada hari penanaman.
+4.  **Kapasitas kelembagaan**; Siapa yang bertanggung jawab memantau, dan dengan protokol apa?
+5.  **Penghitungan ganda**; Penurunan emisi yang sama tidak boleh diklaim dua kali, misalnya oleh proyek kredit karbon sekaligus dalam laporan emisi nasional.
+
+Kajian oleh @stankovic2023 juga menunjukkan bahwa data karbon biru di Asia Selatan dan Asia Tenggara masih timpang: banyak lokasi belum memiliki pengukuran lapangan yang memadai. Padahal, tanpa data dasar yang baik, sulit untuk mengetahui berapa sebenarnya manfaat iklim dari sebuah proyek.
+
+Dengan kata lain, peta "lokasi yang cocok secara biofisik" untuk restorasi mangrove bisa sangat luas, tetapi peta "lokasi yang benar-benar bisa direstorasi" jauh lebih sempit setelah faktor sosial, ekonomi dan tata kelola diperhitungkan.
+
+# Penutup
+
+Mangrove adalah contoh sempurna bagaimana konservasi, iklim dan kesejahteraan masyarakat pesisir saling terkait. Ia melindungi pantai dari abrasi, menjadi tempat pemijahan ikan dan udang, sekaligus menyimpan karbon dalam jumlah luar biasa di dalam lumpurnya.
+
+Jadi, lain kali kamu diajak ikut kegiatan tanam mangrove, jangan berhenti di foto bersama. Coba tanyakan: siapa yang akan merawat bibit ini? Apakah lokasinya memang cocok? Dan apakah ada yang akan kembali untuk memantaunya tahun depan? Karena pada akhirnya, yang menyimpan karbon bukanlah bibit yang kita tanam, melainkan hutan yang berhasil tumbuh.
