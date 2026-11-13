@@ -10,6 +10,9 @@ project:
   render:
     - "*.qmd"
 
+  resources:
+    - google5031dd5c4765557a.html
+
 execute:
   freeze: auto
 
@@ -18,12 +21,15 @@ csl: files/bib/apa-single-spaced.csl
 language: files/bib/language-id.yml
 
 # Metadata stuff
-pagetitle: "Ryroot"
-description-meta: "Wildlife ecologist from the rain city"
+# (no global pagetitle/description-meta: each page sets its own title and description)
 author-meta: "Ryroot"
 
 website:
   title: "Ryroot"
+  site-url: https://ryroot.netlify.app
+  description: "Wildlife ecologist from the rain city"
+  open-graph: true
+  twitter-card: true
   
   navbar:
     pinned: true
@@ -61,3 +67,5 @@ format:
     reference-location: margin
     footnotes-hover: true
     highlight-style: monokai
+    include-in-header:
+      - html/google-verification.html

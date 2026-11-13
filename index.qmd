@@ -1,4 +1,6 @@
 ---
+pagetitle: "Ryroot"
+description: "Ryroot: catatan ekologi satwa liar, konservasi, dan R untuk ekologi dari Bogor, kota hujan."
 about:
   template: jolla
   image: "images/Djawatan.jpg"

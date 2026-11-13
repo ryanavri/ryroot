@@ -1,8 +1,18 @@
 ---
 title: "Blog"
 author: ""
-description-meta: "Ryroot's blog"
+description: "Tulisan Ryroot tentang ekologi satwa liar, konservasi, sains warga, dan tutorial R untuk ekolog."
 listing:
+  - id: posts_2027
+    contents: "2027/**/index.qmd"
+    sort: "date desc"
+    template: ../html/blog/listing.ejs
+    categories: true
+  - id: posts_2026
+    contents: "2026/**/index.qmd"
+    sort: "date desc"
+    template: ../html/blog/listing.ejs
+    categories: true
   - id: posts_2025
     contents: "2025/**/index.qmd"
     sort: "date desc"
@@ -25,6 +35,14 @@ date-format: "MMMM D, YYYY"
 code-tools: false
 comments: false
 ---
+
+## 2027
+::: {#posts_2027}
+:::
+
+## 2026
+::: {#posts_2026}
+:::
 
 ## 2025
 ::: {#posts_2025}
