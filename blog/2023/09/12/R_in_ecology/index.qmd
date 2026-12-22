@@ -1,6 +1,6 @@
 ---
 title: "Menggunakan R dalam kajian ekologi"
-description: ""
+description: "Mengapa banyak ekolog memakai R untuk analisis data: kelebihan, kekurangan, dan perannya dalam penelitian ekologi yang transparan"
 author:
   - name: Ryan Avriandy
 date: "2023-09-12"
@@ -25,7 +25,7 @@ R merupakan salah satu bahasa pemrograman yang banyak dipakai oleh ekologi, kare
 
 Penelitian yang dilakukan oleh @lai2019evaluating menunjukan bahwa sekitar 33% artikel ilmiah dalam jurnal-jurnal ekologi pada rentang tahun 2008 - 2017 secara eksplisit menggunakan R dalam analisisnya. Bahkan, dalam dua tahun terakhir, lebih dari 50% artikel ekologi menggunakan R. Banyak jurnal ekologi juga mengharuskan penulis untuk menyediakan *code* dalam publikasinya [@hampton2017skills; @nosek2015promoting; @mislan2016elevating].
 
-![Persentase artikel ilmiah yang menggunakan R dalam 30 jurnal ekologi utama dari tahun 2008 hingga 2017 [@lai2019evaluating]](fig-0001.jpg)
+![Persentase artikel ilmiah yang menggunakan R dalam 30 jurnal ekologi utama dari tahun 2008 hingga 2017 [@lai2019evaluating]](fig-0001.jpg){fig-alt="Grafik persentase artikel di 30 jurnal ekologi yang memakai R, naik dari 2008 sampai 2017"}
 
 Dengan menyediakan *code* dalam publikasi, data-data sensitif yang biasanya ada di dalam kajian ekologi dapat tetap terlindungi sementara proses analisisnya dapat dibagikan untuk menciptakan lingkungan akademik yang lebih transparan.
 
@@ -35,7 +35,7 @@ R dalam ekologi digunakan mulai dari analisis komposisi spesies dan multivariat 
 
 Tantangan utama dalam mempelajari R adalah kurva pembelajarannya yang curam. Namun, banyak sumber belajar yang dapat membantu Anda memulai. Anda dapat memilih metode pembelajaran yang sesuai dengan preferensi Anda:
 
-![Kurva pembelajaran, waktu yang dibutuhkan untuk mempelajari R (©[techvidan](https://techvidvan.com/tutorials/pros-and-cons-of-r/))](fig-0002.jpg)
+![Kurva pembelajaran, waktu yang dibutuhkan untuk mempelajari R (©[techvidan](https://techvidvan.com/tutorials/pros-and-cons-of-r/))](fig-0002.jpg){fig-alt="Grafik kurva pembelajaran R dibandingkan waktu belajar"}
 
 Beruntungnya, diluar sana banyak material pembelajaran yang dapat digunakan untuk memulai dan dapat diakses dengan gratis. Sebagai permulaan, untuk mempelajari R dari awal, kalian dapat merujuk pada sumber-sumber berikut ini;
 
@@ -68,3 +68,8 @@ Selain karena R merupakan program yang gratis, kelebihan lain yang ditawarkan ad
 # Penutup
 
 Penggunaan R dalam ekologi telah berkembang pesat dalam beberapa tahun terakhir karena transparansi, reproduksibilitas, dan kekuatan analisisnya. Meskipun ada kurva pembelajaran yang curam, manfaat jangka panjangnya dalam penelitian ekologi membuatnya menjadi alat yang berharga bagi praktisi ekologi
+
+## Baca juga
+
+- [Mengakses Data Ekologi](../../../../2024/04/16/ecologydatainr/index.qmd)
+- [Membaca Data Jalur GPS di R](../../../../2023/10/20/gpxdatainr/index.qmd)

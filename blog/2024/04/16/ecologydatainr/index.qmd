@@ -1,6 +1,6 @@
 ---
 title: "Mengakses Data Ekologi"
-description: "Bagaimana mengakses berbagai sumber data yang tersedia di publik"
+description: "Cara mengakses data ekologi publik dari GBIF, eBird, dan iNaturalist langsung di R, lengkap dengan contoh kode"
 author:
   - name: Ryan Avriandy
 date: "2024-04-16"
@@ -42,7 +42,7 @@ library(mapview)
 library(sf)
 ```
 
-![Burung kuntul besar, 2 dewasa dan 1 anakan © Lip Kee](Ardea_alba_modesta.jpg){fig-align="center"}
+![Burung kuntul besar, 2 dewasa dan 1 anakan © Lip Kee](Ardea_alba_modesta.jpg){fig-align="center" fig-alt="Dua burung kuntul besar dewasa dan satu anakan di sarang"}
 
 Dalam contoh fungsi dibawah ini, kita akan mengunduh data tentang burung kuntul besar (*Ardea alba*) di Indonesia. Data ini kita saring berdasarkan temuan langsung yang memiliki informasi koordinat. Kita membatasi pengunduhan hanya pada 300 temuan terbaru untuk mempersingkat waktu pengunduhan. Perlu dicatat, semakin banyak jumlah temuan yang kita batasi, proses pengunduhan akan semakin memakan waktu.
 
@@ -156,3 +156,8 @@ Dalam konteks penggunaan data dari *platform* tersebut, penting untuk menghormat
 Mengakses data ekologi melalui platform seperti GBIF memberikan peluang besar bagi para peneliti dan praktisi untuk memahami pola distribusi spesies, dampak perubahan lingkungan, dan berbagai aspek penting keanekaragaman hayati. Dengan memanfaatkan alat seperti paket `rgbif` dalam R, proses pengunduhan, analisis, hingga visualisasi data menjadi jauh lebih efisien dan terstruktur.
 
 Namun, penting untuk diingat bahwa penggunaan data ini datang dengan tanggung jawab. Kutipan sumber data yang akurat tidak hanya menghormati kontribusi komunitas ilmiah dan individu yang berbagi data, tetapi juga mendorong kolaborasi yang lebih baik dalam upaya global untuk konservasi keanekaragaman hayati.
+
+## Baca juga
+
+- [Menggunakan R dalam kajian ekologi](../../../../2023/09/12/R_in_ecology/index.qmd)
+- [Sains Warga](../../../../2024/12/03/sains-warga/index.qmd)

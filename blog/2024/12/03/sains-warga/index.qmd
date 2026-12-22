@@ -1,6 +1,6 @@
 ---
 title: "Sains Warga"
-description: "Gotong Royong Mengungkap Keanekaragaman Hayati"
+description: "Apa itu sains warga (citizen science) dan bagaimana pengamatan warga lewat GBIF dan iNaturalist membantu mendata keanekaragaman hayati"
 author:
   - name: Ryan Avriandy
 date: "2024-12-03"
@@ -16,7 +16,7 @@ bibliography: references.bib
 
 Pada tahun 1880, seorang guru di Mississippi bernama **Wells Cooke** memulai langkah sederhana yang kemudian menjadi tonggak sejarah dalam penelitian keanekaragaman hayati. Ia mencatat pola migrasi burung di wilayahnya. Menyadari pentingnya data tersebut, Cooke mengajak pengamat burung amatir lainnya untuk berpartisipasi dalam mengumpulkan informasi serupa.
 
-![Wells Woodbridge Cooke © Jessica Zelt et al](img14.jpg){fig-align="center"}
+![Wells Woodbridge Cooke © Jessica Zelt et al](img14.jpg){fig-align="center" fig-alt="Foto Wells Woodbridge Cooke, pelopor pencatatan migrasi burung oleh warga"}
 
 Empat tahun kemudian, pada tahun 1884, **American Ornithologists’ Union** memberikan dukungan penuh terhadap inisiatif ini. Dukungan tersebut memungkinkan terbentuknya jaringan pengamat burung yang tersebar luas di seluruh Amerika Serikat dan Kanada. Para pengamat burung amatir mulai mencatat hasil observasi mereka, menciptakan kumpulan data yang sangat besar dan beragam. Selama 90 tahun berikutnya, hingga tahun 1970, lebih dari 3.000 relawan telah mengumpulkan sekitar 6 juta catatan observasi terkait 800 spesies burung, meliputi pola migrasi dan status populasi.
 
@@ -50,7 +50,7 @@ Secara kolektif, data dan artikel ilmiah yang dihasilkan dari sains warga memung
 
 Meskipun sains warga telah membuktikan potensinya dalam mendukung penelitian ekologi dan konservasi, inisiatif ini juga menghadapi berbagai tantangan. Salah satu tantangan utama adalah **ketimpangan taksonomi**.
 
-![Total temuan per kelas taksonomi di basis data GBIF [@callaghan2020]](biaa131fig1.JPG){fig-align="center"}
+![Total temuan per kelas taksonomi di basis data GBIF [@callaghan2020]](biaa131fig1.JPG){fig-align="center" fig-alt="Grafik jumlah temuan per kelas taksonomi di GBIF"}
 
 Secara umum, satwa invertebrata cenderung kurang terwakili dalam basis data keanekaragaman hayati, sedangkan dalam kelompok vertebrata, burung dan mamalia cenderung lebih terwakili [@troudet2017]. Beberapa alasan untuk ketimpangan taksonomi semacam ini cukup jelas, beberapa organisme lebih sulit untuk dipelajari dibandingkan yang lain karena sulit ditemukan atau diidentifikasi hingga sulitnya literatur mengenai satwa invertebrata.
 
@@ -58,7 +58,7 @@ Salah satu cara potensial untuk meminimalkan bias taksonomi adalah dengan menera
 
 Tantangan lain adalah **ketimpangan geografis**, di mana sebagian besar data sains warga berasal dari wilayah dengan infrastruktur teknologi yang lebih baik, sementara kawasan yang kaya akan keanekaragaman hayati, seperti Asia Tenggara dan Afrika, justru sering kurang terwakili. Hal ini menciptakan bias yang dapat menghambat pemahaman global tentang pola keanekaragaman hayati.
 
-![Total temuan di GBIF per kapita, negara-negara eropa dan amerika utara memiliki rekaman yang jauh lebih banyak dibandingkan negara-negara afrika dan asia tenggara [@callaghan2020]](biaa131fig12.jpeg){fig-align="center"}
+![Total temuan di GBIF per kapita, negara-negara eropa dan amerika utara memiliki rekaman yang jauh lebih banyak dibandingkan negara-negara afrika dan asia tenggara [@callaghan2020]](biaa131fig12.jpeg){fig-align="center" fig-alt="Peta jumlah temuan GBIF per kapita di tiap negara"}
 
 Banyak wilayah terpencil atau terisolasi di dunia yang jarang jarang dikunjungi oleh ilmuwan tradisional maupun peserta sains warga. Selain itu, banyak negara tidak memiliki sumber daya ekonomi yang memadai untuk mendukung lembaga penelitian ilmiah. Akibatnya, basis data ilmiah global sering kali memiliki kekurangan data yang parah di wilayah-wilayah tertentu. Namun, dengan menggabungkan sains warga dan sains profesional, daerah-daerah berkembang dan terpencil dapat memetakan keanekaragaman hayati mereka tanpa harus membangun institusi penelitian tradisional. Sains warga juga memberi peluang kepada masyarakat lokal untuk mendokumentasikan keanekaragaman hayati mereka, sekaligus memanfaatkan catatan dari penggemar keanekaragaman hayati yang sedang berlibur [@mieras2017]
 
@@ -69,3 +69,8 @@ Ekowisata, terutama di wilayah terpencil, merupakan industri yang terus berkemba
 Sains warga membuka peluang bagi setiap individu untuk berkontribusi dalam penelitian ilmiah, tanpa harus menjadi seorang ilmuwan. Dengan melibatkan diri dalam kegiatan ini, Anda tidak hanya membantu memperluas cakupan data ilmiah, tetapi juga menjadi bagian dari upaya global untuk melestarikan keanekaragaman hayati. Apakah Anda seorang pengamat burung, penggemar serangga, atau sekadar pecinta alam, kontribusi Anda, sekecil apa pun, dapat membantu menjawab pertanyaan besar tentang ekosistem kita.
 
 Di Indonesia, terdapat banyak platform yang mendukung sains warga, seperti [Burungnesia](https://play.google.com/store/apps/details?id=com.sikebo.burungnesia.citizenScience2&hl=en), [Akar (Amati Sangkar)](https://play.google.com/store/apps/details?id=com.pasarnesia.app), [GO-ARK](http://perhimpunanherpetologi.com/go-ark/), [kupunesia](https://play.google.com/store/apps/details?id=org.kupunesia&hl=id), dan masih banyak lagi. Jadikan observasi dan dokumentasi Anda lebih bermakna dengan berkontribusi melalui salah satu platform tersebut. Bersama, kita dapat mengurangi kesenjangan data, memperkuat pemahaman tentang keanekaragaman hayati, dan mendorong aksi nyata untuk menghadapi tantangan lingkungan di masa depan.
+
+## Baca juga
+
+- [Mengakses Data Ekologi](../../../../2024/04/16/ecologydatainr/index.qmd)
+- [Ketika Sepatu Bot Digantikan Keyboard](../../../../2025/03/27/kembali-ke-lapang/index.qmd)

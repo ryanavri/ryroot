@@ -7,9 +7,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Ryroot">
-<meta name="description" content="Ryroot’s blog">
+<meta name="description" content="Tulisan Ryroot tentang ekologi satwa liar, konservasi, sains warga, dan tutorial R untuk ekolog.">
 
-<title>Ryroot</title>
+<title>Blog – Ryroot</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -81,6 +81,62 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-posts_2027 .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: [{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: [],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-posts_2027'] = new List('listing-posts_2027', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-posts_2026 .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-project','listing-execute','listing-bibliography','listing-csl','listing-language','listing-author-meta','listing-website','listing-format','listing-engines','listing-date-format','listing-title-block-banner','listing-toc','listing-toc-title','listing-toc-location','listing-freeze','listing-title','listing-description','listing-author','listing-date','listing-categories','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-execute","listing-bibliography","listing-csl","listing-language","listing-author-meta","listing-website","listing-format","listing-engines","listing-date-format","listing-title-block-banner","listing-toc","listing-toc-title","listing-toc-location","listing-freeze","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-posts_2026'] = new List('listing-posts_2026', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
     const listingTargetEl = window.document.querySelector('#listing-posts_2025 .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
@@ -88,9 +144,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-project','listing-execute','listing-bibliography','listing-csl','listing-language','listing-pagetitle','listing-description-meta','listing-author-meta','listing-website','listing-format','listing-engines','listing-date-format','listing-title-block-banner','listing-toc','listing-toc-title','listing-toc-location','listing-freeze','listing-title','listing-description','listing-author','listing-date','listing-categories','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-project','listing-execute','listing-bibliography','listing-csl','listing-language','listing-author-meta','listing-website','listing-format','listing-engines','listing-date-format','listing-title-block-banner','listing-toc','listing-toc-title','listing-toc-location','listing-freeze','listing-title','listing-description','listing-author','listing-date','listing-categories','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-execute","listing-bibliography","listing-csl","listing-language","listing-pagetitle","listing-description-meta","listing-author-meta","listing-website","listing-format","listing-engines","listing-date-format","listing-title-block-banner","listing-toc","listing-toc-title","listing-toc-location","listing-freeze","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+      searchColumns: ["listing-project","listing-execute","listing-bibliography","listing-csl","listing-language","listing-author-meta","listing-website","listing-format","listing-engines","listing-date-format","listing-title-block-banner","listing-toc","listing-toc-title","listing-toc-location","listing-freeze","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -116,9 +172,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-project','listing-execute','listing-bibliography','listing-csl','listing-language','listing-pagetitle','listing-description-meta','listing-author-meta','listing-website','listing-format','listing-engines','listing-date-format','listing-title-block-banner','listing-toc','listing-toc-title','listing-toc-location','listing-freeze','listing-title','listing-description','listing-author','listing-date','listing-categories','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-project','listing-execute','listing-bibliography','listing-csl','listing-language','listing-author-meta','listing-website','listing-format','listing-engines','listing-date-format','listing-title-block-banner','listing-toc','listing-toc-title','listing-toc-location','listing-freeze','listing-title','listing-description','listing-author','listing-date','listing-categories','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-execute","listing-bibliography","listing-csl","listing-language","listing-pagetitle","listing-description-meta","listing-author-meta","listing-website","listing-format","listing-engines","listing-date-format","listing-title-block-banner","listing-toc","listing-toc-title","listing-toc-location","listing-freeze","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+      searchColumns: ["listing-project","listing-execute","listing-bibliography","listing-csl","listing-language","listing-author-meta","listing-website","listing-format","listing-engines","listing-date-format","listing-title-block-banner","listing-toc","listing-toc-title","listing-toc-location","listing-freeze","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -144,9 +200,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-project','listing-execute','listing-bibliography','listing-csl','listing-language','listing-pagetitle','listing-description-meta','listing-author-meta','listing-website','listing-format','listing-engines','listing-date-format','listing-title-block-banner','listing-toc','listing-toc-title','listing-toc-location','listing-freeze','listing-title','listing-description','listing-author','listing-date','listing-categories','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-project','listing-execute','listing-bibliography','listing-csl','listing-language','listing-author-meta','listing-website','listing-format','listing-engines','listing-date-format','listing-title-block-banner','listing-toc','listing-toc-title','listing-toc-location','listing-freeze','listing-title','listing-description','listing-author','listing-date','listing-categories','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-execute","listing-bibliography","listing-csl","listing-language","listing-pagetitle","listing-description-meta","listing-author-meta","listing-website","listing-format","listing-engines","listing-date-format","listing-title-block-banner","listing-toc","listing-toc-title","listing-toc-location","listing-freeze","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+      searchColumns: ["listing-project","listing-execute","listing-bibliography","listing-csl","listing-language","listing-author-meta","listing-website","listing-format","listing-engines","listing-date-format","listing-title-block-banner","listing-toc","listing-toc-title","listing-toc-location","listing-freeze","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -169,6 +225,8 @@ ul.task-list li input[type="checkbox"] {
         background: #212529;
       }
 </style>
+<meta name="google-site-verification" content="IoQ87gc3oq25DR65I6cQwb_Vx4mk1JN0tzvrPALsJvw">
+
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -200,6 +258,12 @@ window.Quarto = {
 };
 </script>
 
+<meta property="og:title" content="Blog – Ryroot">
+<meta property="og:description" content="Tulisan Ryroot tentang ekologi satwa liar, konservasi, sains warga, dan tutorial R untuk ekolog.">
+<meta property="og:site_name" content="Ryroot">
+<meta name="twitter:title" content="Blog – Ryroot">
+<meta name="twitter:description" content="Tulisan Ryroot tentang ekologi satwa liar, konservasi, sains warga, dan tutorial R untuk ekolog.">
+<meta name="twitter:card" content="summary">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -254,7 +318,12 @@ window.Quarto = {
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-page-left">
       <h1 class="title">Blog</h1>
-                      </div>
+                  <div>
+        <div class="description">
+          Tulisan Ryroot tentang ekologi satwa liar, konservasi, sains warga, dan tutorial R untuk ekolog.
+        </div>
+      </div>
+                </div>
   </div>
     
   
@@ -274,12 +343,14 @@ window.Quarto = {
     <h2 id="toc-title">Year</h2>
    
   <ul>
-  <li><a href="#section" id="toc-section" class="nav-link active" data-scroll-target="#section">2025</a></li>
-  <li><a href="#section-1" id="toc-section-1" class="nav-link" data-scroll-target="#section-1">2024</a></li>
-  <li><a href="#section-2" id="toc-section-2" class="nav-link" data-scroll-target="#section-2">2023</a></li>
+  <li><a href="#section" id="toc-section" class="nav-link active" data-scroll-target="#section">2027</a></li>
+  <li><a href="#section-1" id="toc-section-1" class="nav-link" data-scroll-target="#section-1">2026</a></li>
+  <li><a href="#section-2" id="toc-section-2" class="nav-link" data-scroll-target="#section-2">2025</a></li>
+  <li><a href="#section-3" id="toc-section-3" class="nav-link" data-scroll-target="#section-3">2024</a></li>
+  <li><a href="#section-4" id="toc-section-4" class="nav-link" data-scroll-target="#section-4">2023</a></li>
   </ul>
 </nav>
-    <h5 class="quarto-listing-category-title">Kategori</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">Semua <span class="quarto-category-count">(7)</span></div><div class="category" data-category="YmlvZGl2ZXJzaXR5">biodiversity <span class="quarto-category-count">(3)</span></div><div class="category" data-category="Y2l0aXplbiUyMHNjaWVuY2U=">citizen science <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y29uc2VydmF0aW9u">conservation <span class="quarto-category-count">(3)</span></div><div class="category" data-category="ZGF0YSUyMHNjaWVuY2U=">data science <span class="quarto-category-count">(2)</span></div><div class="category" data-category="ZGF0YS12aXo=">data-viz <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ZWNvbG9neQ==">ecology <span class="quarto-category-count">(6)</span></div><div class="category" data-category="ZXh0aW5jdGlvbg==">extinction <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Z2lz">gis <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bGVhZmxldA==">leaflet <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bmF0dXJhbCUyMGhpc3Rvcnk=">natural history <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bmF0dXJlJTIwY29ubmVjdGlvbg==">nature connection <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cg==">r <span class="quarto-category-count">(3)</span></div><div class="category" data-category="c3RhdGlzdGljcw==">statistics <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c3RyYXZh">strava <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dHV0b3JpYWw=">tutorial <span class="quarto-category-count">(1)</span></div><div class="category" data-category="d2lsZGxpZmUlMjBiaW9sb2d5">wildlife biology <span class="quarto-category-count">(1)</span></div><div class="category" data-category="d2lsZGxpZmUlMjByZXNlYXJjaA==">wildlife research <span class="quarto-category-count">(1)</span></div><div class="category" data-category="em9vbG9neQ==">zoology <span class="quarto-category-count">(1)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Kategori</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">Semua <span class="quarto-category-count">(8)</span></div><div class="category" data-category="YmlvZGl2ZXJzaXR5">biodiversity <span class="quarto-category-count">(3)</span></div><div class="category" data-category="Y2l0aXplbiUyMHNjaWVuY2U=">citizen science <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y29uc2VydmF0aW9u">conservation <span class="quarto-category-count">(3)</span></div><div class="category" data-category="ZGF0YSUyMHNjaWVuY2U=">data science <span class="quarto-category-count">(2)</span></div><div class="category" data-category="ZGF0YS12aXo=">data-viz <span class="quarto-category-count">(2)</span></div><div class="category" data-category="ZWNvbG9neQ==">ecology <span class="quarto-category-count">(6)</span></div><div class="category" data-category="ZXh0aW5jdGlvbg==">extinction <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Z2dhbmltYXRl">gganimate <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Z2lz">gis <span class="quarto-category-count">(2)</span></div><div class="category" data-category="bGVhZmxldA==">leaflet <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bmF0dXJhbCUyMGhpc3Rvcnk=">natural history <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bmF0dXJlJTIwY29ubmVjdGlvbg==">nature connection <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cg==">r <span class="quarto-category-count">(4)</span></div><div class="category" data-category="c3RhdGlzdGljcw==">statistics <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c3RyYXZh">strava <span class="quarto-category-count">(2)</span></div><div class="category" data-category="dHV0b3JpYWw=">tutorial <span class="quarto-category-count">(1)</span></div><div class="category" data-category="d2lsZGxpZmUlMjBiaW9sb2d5">wildlife biology <span class="quarto-category-count">(1)</span></div><div class="category" data-category="d2lsZGxpZmUlMjByZXNlYXJjaA==">wildlife research <span class="quarto-category-count">(1)</span></div><div class="category" data-category="em9vbG9neQ==">zoology <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
 <main class="content quarto-banner-title-block column-page-left" id="quarto-document-content">
 
@@ -288,13 +359,70 @@ window.Quarto = {
 
 
 <section id="section" class="level2">
-<h2 class="anchored" data-anchor-id="section">2025</h2>
+<h2 class="anchored" data-anchor-id="section">2027</h2>
+<div id="listing-posts_2027" class="quarto-listing quarto-listing-container-custom">
+<div class="list blog">
+    
+</div>
+<div class="listing-no-matching d-none">Tidak ada yang cocok</div>
+</div>
+</section>
+<section id="section-1" class="level2">
+<h2 class="anchored" data-anchor-id="section-1">2026</h2>
+<div id="listing-posts_2026" class="quarto-listing quarto-listing-container-custom">
+<div class="list blog">
+    
+    <div class="blog-entry" data-index="0" data-categories="ciUyQ2dpcyUyQ2RhdGEtdml6JTJDZ2dhbmltYXRlJTJDc3RyYXZh" data-listing-date-sort="1793466000000" data-listing-file-modified-sort="1797203388650" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="937">
+        <div class="metadata">          
+            <p class="date listing-date">November 1, 2026</p>
+        </div>
+        <div class="body">
+            <p class="title listing-title"><a href="../blog/2026/11/01/animasi-gpx/index.html">Menganimasikan Rute GPX di R</a></p>
+
+            
+            <div class="post-categories listing-categories">
+                
+                <div class="post-category listing-category" onclick="window.quartoListingCategory('r'); return false;">
+                    r
+                </div>
+                
+                <div class="post-category listing-category" onclick="window.quartoListingCategory('gis'); return false;">
+                    gis
+                </div>
+                
+                <div class="post-category listing-category" onclick="window.quartoListingCategory('data-viz'); return false;">
+                    data-viz
+                </div>
+                
+                <div class="post-category listing-category" onclick="window.quartoListingCategory('gganimate'); return false;">
+                    gganimate
+                </div>
+                
+                <div class="post-category listing-category" onclick="window.quartoListingCategory('strava'); return false;">
+                    strava
+                </div>
+                
+            </div>
+            
+
+            <p class="description listing-description">Tutorial menganimasikan rute GPX dari Strava di R dengan gganimate, dari jalur di peta sampai profil elevasi</p>
+            
+        </div>
+        
+    </div>
+    
+</div>
+<div class="listing-no-matching d-none">Tidak ada yang cocok</div>
+</div>
+</section>
+<section id="section-2" class="level2">
+<h2 class="anchored" data-anchor-id="section-2">2025</h2>
 <div id="listing-posts_2025" class="quarto-listing quarto-listing-container-custom">
 <div class="list blog">
     
-    <div class="blog-entry" data-index="0" data-categories="YmlvZGl2ZXJzaXR5JTJDbmF0dXJlJTIwY29ubmVjdGlvbiUyQ2NvbnNlcnZhdGlvbiUyQ2Vjb2xvZ3k=" data-listing-date-sort="1804006800000" data-listing-file-modified-sort="1794559037853" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="727">
+    <div class="blog-entry" data-index="0" data-categories="YmlvZGl2ZXJzaXR5JTJDbmF0dXJlJTIwY29ubmVjdGlvbiUyQ2NvbnNlcnZhdGlvbiUyQ2Vjb2xvZ3k=" data-listing-date-sort="1743008400000" data-listing-file-modified-sort="1797203388650" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="743">
         <div class="metadata">          
-            <p class="date listing-date">March 3, 2027</p>
+            <p class="date listing-date">March 27, 2025</p>
         </div>
         <div class="body">
             <p class="title listing-title"><a href="../blog/2025/03/27/kembali-ke-lapang/index.html">Ketika Sepatu Bot Digantikan Keyboard</a></p>
@@ -321,7 +449,7 @@ window.Quarto = {
             </div>
             
 
-            <p class="description listing-description">Mengapa Ahli Ekologi Perlu Kembali ke Lapangan</p>
+            <p class="description listing-description">Mengapa penelitian ekologi makin jarang turun ke lapangan, dan kenapa ahli ekologi perlu kembali ke kerja lapangan</p>
             
         </div>
         
@@ -331,12 +459,12 @@ window.Quarto = {
 <div class="listing-no-matching d-none">Tidak ada yang cocok</div>
 </div>
 </section>
-<section id="section-1" class="level2">
-<h2 class="anchored" data-anchor-id="section-1">2024</h2>
+<section id="section-3" class="level2">
+<h2 class="anchored" data-anchor-id="section-3">2024</h2>
 <div id="listing-posts_2024" class="quarto-listing quarto-listing-container-custom">
 <div class="list blog">
     
-    <div class="blog-entry" data-index="0" data-categories="YmlvZGl2ZXJzaXR5JTJDY2l0aXplbiUyMHNjaWVuY2UlMkNjb25zZXJ2YXRpb24lMkNlY29sb2d5" data-listing-date-sort="1733158800000" data-listing-file-modified-sort="1794559037851" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1169">
+    <div class="blog-entry" data-index="0" data-categories="YmlvZGl2ZXJzaXR5JTJDY2l0aXplbiUyMHNjaWVuY2UlMkNjb25zZXJ2YXRpb24lMkNlY29sb2d5" data-listing-date-sort="1733158800000" data-listing-file-modified-sort="1797203388650" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1206">
         <div class="metadata">          
             <p class="date listing-date">December 3, 2024</p>
         </div>
@@ -365,13 +493,13 @@ window.Quarto = {
             </div>
             
 
-            <p class="description listing-description">Gotong Royong Mengungkap Keanekaragaman Hayati</p>
+            <p class="description listing-description">Apa itu sains warga (citizen science) dan bagaimana pengamatan warga lewat GBIF dan iNaturalist membantu mendata keanekaragaman hayati</p>
             
         </div>
         
     </div>
     
-    <div class="blog-entry" data-index="1" data-categories="ZGF0YSUyMHNjaWVuY2UlMkNlY29sb2d5JTJDciUyQ3R1dG9yaWFs" data-listing-date-sort="1713200400000" data-listing-file-modified-sort="1794559037836" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1316">
+    <div class="blog-entry" data-index="1" data-categories="ZGF0YSUyMHNjaWVuY2UlMkNlY29sb2d5JTJDciUyQ3R1dG9yaWFs" data-listing-date-sort="1713200400000" data-listing-file-modified-sort="1797203388650" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1335">
         <div class="metadata">          
             <p class="date listing-date">April 16, 2024</p>
         </div>
@@ -400,13 +528,13 @@ window.Quarto = {
             </div>
             
 
-            <p class="description listing-description">Bagaimana mengakses berbagai sumber data yang tersedia di publik</p>
+            <p class="description listing-description">Cara mengakses data ekologi publik dari GBIF, eBird, dan iNaturalist langsung di R, lengkap dengan contoh kode</p>
             
         </div>
         
     </div>
     
-    <div class="blog-entry" data-index="2" data-categories="Y29uc2VydmF0aW9uJTJDZWNvbG9neSUyQ2V4dGluY3Rpb24lMkN3aWxkbGlmZSUyMHJlc2VhcmNoJTJDem9vbG9neQ==" data-listing-date-sort="1713200400000" data-listing-file-modified-sort="1794559037840" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="668">
+    <div class="blog-entry" data-index="2" data-categories="Y29uc2VydmF0aW9uJTJDZWNvbG9neSUyQ2V4dGluY3Rpb24lMkN3aWxkbGlmZSUyMHJlc2VhcmNoJTJDem9vbG9neQ==" data-listing-date-sort="1713200400000" data-listing-file-modified-sort="1797203388650" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="695">
         <div class="metadata">          
             <p class="date listing-date">April 16, 2024</p>
         </div>
@@ -439,7 +567,7 @@ window.Quarto = {
             </div>
             
 
-            <p class="description listing-description">Spesies yang ditemukan kembali setelah dianggap punah</p>
+            <p class="description listing-description">Apa itu spesies Lazarus: satwa yang ditemukan kembali setelah dianggap punah, dan dilemanya bagi konservasi</p>
             
         </div>
         
@@ -449,12 +577,12 @@ window.Quarto = {
 <div class="listing-no-matching d-none">Tidak ada yang cocok</div>
 </div>
 </section>
-<section id="section-2" class="level2">
-<h2 class="anchored" data-anchor-id="section-2">2023</h2>
+<section id="section-4" class="level2">
+<h2 class="anchored" data-anchor-id="section-4">2023</h2>
 <div id="listing-posts_2023" class="quarto-listing quarto-listing-container-custom">
 <div class="list blog">
     
-    <div class="blog-entry" data-index="0" data-categories="ciUyQ2dpcyUyQ2xlYWZsZXQlMkNkYXRhLXZpeiUyQ3N0cmF2YQ==" data-listing-date-sort="1697734800000" data-listing-file-modified-sort="1794559037834" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1057">
+    <div class="blog-entry" data-index="0" data-categories="ciUyQ2dpcyUyQ2xlYWZsZXQlMkNkYXRhLXZpeiUyQ3N0cmF2YQ==" data-listing-date-sort="1697734800000" data-listing-file-modified-sort="1797203388649" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1069">
         <div class="metadata">          
             <p class="date listing-date">October 20, 2023</p>
         </div>
@@ -487,13 +615,13 @@ window.Quarto = {
             </div>
             
 
-            <p class="description listing-description">Visualisasi dan pemetaan jalur menggunakan R </p>
+            <p class="description listing-description">Tutorial membaca file GPX dari Strava di R, lalu memetakan jalur dan profil elevasinya dengan leaflet</p>
             
         </div>
         
     </div>
     
-    <div class="blog-entry" data-index="1" data-categories="ZWNvbG9neSUyQ2Jpb2RpdmVyc2l0eSUyQ25hdHVyYWwlMjBoaXN0b3J5JTJDd2lsZGxpZmUlMjBiaW9sb2d5" data-listing-date-sort="1694970000000" data-listing-file-modified-sort="1794559037709" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="732">
+    <div class="blog-entry" data-index="1" data-categories="ZWNvbG9neSUyQ2Jpb2RpdmVyc2l0eSUyQ25hdHVyYWwlMjBoaXN0b3J5JTJDd2lsZGxpZmUlMjBiaW9sb2d5" data-listing-date-sort="1694970000000" data-listing-file-modified-sort="1797203388647" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="755">
         <div class="metadata">          
             <p class="date listing-date">September 18, 2023</p>
         </div>
@@ -522,13 +650,13 @@ window.Quarto = {
             </div>
             
 
-            <p class="description listing-description">Bagaimana tanaman menumpang di kotoran hewan</p>
+            <p class="description listing-description">Apa itu diploendozoochory: cara biji tumbuhan menyebar lewat kotoran hewan, bahkan lewat dua hewan sekaligus</p>
             
         </div>
         
     </div>
     
-    <div class="blog-entry" data-index="2" data-categories="ZGF0YSUyMHNjaWVuY2UlMkNlY29sb2d5JTJDciUyQ3N0YXRpc3RpY3M=" data-listing-date-sort="1694451600000" data-listing-file-modified-sort="1794559037701" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="860">
+    <div class="blog-entry" data-index="2" data-categories="ZGF0YSUyMHNjaWVuY2UlMkNlY29sb2d5JTJDciUyQ3N0YXRpc3RpY3M=" data-listing-date-sort="1694451600000" data-listing-file-modified-sort="1797203388642" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="891">
         <div class="metadata">          
             <p class="date listing-date">September 12, 2023</p>
         </div>
@@ -557,7 +685,7 @@ window.Quarto = {
             </div>
             
 
-            <p class="description listing-description">Ekologi, yang merupakan studi tentang interaksi antara organisme dan lingkungannya, adalah bidang yang bergantung pada analisis data untuk memahami sistem ekologi yang…<em></em><em></em></p>
+            <p class="description listing-description">Mengapa banyak ekolog memakai R untuk analisis data: kelebihan, kekurangan, dan perannya dalam penelitian ekologi yang transparan</p>
             
         </div>
         

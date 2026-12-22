@@ -5,8 +5,8 @@
 <meta name="generator" content="quarto-1.10.19">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 <meta name="author" content="Ryroot">
-<meta name="description" content="Wildlife ecologist from the rain city">
-<title>Ryroot</title>
+<meta name="description" content="Visualisasi dan pemetaan jalur menggunakan R">
+<title>Membaca Data Jalur GPS di R – Ryroot</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -111,11 +111,24 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         background: #212529;
       }
 </style>
+<meta name="google-site-verification" content="IoQ87gc3oq25DR65I6cQwb_Vx4mk1JN0tzvrPALsJvw">
 <link href="../../../../../site_libs/htmltools-fill-0.5.8.1/fill.css" rel="stylesheet">
 <script src="../../../../../site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script><script src="../../../../../site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><link href="../../../../../site_libs/leaflet-1.3.1/leaflet.css" rel="stylesheet">
 <script src="../../../../../site_libs/leaflet-1.3.1/leaflet.js"></script><link href="../../../../../site_libs/leafletfix-1.0.0/leafletfix.css" rel="stylesheet">
 <script src="../../../../../site_libs/proj4-2.6.2/proj4.min.js"></script><script src="../../../../../site_libs/Proj4Leaflet-1.0.1/proj4leaflet.js"></script><link href="../../../../../site_libs/rstudio_leaflet-1.3.1/rstudio_leaflet.css" rel="stylesheet">
 <script src="../../../../../site_libs/leaflet-binding-2.2.2/leaflet.js"></script>
+<meta property="og:title" content="Membaca Data Jalur GPS di R – Ryroot">
+<meta property="og:description" content="Tutorial membaca file GPX dari Strava di R, lalu memetakan jalur dan profil elevasinya dengan leaflet">
+<meta property="og:image" content="https://ryroot.netlify.app/blog/2023/10/20/gpxdatainr/index_files/figure-html/plot_gpstrack-1.png">
+<meta property="og:site_name" content="Ryroot">
+<meta property="og:image:height" content="960">
+<meta property="og:image:width" content="1344">
+<meta name="twitter:title" content="Membaca Data Jalur GPS di R – Ryroot">
+<meta name="twitter:description" content="Tutorial membaca file GPX dari Strava di R, lalu memetakan jalur dan profil elevasinya dengan leaflet">
+<meta name="twitter:image" content="https://ryroot.netlify.app/blog/2023/10/20/gpxdatainr/index_files/figure-html/plot_gpstrack-1.png">
+<meta name="twitter:image-height" content="960">
+<meta name="twitter:image-width" content="1344">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body class="floating nav-fixed quarto-light">
 
@@ -882,7 +895,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Kode Sumber</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Membaca Data Jalur GPS di R"</span></span>
-<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="an">description:</span><span class="co"> "Visualisasi dan pemetaan jalur menggunakan R "</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="an">description:</span><span class="co"> "Tutorial membaca file GPX dari Strava di R, lalu memetakan jalur dan profil elevasinya dengan leaflet"</span></span>
 <span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="an">author:</span></span>
 <span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a><span class="co">  - name: Ryan Avriandy</span></span>
 <span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a><span class="an">date:</span><span class="co"> "2023-10-20"</span></span>
@@ -1098,7 +1111,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb11-216"><a href="#cb11-216" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb11-217"><a href="#cb11-217" aria-hidden="true" tabindex="-1"></a><span class="fu"># Penutup</span></span>
 <span id="cb11-218"><a href="#cb11-218" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb11-219"><a href="#cb11-219" aria-hidden="true" tabindex="-1"></a>Contoh diatas merupakan salah satu hal yang bisa dilakukan oleh R dengan data GPX. Kedepannya mungkin saya akan berbagi cara bagaimana meganimasikan rute tersebut.</span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+<span id="cb11-219"><a href="#cb11-219" aria-hidden="true" tabindex="-1"></a>Contoh diatas merupakan salah satu hal yang bisa dilakukan oleh R dengan data GPX. Kedepannya mungkin saya akan berbagi cara bagaimana meganimasikan rute tersebut.</span>
+<span id="cb11-220"><a href="#cb11-220" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-221"><a href="#cb11-221" aria-hidden="true" tabindex="-1"></a><span class="fu">## Baca juga</span></span>
+<span id="cb11-222"><a href="#cb11-222" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-223"><a href="#cb11-223" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">Menganimasikan Rute GPX di R</span><span class="co">](../../../../2026/11/01/animasi-gpx/index.qmd)</span></span>
+<span id="cb11-224"><a href="#cb11-224" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">Menggunakan R dalam kajian ekologi</span><span class="co">](../../../../2023/09/12/R_in_ecology/index.qmd)</span></span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
 <footer class="footer"><div class="nav-footer">

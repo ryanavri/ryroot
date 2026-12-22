@@ -1,6 +1,6 @@
 ---
 title: "Membaca Data Jalur GPS di R"
-description: "Visualisasi dan pemetaan jalur menggunakan R "
+description: "Tutorial membaca file GPX dari Strava di R, lalu memetakan jalur dan profil elevasinya dengan leaflet"
 author:
   - name: Ryan Avriandy
 date: "2023-10-20"
@@ -217,3 +217,8 @@ mapshot(map, file = "~/Rplot.png")
 # Penutup
 
 Contoh diatas merupakan salah satu hal yang bisa dilakukan oleh R dengan data GPX. Kedepannya mungkin saya akan berbagi cara bagaimana meganimasikan rute tersebut.
+
+## Baca juga
+
+- [Menganimasikan Rute GPX di R](../../../../2026/11/01/animasi-gpx/index.qmd)
+- [Menggunakan R dalam kajian ekologi](../../../../2023/09/12/R_in_ecology/index.qmd)

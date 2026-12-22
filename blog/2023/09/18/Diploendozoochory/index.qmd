@@ -1,6 +1,6 @@
 ---
 title: "Diploendozoochory"
-description: "Bagaimana tanaman menumpang di kotoran hewan"
+description: "Apa itu diploendozoochory: cara biji tumbuhan menyebar lewat kotoran hewan, bahkan lewat dua hewan sekaligus"
 author:
   - name: Ryan Avriandy
 date: "2023-09-18"
@@ -19,7 +19,7 @@ Ketika tanaman menghasilkan benih (Biji). Biji tersebut perlu menyebar jauh dari
 
 Ada beberapa mekanisme penyebaran biji, salah satunya yang paling umum adalah melalui bantuan udara, fenomena ini disebut dengan "**Anemochory**", seperti tumbuhan dandelion. Karena bobotnya yang ringan, biji yang tertiup angin ini bisa terbawa jauh dari tanaman induknya ketika ada angin kencang yang berhembus
 
-![Benih dandelion terhembus angin (\@marisa_martin)](dandelion.gif){fig-align="center"}
+![Benih dandelion terhembus angin (\@marisa_martin)](dandelion.gif){fig-align="center" fig-alt="Benih dandelion terbang tertiup angin"}
 
 ## *Kaboom!!*
 
@@ -27,7 +27,7 @@ Mekanisme lainnya adalah "**Ballochory**", dimana biji diletupkan dengan kuat me
 
 Namun, contoh yang cukup ekstrim dari mekanisme ini adalah tanaman *squirting cucumber* (*Ecballium elaterium*), dimana ketika buahnya matang, ia akan menyemburkan bijinya secara beruntun dan cepat seperti karakter [Gatling Pea](https://plantsvszombies.fandom.com/wiki/Gatling_Pea) di game [zombie vs plants](https://plantsvszombies.fandom.com/wiki/Main_Page).
 
-![Squiring cucumber (© Smithsonian channel)](sqcucumber.gif){fig-align="center"}
+![Squiring cucumber (© Smithsonian channel)](sqcucumber.gif){fig-align="center" fig-alt="Squirting cucumber menyemprotkan bijinya"}
 
 ## *The poop rider*
 
@@ -37,7 +37,7 @@ Mekanisme ini juga memainkan peran penting dalam keutuhan dan kesehatan ekosiste
 
 Dalam beberapa kasus, terkadang biji ini tidak hanya melalui satu sistem pencernaan melainkan **dua kali** sistem pencernaan. Peristiwa ini terjadi ketika hewan predator memakan hewan yang memakan buah yang mengandung biji. Kamu dapat membayangkan peristiwa ini seperti [boneka rusia](https://en.wikipedia.org/wiki/Matryoshka_doll). Mekanisme ini disebut dengan "**Diploendozoochory"**.
 
-![Ilustrasi matryoshka doll (\@cecymeade)](rusiandoll.gif){fig-align="center"}
+![Ilustrasi matryoshka doll (\@cecymeade)](rusiandoll.gif){fig-align="center" fig-alt="Ilustrasi boneka matryoshka yang bersarang satu di dalam yang lain"}
 
 # Diploendozoochory
 
@@ -57,3 +57,7 @@ Secara umum hasil kajian tersebut berkesimpulan bahwa
 -   Menumpang dalam saluran pencernaan hewan predator dapat membawa mereka ke jarak yang secara umum lebih jauh bahkan melintasi berbagai habitat. Tersebarnya biji-biji ini lebih jauh dari tanaman induk berarti biji-biji tersebut dibawa ke lingkungan dengan persaingan yang lebih sedikit dengan tanaman induk, kondisi cahaya yang lebih baik, serta peluang untuk mengkolonisasi habitat-habitat baru.
 
 Di Indonesia, peristiwa ini belum banyak dikaji, kucing-kucing besar seperti harimau (*Panthera tigris*) dan macan tutul (*Panthera pardus*) juga berpotensi dapat membantu penyebaran biji-bijian hutan dengan cara tersebut. Karena seperti yang diketahui mangsa utama kedua kucing besar tersebut adalah hewan herbivora yang memakan buah-buahan dan keduanya memiliki daerah jelajah yang sangat luas. Siapa tahu mungkin kamu akan menjadi salah satu pionir penelitian pada bidang ini di Indonesia?
+
+## Baca juga
+
+- [Lazarus spesies](../../../../2024/04/16/lazarusspecies/index.qmd)

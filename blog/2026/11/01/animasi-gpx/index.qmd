@@ -1,6 +1,6 @@
 ---
 title: "Menganimasikan Rute GPX di R"
-description: "Menghidupkan jalur trekking dengan {gganimate}"
+description: "Tutorial menganimasikan rute GPX dari Strava di R dengan gganimate, dari jalur di peta sampai profil elevasi"
 author:
   - name: Ryan Avriandy
 date: "2026-11-01"
@@ -136,3 +136,7 @@ anim_save("rute_paniisan.mp4", animation = p_rute,
 Dengan beberapa baris tambahan, garis diam di atas peta berubah menjadi cerita perjalanan yang bisa diputar ulang. Cara yang sama juga bisa dipakai untuk hal yang lebih "serius", misalnya menganimasikan pergerakan satwa dari data kalung GPS di [Movebank](https://www.movebank.org/cms/movebank-main), yang pernah saya singgung di tulisan tentang [mengakses data ekologi](../../../../2024/04/16/ecologydatainr/index.qmd).
 
 Coba gunakan data GPX dari aktivitas kamu sendiri, entah itu *trekking*, lari pagi, atau bersepeda keliling kota. Siapa tahu, animasi rute kamu jadi lebih menarik dibanding *Flyby* di Strava.
+
+## Baca juga
+
+- [Membaca Data Jalur GPS di R](../../../../2023/10/20/gpxdatainr/index.qmd)

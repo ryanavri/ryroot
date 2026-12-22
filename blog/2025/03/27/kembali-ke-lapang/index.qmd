@@ -1,9 +1,9 @@
 ---
 title: "Ketika Sepatu Bot Digantikan Keyboard"
-description: "Mengapa Ahli Ekologi Perlu Kembali ke Lapangan"
+description: "Mengapa penelitian ekologi makin jarang turun ke lapangan, dan kenapa ahli ekologi perlu kembali ke kerja lapangan"
 author:
   - name: Ryan Avriandy
-date: "2025-27-03"
+date: "2025-03-27"
 categories:
   - biodiversity
   - nature connection
@@ -32,7 +32,7 @@ Konsekuensinya lebih dari sekadar keterbatasan ilmiah. Ketika mahasiswa dan prak
 
 Yang lebih mengkhawatirkan, @soga2025 memperingatkan tentang efek umpan balik: semakin sedikit mahasiswa dan praktisi yang terpapar kerja lapangan, maka semakin sedikit mentor yang terlatih di lapangan, semakin sedikit program yang berinvestasi dalam pendidikan di alam, dan akhirnya semakin sedikit ahli ekologi yang mampu terlibat dalam konteks nyata tempat konservasi berlangsung.
 
-![Penyebab dan konsekuensi dari menurunnya penelitian dan pendidikan ekologi berbasis kerja lapangan. Sumber: [@soga2025]](loop.png){fig-align="center"}
+![Penyebab dan konsekuensi dari menurunnya penelitian dan pendidikan ekologi berbasis kerja lapangan. Sumber: [@soga2025]](loop.png){fig-align="center" fig-alt="Diagram siklus penyebab dan akibat menurunnya kerja lapangan dalam ekologi"}
 
 Kepunahan pengalaman bukan hanya tentang hilangnya pengetahuan. Ini tentang hilangnya hubungan manusia dengan lanskap, spesies, dan komunitas. Tanpa hubungan ini, pekerjaan kita berisiko menjadi terlepas dari kenyataan, terlalu teknokratis, dan kurang menggugah bagi masyarakat.
 
@@ -49,3 +49,8 @@ Ada juga dimensi keadilan yang perlu dipertimbangkan. Dengan dukungan yang tepat
 Ketika krisis iklim dan keanekaragaman hayati semakin parah, kita butuh semua alat yang kita miliki. Pemodelan, sensor, satelit, dan AI akan berperan penting dalam kemajuan ilmu ekologi. Tapi begitu juga dengan sepatu penuh lumpur, gigitan nyamuk, dan jam-jam panjang mengamati dan mendengarkan suara-suara satwa di alam. Karena pada akhirnya, ekologi adalah ilmu tentang hubungan manusia dengan alam sekitarnya.
 
 Jika kita ingin menginspirasi generasi berikutnya untuk peduli, melindungi, dan memulihkan alam, kita perlu membuat mereka jatuh cinta pada alam liar. Dan cinta dimulai dari pengalaman.
+
+## Baca juga
+
+- [Sains Warga](../../../../2024/12/03/sains-warga/index.qmd)
+- [Lazarus spesies](../../../../2024/04/16/lazarusspecies/index.qmd)

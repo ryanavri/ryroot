@@ -1,9 +1,10 @@
 ---
-pagetitle: "Ryroot"
+pagetitle: "Ryroot: ekologi satwa liar, konservasi, dan R untuk ekolog"
 description: "Ryroot: catatan ekologi satwa liar, konservasi, dan R untuk ekologi dari Bogor, kota hujan."
 about:
   template: jolla
   image: "images/Djawatan.jpg"
+  image-alt: "Pohon-pohon trembesi besar dengan cabang berlumut di hutan Djawatan"
   links:
     - icon: twitter
       text: Twitter
@@ -22,6 +23,10 @@ about:
 ::: {#about-block}
 :::
 
-# Welcome to our website!
+# Ekologi satwa liar, konservasi, dan R untuk ekolog
+
+Ryroot adalah catatan seorang ekolog satwa liar dari Bogor, kota hujan. Di sini kamu akan menemukan tulisan populer tentang ekologi, konservasi, dan keanekaragaman hayati Indonesia, serta tutorial R untuk ekolog, mulai dari [mengakses data ekologi publik](blog/2024/04/16/ecologydatainr/index.qmd) sampai [membaca data jalur GPS](blog/2023/10/20/gpxdatainr/index.qmd).
 
 Ryroot terinspirasi dari akar, yang merupakan tonggak yang kokoh, terpendam di tanah namun bermanfaat besar bagi kelangsungan hidup tumbuhan. Semoga ryroot dapat bermanfaat dan menginspirasi pembaca.
+
+Semua tulisan ada di halaman [Blog](blog/index.qmd).
