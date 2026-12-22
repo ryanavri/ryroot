@@ -2,11 +2,12 @@
 title: "Gallery"
 description: "Field trips, cycling and trekking videos from Indonesia."
 toc: false
+page-layout: full
 ---
 
 ::: {.grid .gallery-grid}
 
-::: {.g-col-12 .g-col-md-6 .gallery-card}
+::: {.g-col-12 .g-col-md-6 .g-col-xl-4 .gallery-card}
 {{< video https://www.youtube.com/embed/5_2gbNo92kc title="Sungai Penuh with Fauna & Flora" >}}
 
 ::: {.gallery-body}
@@ -20,7 +21,7 @@ Memories from a biodiversity data analysis workshop with the MHS-KS team and Fau
 :::
 :::
 
-::: {.g-col-12 .g-col-md-6 .gallery-card}
+::: {.g-col-12 .g-col-md-6 .g-col-xl-4 .gallery-card}
 {{< video https://www.youtube.com/embed/XDm9x4CcjwI?start=74 title="Mapay Kaluhur: cycling to Curug Nangka" >}}
 
 ::: {.gallery-body}
@@ -34,7 +35,7 @@ A 35 km ride with Bikelanders Indonesia through villages and forest to the Curug
 :::
 :::
 
-::: {.g-col-12 .g-col-md-6 .gallery-card}
+::: {.g-col-12 .g-col-md-6 .g-col-xl-4 .gallery-card}
 {{< video https://www.youtube.com/embed/WosdtRpf-0M title="Trekking Bukit Paniisan" >}}
 
 ::: {.gallery-body}
@@ -48,7 +49,7 @@ An 846 m hill close to Jakarta, popular with hikers and trail runners.
 :::
 :::
 
-::: {.g-col-12 .g-col-md-6 .gallery-card}
+::: {.g-col-12 .g-col-md-6 .g-col-xl-4 .gallery-card}
 {{< video https://www.youtube.com/embed/6SLz7ipog-s title="Trekking Gunung Kencana" >}}
 
 ::: {.gallery-body}
@@ -62,7 +63,7 @@ A good first mountain in West Java, including the famous Sambalado climb.
 :::
 :::
 
-::: {.g-col-12 .g-col-md-6 .gallery-card}
+::: {.g-col-12 .g-col-md-6 .g-col-xl-4 .gallery-card}
 {{< video https://www.youtube.com/embed/v9jLSJAmW_s title="Exploring Batanta and Salawati" >}}
 
 ::: {.gallery-body}

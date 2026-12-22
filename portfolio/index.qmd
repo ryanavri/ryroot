@@ -124,9 +124,37 @@ toc-depth: 2
 
 :::
 
-# Books
+# Books & guides
 
 ::: {.pub-list}
+
+::: {.pub}
+[2024]{.pub-year}
+
+::: {.pub-body}
+[Panduan inventarisasi aves]{.pub-title}
+
+[Tirtaningtyas, F.N., Martamenggala, A.I.S. & **Avriandy, R.**]{.pub-authors}
+
+[Direktorat Konservasi Keanekaragaman Hayati Spesies dan Genetik, Ditjen KSDAE–KLHK, Jakarta. ISBN 978-623-440-090-8]{.pub-venue}
+
+[PDF](Panduan%20Inventarisasi%20Aves%20-%20Dit.%20KSG.pdf){.pub-btn}
+:::
+:::
+
+::: {.pub}
+[2019]{.pub-year}
+
+::: {.pub-body}
+[Panduan identifikasi jenis satwa liar dilindungi: Mamalia]{.pub-title}
+
+[Tim Penyusun (incl. **Avriandy, R.**)]{.pub-authors}
+
+[Kementerian Lingkungan Hidup dan Kehutanan & Lembaga Ilmu Pengetahuan Indonesia, Jakarta]{.pub-venue}
+
+[PDF](PPMBukuPanduanIdentifikasiMamaliaDilindungi.pdf){.pub-btn}
+:::
+:::
 
 ::: {.pub}
 [2018]{.pub-year}

@@ -477,12 +477,26 @@ a.pub-btn {
     }
 
     .gallery-body {
-        padding: 0.9em 1.1em 1.1em;
-        font-size: 0.95em;
+        padding: 0.6em 0.9em 0.8em;
+        font-size: 0.88em;
+        line-height: 1.4;
 
         p {
-            margin-bottom: 0.3em;
+            margin-bottom: 0.15em;
         }
+
+        .project-tag {
+            margin-bottom: 0.25em;
+        }
+    }
+
+    .gallery-title {
+        font-size: 1.05em;
+        margin-bottom: 0.1em;
+    }
+
+    .gallery-meta {
+        margin-bottom: 0.25em;
     }
 }
 
@@ -491,9 +505,11 @@ a.pub-btn {
     row-gap: 1.5em;
 }
 
-// Let the gallery grid use the full body width on wide screens
-.page-columns .gallery-grid {
-    grid-column: body-content-start / body-content-end;
+// Gallery uses page-layout: full; keep it from stretching too wide
+.gallery-grid {
+    max-width: 1400px;
+    column-gap: 1.25em;
+    row-gap: 1.25em !important;
 }
 
 span.pub-btn-muted {
