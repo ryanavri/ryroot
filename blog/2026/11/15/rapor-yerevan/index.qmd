@@ -10,6 +10,7 @@ categories:
   - policy
   - conservation
   - nature finance
+summary-en: "The CBD's COP17 in Yerevan gave the world its mid-term report card for nature: behind on 22 of 23 global biodiversity targets. What was agreed, why the money is still missing, and what it means for Indonesia."
 ---
 
 <!-- Saran: tambahkan infografis 23 target KMGBF atau foto lanskap Armenia/Indonesia, lengkap dengan kredit © -->

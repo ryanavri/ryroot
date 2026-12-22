@@ -1,0 +1,310 @@
+diff --git a/blog/2023/09/12/R_in_ecology/index.qmd b/blog/2023/09/12/R_in_ecology/index.qmd
+index 7910d77..83b679e 100644
+--- a/blog/2023/09/12/R_in_ecology/index.qmd
++++ b/blog/2023/09/12/R_in_ecology/index.qmd
+@@ -1,6 +1,6 @@
+ ---
+ title: "Menggunakan R dalam kajian ekologi"
+-description: ""
++description: "Mengapa banyak ekolog memakai R untuk analisis data: kelebihan, kekurangan, dan perannya dalam penelitian ekologi yang transparan"
+ author:
+   - name: Ryan Avriandy
+ date: "2023-09-12"
+@@ -25,7 +25,7 @@ R merupakan salah satu bahasa pemrograman yang banyak dipakai oleh ekologi, kare
+ 
+ Penelitian yang dilakukan oleh @lai2019evaluating menunjukan bahwa sekitar 33% artikel ilmiah dalam jurnal-jurnal ekologi pada rentang tahun 2008 - 2017 secara eksplisit menggunakan R dalam analisisnya. Bahkan, dalam dua tahun terakhir, lebih dari 50% artikel ekologi menggunakan R. Banyak jurnal ekologi juga mengharuskan penulis untuk menyediakan *code* dalam publikasinya [@hampton2017skills; @nosek2015promoting; @mislan2016elevating].
+ 
+-![Persentase artikel ilmiah yang menggunakan R dalam 30 jurnal ekologi utama dari tahun 2008 hingga 2017 [@lai2019evaluating]](fig-0001.jpg)
++![Persentase artikel ilmiah yang menggunakan R dalam 30 jurnal ekologi utama dari tahun 2008 hingga 2017 [@lai2019evaluating]](fig-0001.jpg){fig-alt="Grafik persentase artikel di 30 jurnal ekologi yang memakai R, naik dari 2008 sampai 2017"}
+ 
+ Dengan menyediakan *code* dalam publikasi, data-data sensitif yang biasanya ada di dalam kajian ekologi dapat tetap terlindungi sementara proses analisisnya dapat dibagikan untuk menciptakan lingkungan akademik yang lebih transparan.
+ 
+@@ -35,7 +35,7 @@ R dalam ekologi digunakan mulai dari analisis komposisi spesies dan multivariat
+ 
+ Tantangan utama dalam mempelajari R adalah kurva pembelajarannya yang curam. Namun, banyak sumber belajar yang dapat membantu Anda memulai. Anda dapat memilih metode pembelajaran yang sesuai dengan preferensi Anda:
+ 
+-![Kurva pembelajaran, waktu yang dibutuhkan untuk mempelajari R (©[techvidan](https://techvidvan.com/tutorials/pros-and-cons-of-r/))](fig-0002.jpg)
++![Kurva pembelajaran, waktu yang dibutuhkan untuk mempelajari R (©[techvidan](https://techvidvan.com/tutorials/pros-and-cons-of-r/))](fig-0002.jpg){fig-alt="Grafik kurva pembelajaran R dibandingkan waktu belajar"}
+ 
+ Beruntungnya, diluar sana banyak material pembelajaran yang dapat digunakan untuk memulai dan dapat diakses dengan gratis. Sebagai permulaan, untuk mempelajari R dari awal, kalian dapat merujuk pada sumber-sumber berikut ini;
+ 
+@@ -68,3 +68,8 @@ Selain karena R merupakan program yang gratis, kelebihan lain yang ditawarkan ad
+ # Penutup
+ 
+ Penggunaan R dalam ekologi telah berkembang pesat dalam beberapa tahun terakhir karena transparansi, reproduksibilitas, dan kekuatan analisisnya. Meskipun ada kurva pembelajaran yang curam, manfaat jangka panjangnya dalam penelitian ekologi membuatnya menjadi alat yang berharga bagi praktisi ekologi
++
++## Baca juga
++
++- [Mengakses Data Ekologi](../../../../2024/04/16/ecologydatainr/index.qmd)
++- [Membaca Data Jalur GPS di R](../../../../2023/10/20/gpxdatainr/index.qmd)
+diff --git a/blog/2023/09/18/Diploendozoochory/index.qmd b/blog/2023/09/18/Diploendozoochory/index.qmd
+index c905d78..da95991 100644
+--- a/blog/2023/09/18/Diploendozoochory/index.qmd
++++ b/blog/2023/09/18/Diploendozoochory/index.qmd
+@@ -1,6 +1,6 @@
+ ---
+ title: "Diploendozoochory"
+-description: "Bagaimana tanaman menumpang di kotoran hewan"
++description: "Apa itu diploendozoochory: cara biji tumbuhan menyebar lewat kotoran hewan, bahkan lewat dua hewan sekaligus"
+ author:
+   - name: Ryan Avriandy
+ date: "2023-09-18"
+@@ -19,7 +19,7 @@ Ketika tanaman menghasilkan benih (Biji). Biji tersebut perlu menyebar jauh dari
+ 
+ Ada beberapa mekanisme penyebaran biji, salah satunya yang paling umum adalah melalui bantuan udara, fenomena ini disebut dengan "**Anemochory**", seperti tumbuhan dandelion. Karena bobotnya yang ringan, biji yang tertiup angin ini bisa terbawa jauh dari tanaman induknya ketika ada angin kencang yang berhembus
+ 
+-![Benih dandelion terhembus angin (\@marisa_martin)](dandelion.gif){fig-align="center"}
++![Benih dandelion terhembus angin (\@marisa_martin)](dandelion.gif){fig-align="center" fig-alt="Benih dandelion terbang tertiup angin"}
+ 
+ ## *Kaboom!!*
+ 
+@@ -27,7 +27,7 @@ Mekanisme lainnya adalah "**Ballochory**", dimana biji diletupkan dengan kuat me
+ 
+ Namun, contoh yang cukup ekstrim dari mekanisme ini adalah tanaman *squirting cucumber* (*Ecballium elaterium*), dimana ketika buahnya matang, ia akan menyemburkan bijinya secara beruntun dan cepat seperti karakter [Gatling Pea](https://plantsvszombies.fandom.com/wiki/Gatling_Pea) di game [zombie vs plants](https://plantsvszombies.fandom.com/wiki/Main_Page).
+ 
+-![Squiring cucumber (© Smithsonian channel)](sqcucumber.gif){fig-align="center"}
++![Squiring cucumber (© Smithsonian channel)](sqcucumber.gif){fig-align="center" fig-alt="Squirting cucumber menyemprotkan bijinya"}
+ 
+ ## *The poop rider*
+ 
+@@ -37,7 +37,7 @@ Mekanisme ini juga memainkan peran penting dalam keutuhan dan kesehatan ekosiste
+ 
+ Dalam beberapa kasus, terkadang biji ini tidak hanya melalui satu sistem pencernaan melainkan **dua kali** sistem pencernaan. Peristiwa ini terjadi ketika hewan predator memakan hewan yang memakan buah yang mengandung biji. Kamu dapat membayangkan peristiwa ini seperti [boneka rusia](https://en.wikipedia.org/wiki/Matryoshka_doll). Mekanisme ini disebut dengan "**Diploendozoochory"**.
+ 
+-![Ilustrasi matryoshka doll (\@cecymeade)](rusiandoll.gif){fig-align="center"}
++![Ilustrasi matryoshka doll (\@cecymeade)](rusiandoll.gif){fig-align="center" fig-alt="Ilustrasi boneka matryoshka yang bersarang satu di dalam yang lain"}
+ 
+ # Diploendozoochory
+ 
+@@ -57,3 +57,7 @@ Secara umum hasil kajian tersebut berkesimpulan bahwa
+ -   Menumpang dalam saluran pencernaan hewan predator dapat membawa mereka ke jarak yang secara umum lebih jauh bahkan melintasi berbagai habitat. Tersebarnya biji-biji ini lebih jauh dari tanaman induk berarti biji-biji tersebut dibawa ke lingkungan dengan persaingan yang lebih sedikit dengan tanaman induk, kondisi cahaya yang lebih baik, serta peluang untuk mengkolonisasi habitat-habitat baru.
+ 
+ Di Indonesia, peristiwa ini belum banyak dikaji, kucing-kucing besar seperti harimau (*Panthera tigris*) dan macan tutul (*Panthera pardus*) juga berpotensi dapat membantu penyebaran biji-bijian hutan dengan cara tersebut. Karena seperti yang diketahui mangsa utama kedua kucing besar tersebut adalah hewan herbivora yang memakan buah-buahan dan keduanya memiliki daerah jelajah yang sangat luas. Siapa tahu mungkin kamu akan menjadi salah satu pionir penelitian pada bidang ini di Indonesia?
++
++## Baca juga
++
++- [Lazarus spesies](../../../../2024/04/16/lazarusspecies/index.qmd)
+diff --git a/blog/2023/10/20/gpxdatainr/index.qmd b/blog/2023/10/20/gpxdatainr/index.qmd
+index ac344a0..23362f4 100644
+--- a/blog/2023/10/20/gpxdatainr/index.qmd
++++ b/blog/2023/10/20/gpxdatainr/index.qmd
+@@ -1,6 +1,6 @@
+ ---
+ title: "Membaca Data Jalur GPS di R"
+-description: "Visualisasi dan pemetaan jalur menggunakan R "
++description: "Tutorial membaca file GPX dari Strava di R, lalu memetakan jalur dan profil elevasinya dengan leaflet"
+ author:
+   - name: Ryan Avriandy
+ date: "2023-10-20"
+@@ -217,3 +217,8 @@ mapshot(map, file = "~/Rplot.png")
+ # Penutup
+ 
+ Contoh diatas merupakan salah satu hal yang bisa dilakukan oleh R dengan data GPX. Kedepannya mungkin saya akan berbagi cara bagaimana meganimasikan rute tersebut.
++
++## Baca juga
++
++- [Menganimasikan Rute GPX di R](../../../../2026/11/01/animasi-gpx/index.qmd)
++- [Menggunakan R dalam kajian ekologi](../../../../2023/09/12/R_in_ecology/index.qmd)
+diff --git a/blog/2024/04/16/ecologydatainr/index.qmd b/blog/2024/04/16/ecologydatainr/index.qmd
+index 27a6ea9..dd52e1b 100644
+--- a/blog/2024/04/16/ecologydatainr/index.qmd
++++ b/blog/2024/04/16/ecologydatainr/index.qmd
+@@ -1,6 +1,6 @@
+ ---
+ title: "Mengakses Data Ekologi"
+-description: "Bagaimana mengakses berbagai sumber data yang tersedia di publik"
++description: "Cara mengakses data ekologi publik dari GBIF, eBird, dan iNaturalist langsung di R, lengkap dengan contoh kode"
+ author:
+   - name: Ryan Avriandy
+ date: "2024-04-16"
+@@ -42,7 +42,7 @@ library(mapview)
+ library(sf)
+ ```
+ 
+-![Burung kuntul besar, 2 dewasa dan 1 anakan © Lip Kee](Ardea_alba_modesta.jpg){fig-align="center"}
++![Burung kuntul besar, 2 dewasa dan 1 anakan © Lip Kee](Ardea_alba_modesta.jpg){fig-align="center" fig-alt="Dua burung kuntul besar dewasa dan satu anakan di sarang"}
+ 
+ Dalam contoh fungsi dibawah ini, kita akan mengunduh data tentang burung kuntul besar (*Ardea alba*) di Indonesia. Data ini kita saring berdasarkan temuan langsung yang memiliki informasi koordinat. Kita membatasi pengunduhan hanya pada 300 temuan terbaru untuk mempersingkat waktu pengunduhan. Perlu dicatat, semakin banyak jumlah temuan yang kita batasi, proses pengunduhan akan semakin memakan waktu.
+ 
+@@ -156,3 +156,8 @@ Dalam konteks penggunaan data dari *platform* tersebut, penting untuk menghormat
+ Mengakses data ekologi melalui platform seperti GBIF memberikan peluang besar bagi para peneliti dan praktisi untuk memahami pola distribusi spesies, dampak perubahan lingkungan, dan berbagai aspek penting keanekaragaman hayati. Dengan memanfaatkan alat seperti paket `rgbif` dalam R, proses pengunduhan, analisis, hingga visualisasi data menjadi jauh lebih efisien dan terstruktur.
+ 
+ Namun, penting untuk diingat bahwa penggunaan data ini datang dengan tanggung jawab. Kutipan sumber data yang akurat tidak hanya menghormati kontribusi komunitas ilmiah dan individu yang berbagi data, tetapi juga mendorong kolaborasi yang lebih baik dalam upaya global untuk konservasi keanekaragaman hayati.
++
++## Baca juga
++
++- [Menggunakan R dalam kajian ekologi](../../../../2023/09/12/R_in_ecology/index.qmd)
++- [Sains Warga](../../../../2024/12/03/sains-warga/index.qmd)
+diff --git a/blog/2024/04/16/lazarusspecies/index.qmd b/blog/2024/04/16/lazarusspecies/index.qmd
+index 306e94d..4296d1a 100644
+--- a/blog/2024/04/16/lazarusspecies/index.qmd
++++ b/blog/2024/04/16/lazarusspecies/index.qmd
+@@ -1,6 +1,6 @@
+ ---
+ title: "Lazarus spesies"
+-description: "Spesies yang ditemukan kembali setelah dianggap punah"
++description: "Apa itu spesies Lazarus: satwa yang ditemukan kembali setelah dianggap punah, dan dilemanya bagi konservasi"
+ author:
+   - name: Ryan Avriandy
+ date: "2024-04-16"
+@@ -12,7 +12,7 @@ categories:
+   - zoology
+ ---
+ 
+-![Foto harimau jawa ©Andries Hoogerwerf](Panthera_tigris_sondaica_01.jpeg){fig-align="center"}
++![Foto harimau jawa ©Andries Hoogerwerf](Panthera_tigris_sondaica_01.jpeg){fig-align="center" fig-alt="Foto lama harimau jawa"}
+ 
+ Pada tanggal 21 Maret 2024, sebuah penelitian oleh [@wirdateti2024] yang diterbitkan di jurnal [Oryx](https://www.oryxthejournal.org/) menarik perhatian kembali terhadap kemungkinan keberadaan harimau Jawa, yang sebelumnya dinyatakan punah sejak tahun 2003 oleh [IUCN](https://www.iucnredlist.org/). Studi tersebut menganalisis DNA dari sampel rambut dari terduga harimau yang ditemukan di Cipendeuy, Jawa Barat pada tahun 2019, dan menunjukkan kemiripan genetik dengan spesimen museum harimau Jawa, yang memicu spekulasi tentang kemungkinan keberadaan mereka di alam liar.
+ 
+@@ -28,12 +28,17 @@ Pendekatan pertama menggunakan survei menyeluruh yang dilakukan di seluruh kisar
+ 
+ Kerumitan dalam menyatakan spesies sebagai punah merupakan bentuk kehati-hatian dari para peneliti untuk melindungi spesies lain yang terpengaruh. Sering kali, ketika spesies dinyatakan punah, perhatian atau perlindungan terhadap habitat mereka berhenti. Sebagai contoh, kisah tentang burung berkicau Cebu (*Dicaeum quadricolor*) di Pulau Cebu, Filipina, yang diperkirakan punah sekitar tahun 1906, mengilustrasikan hal ini.
+ 
+-![Ilustrasi *Dicaeum quadricolor* © Joseph Smit](Dicaeumquadricolor.jpeg){fig-align="center"}
++![Ilustrasi *Dicaeum quadricolor* © Joseph Smit](Dicaeumquadricolor.jpeg){fig-align="center" fig-alt="Ilustrasi burung cabai Dicaeum quadricolor"}
+ 
+ Para [ornitolog](https://www.vocabulary.com/dictionary/ornithologist) pada awal hingga pertengahan abad ke-20 tidak menemukan jejaknya dan menyimpulkan bahwa deforestasi telah mengurangi habitat yang tersedia untuk kelangsungan hidupnya. Kesimpulan prematur ini mengakibatkan tidak adanya perlindungan serius terhadap habitat di kawasan tersebut, sehingga penebangan terus merusak hutan yang tersisa. Pada 1990-an, ketika burung tersebut ditemukan kembali, habitatnya hanya tersisa sekitar 0,03% dari luas awal hutan. Meskipun burung tersebut telah ditemukan kembali, penilaian populasi pada tahun 2021 hanya menunjukkan sekitar 60 hingga 70 individu dan terus mengalami penurunan [@dicaeum2020].
+ 
+-![Kurva ancaman akumulasi (kiri) dan distribusi amfibi, burung, dan mamalia yang ditemukan kembali (kanan) [@scheffers2011].](pone.0022531.g002.png){fig-align="center"}
++![Kurva ancaman akumulasi (kiri) dan distribusi amfibi, burung, dan mamalia yang ditemukan kembali (kanan) [@scheffers2011].](pone.0022531.g002.png){fig-align="center" fig-alt="Grafik kurva ancaman dan jumlah amfibi, burung, dan mamalia yang ditemukan kembali"}
+ 
+ Pada faktanya, penemuan kembali spesies yang dianggap punah bukanlah hal yang mustahil, kajian yang dilakukan oleh @scheffers2011 bahkan menemukan lebih dari 300 spesies yang sebelumnya dianggap punah sejak rata-rata 60 tahun hingga 300 tahun sebelumnya, ditemukan kembali. Banyaknya spesies yang ditemukan kembali bahkan menunculkan istilah baru yaitu "Lazarus species", organisme yang ditemukan masih hidup setelah dianggap punah selama bertahun-tahun. Kajian tersebut menyoroti beberapa faktor yang berkontribusi pada penemuan kembali spesies yang sebelumnya dianggap punah. Faktor-faktor ini meliputi upaya survei dan konservasi yang meningkat, teknologi survei yang lebih baik, dan peningkatan fokus pada habitat di mana spesies ini kemungkinan besar ada.
+ 
+ Bagi praktisi konservasi, keberadaan spesies Lazarus seringkali merupakan dilema. Mempublikasikan temuan spesies ini dapat memicu dukungan publik untuk melindungi mereka, tetapi bisa juga memancing para pemburu liar. Oleh karena itu, terkadang langkah yang tepat adalah menyembunyikan penemuan tersebut dari publik sementara waktu, hingga sumber daya dan rencana konservasi yang memadai tersedia. Setelah persiapan tersebut matang, barulah melakukan publikasi lebih luas untuk mendapatkan dukungan konservasi yang lebih besar.
++
++## Baca juga
++
++- [Diploendozoochory](../../../../2023/09/18/Diploendozoochory/index.qmd)
++- [Ketika Sepatu Bot Digantikan Keyboard](../../../../2025/03/27/kembali-ke-lapang/index.qmd)
+diff --git a/blog/2024/12/03/sains-warga/index.qmd b/blog/2024/12/03/sains-warga/index.qmd
+index 0f88bf0..528fca8 100644
+--- a/blog/2024/12/03/sains-warga/index.qmd
++++ b/blog/2024/12/03/sains-warga/index.qmd
+@@ -1,6 +1,6 @@
+ ---
+ title: "Sains Warga"
+-description: "Gotong Royong Mengungkap Keanekaragaman Hayati"
++description: "Apa itu sains warga (citizen science) dan bagaimana pengamatan warga lewat GBIF dan iNaturalist membantu mendata keanekaragaman hayati"
+ author:
+   - name: Ryan Avriandy
+ date: "2024-12-03"
+@@ -16,7 +16,7 @@ bibliography: references.bib
+ 
+ Pada tahun 1880, seorang guru di Mississippi bernama **Wells Cooke** memulai langkah sederhana yang kemudian menjadi tonggak sejarah dalam penelitian keanekaragaman hayati. Ia mencatat pola migrasi burung di wilayahnya. Menyadari pentingnya data tersebut, Cooke mengajak pengamat burung amatir lainnya untuk berpartisipasi dalam mengumpulkan informasi serupa.
+ 
+-![Wells Woodbridge Cooke © Jessica Zelt et al](img14.jpg){fig-align="center"}
++![Wells Woodbridge Cooke © Jessica Zelt et al](img14.jpg){fig-align="center" fig-alt="Foto Wells Woodbridge Cooke, pelopor pencatatan migrasi burung oleh warga"}
+ 
+ Empat tahun kemudian, pada tahun 1884, **American Ornithologists’ Union** memberikan dukungan penuh terhadap inisiatif ini. Dukungan tersebut memungkinkan terbentuknya jaringan pengamat burung yang tersebar luas di seluruh Amerika Serikat dan Kanada. Para pengamat burung amatir mulai mencatat hasil observasi mereka, menciptakan kumpulan data yang sangat besar dan beragam. Selama 90 tahun berikutnya, hingga tahun 1970, lebih dari 3.000 relawan telah mengumpulkan sekitar 6 juta catatan observasi terkait 800 spesies burung, meliputi pola migrasi dan status populasi.
+ 
+@@ -50,7 +50,7 @@ Secara kolektif, data dan artikel ilmiah yang dihasilkan dari sains warga memung
+ 
+ Meskipun sains warga telah membuktikan potensinya dalam mendukung penelitian ekologi dan konservasi, inisiatif ini juga menghadapi berbagai tantangan. Salah satu tantangan utama adalah **ketimpangan taksonomi**.
+ 
+-![Total temuan per kelas taksonomi di basis data GBIF [@callaghan2020]](biaa131fig1.JPG){fig-align="center"}
++![Total temuan per kelas taksonomi di basis data GBIF [@callaghan2020]](biaa131fig1.JPG){fig-align="center" fig-alt="Grafik jumlah temuan per kelas taksonomi di GBIF"}
+ 
+ Secara umum, satwa invertebrata cenderung kurang terwakili dalam basis data keanekaragaman hayati, sedangkan dalam kelompok vertebrata, burung dan mamalia cenderung lebih terwakili [@troudet2017]. Beberapa alasan untuk ketimpangan taksonomi semacam ini cukup jelas, beberapa organisme lebih sulit untuk dipelajari dibandingkan yang lain karena sulit ditemukan atau diidentifikasi hingga sulitnya literatur mengenai satwa invertebrata.
+ 
+@@ -58,7 +58,7 @@ Salah satu cara potensial untuk meminimalkan bias taksonomi adalah dengan menera
+ 
+ Tantangan lain adalah **ketimpangan geografis**, di mana sebagian besar data sains warga berasal dari wilayah dengan infrastruktur teknologi yang lebih baik, sementara kawasan yang kaya akan keanekaragaman hayati, seperti Asia Tenggara dan Afrika, justru sering kurang terwakili. Hal ini menciptakan bias yang dapat menghambat pemahaman global tentang pola keanekaragaman hayati.
+ 
+-![Total temuan di GBIF per kapita, negara-negara eropa dan amerika utara memiliki rekaman yang jauh lebih banyak dibandingkan negara-negara afrika dan asia tenggara [@callaghan2020]](biaa131fig12.jpeg){fig-align="center"}
++![Total temuan di GBIF per kapita, negara-negara eropa dan amerika utara memiliki rekaman yang jauh lebih banyak dibandingkan negara-negara afrika dan asia tenggara [@callaghan2020]](biaa131fig12.jpeg){fig-align="center" fig-alt="Peta jumlah temuan GBIF per kapita di tiap negara"}
+ 
+ Banyak wilayah terpencil atau terisolasi di dunia yang jarang jarang dikunjungi oleh ilmuwan tradisional maupun peserta sains warga. Selain itu, banyak negara tidak memiliki sumber daya ekonomi yang memadai untuk mendukung lembaga penelitian ilmiah. Akibatnya, basis data ilmiah global sering kali memiliki kekurangan data yang parah di wilayah-wilayah tertentu. Namun, dengan menggabungkan sains warga dan sains profesional, daerah-daerah berkembang dan terpencil dapat memetakan keanekaragaman hayati mereka tanpa harus membangun institusi penelitian tradisional. Sains warga juga memberi peluang kepada masyarakat lokal untuk mendokumentasikan keanekaragaman hayati mereka, sekaligus memanfaatkan catatan dari penggemar keanekaragaman hayati yang sedang berlibur [@mieras2017]
+ 
+@@ -69,3 +69,8 @@ Ekowisata, terutama di wilayah terpencil, merupakan industri yang terus berkemba
+ Sains warga membuka peluang bagi setiap individu untuk berkontribusi dalam penelitian ilmiah, tanpa harus menjadi seorang ilmuwan. Dengan melibatkan diri dalam kegiatan ini, Anda tidak hanya membantu memperluas cakupan data ilmiah, tetapi juga menjadi bagian dari upaya global untuk melestarikan keanekaragaman hayati. Apakah Anda seorang pengamat burung, penggemar serangga, atau sekadar pecinta alam, kontribusi Anda, sekecil apa pun, dapat membantu menjawab pertanyaan besar tentang ekosistem kita.
+ 
+ Di Indonesia, terdapat banyak platform yang mendukung sains warga, seperti [Burungnesia](https://play.google.com/store/apps/details?id=com.sikebo.burungnesia.citizenScience2&hl=en), [Akar (Amati Sangkar)](https://play.google.com/store/apps/details?id=com.pasarnesia.app), [GO-ARK](http://perhimpunanherpetologi.com/go-ark/), [kupunesia](https://play.google.com/store/apps/details?id=org.kupunesia&hl=id), dan masih banyak lagi. Jadikan observasi dan dokumentasi Anda lebih bermakna dengan berkontribusi melalui salah satu platform tersebut. Bersama, kita dapat mengurangi kesenjangan data, memperkuat pemahaman tentang keanekaragaman hayati, dan mendorong aksi nyata untuk menghadapi tantangan lingkungan di masa depan.
++
++## Baca juga
++
++- [Mengakses Data Ekologi](../../../../2024/04/16/ecologydatainr/index.qmd)
++- [Ketika Sepatu Bot Digantikan Keyboard](../../../../2025/03/27/kembali-ke-lapang/index.qmd)
+diff --git a/blog/2025/03/27/kembali-ke-lapang/index.qmd b/blog/2025/03/27/kembali-ke-lapang/index.qmd
+index 5d3032b..c5a4dfc 100644
+--- a/blog/2025/03/27/kembali-ke-lapang/index.qmd
++++ b/blog/2025/03/27/kembali-ke-lapang/index.qmd
+@@ -1,9 +1,9 @@
+ ---
+ title: "Ketika Sepatu Bot Digantikan Keyboard"
+-description: "Mengapa Ahli Ekologi Perlu Kembali ke Lapangan"
++description: "Mengapa penelitian ekologi makin jarang turun ke lapangan, dan kenapa ahli ekologi perlu kembali ke kerja lapangan"
+ author:
+   - name: Ryan Avriandy
+-date: "2025-27-03"
++date: "2025-03-27"
+ categories:
+   - biodiversity
+   - nature connection
+@@ -32,7 +32,7 @@ Konsekuensinya lebih dari sekadar keterbatasan ilmiah. Ketika mahasiswa dan prak
+ 
+ Yang lebih mengkhawatirkan, @soga2025 memperingatkan tentang efek umpan balik: semakin sedikit mahasiswa dan praktisi yang terpapar kerja lapangan, maka semakin sedikit mentor yang terlatih di lapangan, semakin sedikit program yang berinvestasi dalam pendidikan di alam, dan akhirnya semakin sedikit ahli ekologi yang mampu terlibat dalam konteks nyata tempat konservasi berlangsung.
+ 
+-![Penyebab dan konsekuensi dari menurunnya penelitian dan pendidikan ekologi berbasis kerja lapangan. Sumber: [@soga2025]](loop.png){fig-align="center"}
++![Penyebab dan konsekuensi dari menurunnya penelitian dan pendidikan ekologi berbasis kerja lapangan. Sumber: [@soga2025]](loop.png){fig-align="center" fig-alt="Diagram siklus penyebab dan akibat menurunnya kerja lapangan dalam ekologi"}
+ 
+ Kepunahan pengalaman bukan hanya tentang hilangnya pengetahuan. Ini tentang hilangnya hubungan manusia dengan lanskap, spesies, dan komunitas. Tanpa hubungan ini, pekerjaan kita berisiko menjadi terlepas dari kenyataan, terlalu teknokratis, dan kurang menggugah bagi masyarakat.
+ 
+@@ -49,3 +49,8 @@ Ada juga dimensi keadilan yang perlu dipertimbangkan. Dengan dukungan yang tepat
+ Ketika krisis iklim dan keanekaragaman hayati semakin parah, kita butuh semua alat yang kita miliki. Pemodelan, sensor, satelit, dan AI akan berperan penting dalam kemajuan ilmu ekologi. Tapi begitu juga dengan sepatu penuh lumpur, gigitan nyamuk, dan jam-jam panjang mengamati dan mendengarkan suara-suara satwa di alam. Karena pada akhirnya, ekologi adalah ilmu tentang hubungan manusia dengan alam sekitarnya.
+ 
+ Jika kita ingin menginspirasi generasi berikutnya untuk peduli, melindungi, dan memulihkan alam, kita perlu membuat mereka jatuh cinta pada alam liar. Dan cinta dimulai dari pengalaman.
++
++## Baca juga
++
++- [Sains Warga](../../../../2024/12/03/sains-warga/index.qmd)
++- [Lazarus spesies](../../../../2024/04/16/lazarusspecies/index.qmd)
+diff --git a/blog/2026/11/01/animasi-gpx/index.qmd b/blog/2026/11/01/animasi-gpx/index.qmd
+index e4e9688..b7d2f9d 100644
+--- a/blog/2026/11/01/animasi-gpx/index.qmd
++++ b/blog/2026/11/01/animasi-gpx/index.qmd
+@@ -1,6 +1,6 @@
+ ---
+ title: "Menganimasikan Rute GPX di R"
+-description: "Menghidupkan jalur trekking dengan {gganimate}"
++description: "Tutorial menganimasikan rute GPX dari Strava di R dengan gganimate, dari jalur di peta sampai profil elevasi"
+ author:
+   - name: Ryan Avriandy
+ date: "2026-11-01"
+@@ -136,3 +136,7 @@ anim_save("rute_paniisan.mp4", animation = p_rute,
+ Dengan beberapa baris tambahan, garis diam di atas peta berubah menjadi cerita perjalanan yang bisa diputar ulang. Cara yang sama juga bisa dipakai untuk hal yang lebih "serius", misalnya menganimasikan pergerakan satwa dari data kalung GPS di [Movebank](https://www.movebank.org/cms/movebank-main), yang pernah saya singgung di tulisan tentang [mengakses data ekologi](../../../../2024/04/16/ecologydatainr/index.qmd).
+ 
+ Coba gunakan data GPX dari aktivitas kamu sendiri, entah itu *trekking*, lari pagi, atau bersepeda keliling kota. Siapa tahu, animasi rute kamu jadi lebih menarik dibanding *Flyby* di Strava.
++
++## Baca juga
++
++- [Membaca Data Jalur GPS di R](../../../../2023/10/20/gpxdatainr/index.qmd)
+diff --git a/index.qmd b/index.qmd
+index 65dcaa0..9e9e32f 100644
+--- a/index.qmd
++++ b/index.qmd
+@@ -1,9 +1,10 @@
+ ---
+-pagetitle: "Ryroot"
++pagetitle: "Ryroot: ekologi satwa liar, konservasi, dan R untuk ekolog"
+ description: "Ryroot: catatan ekologi satwa liar, konservasi, dan R untuk ekologi dari Bogor, kota hujan."
+ about:
+   template: jolla
+   image: "images/Djawatan.jpg"
++  image-alt: "Pohon-pohon trembesi besar dengan cabang berlumut di hutan Djawatan"
+   links:
+     - icon: twitter
+       text: Twitter
+@@ -22,6 +23,10 @@ about:
+ ::: {#about-block}
+ :::
+ 
+-# Welcome to our website!
++# Ekologi satwa liar, konservasi, dan R untuk ekolog
+ 
+-Ryroot terinspirasi dari akar, yang merupakan tonggak yang kokoh, terpendam di tanah namun bermanfaat besar bagi kelangsungan hidup tumbuhan. Semoga ryroot dapat bermanfaat dan menginspirasi pembaca.
+\ No newline at end of file
++Ryroot adalah catatan seorang ekolog satwa liar dari Bogor, kota hujan. Di sini kamu akan menemukan tulisan populer tentang ekologi, konservasi, dan keanekaragaman hayati Indonesia, serta tutorial R untuk ekolog, mulai dari [mengakses data ekologi publik](blog/2024/04/16/ecologydatainr/index.qmd) sampai [membaca data jalur GPS](blog/2023/10/20/gpxdatainr/index.qmd).
++
++Ryroot terinspirasi dari akar, yang merupakan tonggak yang kokoh, terpendam di tanah namun bermanfaat besar bagi kelangsungan hidup tumbuhan. Semoga ryroot dapat bermanfaat dan menginspirasi pembaca.
++
++Semua tulisan ada di halaman [Blog](blog/index.qmd).

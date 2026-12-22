@@ -10,6 +10,7 @@ categories:
   - data-viz
   - gganimate
   - strava
+summary-en: "A follow-up to my GPX tutorial: animate a Strava route in R with gganimate, replaying the track on a map and drawing a moving elevation profile, then save the result as a GIF."
 ---
 
 Di [tulisan sebelumnya](../../../../2023/10/20/gpxdatainr/index.qmd), saya menutup dengan kalimat "kedepannya mungkin saya akan berbagi cara bagaimana menganimasikan rute tersebut". Ternyata "kedepannya" itu butuh waktu tiga tahun. Tapi janji tetaplah janji, jadi kali ini kita akan melunasinya.

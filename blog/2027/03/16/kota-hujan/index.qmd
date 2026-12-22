@@ -10,6 +10,7 @@ categories:
   - biodiversity
   - conservation
   - natural history
+summary-en: "Bogor, the 'rain city', as a habitat: from the Botanic Gardens to the banks of the Ciliwung river and the trees along its streets. Who shares the city with us, and the challenges of keeping it a home for wildlife."
 ---
 
 <!-- Saran: tambahkan foto sendiri dari Kebun Raya Bogor atau sempadan Ciliwung di sini, lengkap dengan kredit © -->

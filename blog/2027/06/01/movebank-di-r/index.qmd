@@ -13,6 +13,7 @@ categories:
 # Kode belum dijalankan. Setelah dicoba dengan akun Movebank milikmu, hapus dua baris di bawah ini lalu render.
 execute:
   eval: false
+summary-en: "Ecological data series, part 4: download, clean and visualise animal tracking data from Movebank in R with the {move2} package, map movement paths, calculate speed and distance, and consider the ethics of sharing movement data."
 ---
 
 Di dua tulisan sebelumnya, kita bermain dengan data perjumpaan: di mana dan kapan suatu jenis ditemukan. Di bagian terakhir seri [mengakses data ekologi](../../../../2024/04/16/ecologydatainr/index.qmd) ini, kita akan beralih ke jenis data yang lebih "hidup": data pergerakan satwa.

@@ -11,6 +11,7 @@ categories:
   - policy
   - science
 bibliography: references.bib
+summary-en: "The new IPBES report on business and biodiversity finds that money flowing into activities that harm nature outweighs money spent protecting it by about 33 to 1. What the report says, why every business depends on nature, and what it means for Indonesia."
 ---
 
 <!-- Saran: tambahkan grafik perbandingan aliran dana US$7,3 triliun vs US$220 miliar, atau foto lanskap industri dan hutan, lengkap dengan kredit © -->

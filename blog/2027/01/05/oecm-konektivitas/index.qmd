@@ -11,6 +11,7 @@ categories:
   - landscape ecology
   - protected areas
 bibliography: references.bib
+summary-en: "Animals don't stop at the boundaries of protected areas. This post introduces OECMs (other effective area-based conservation measures) and how they can connect wildlife habitat across the farms, villages and forests outside national parks, with examples from Indonesia."
 ---
 
 <!-- Saran: tambahkan foto lanskap mosaik (hutan, kebun, desa) dari lapangan di sini, lengkap dengan kredit © -->

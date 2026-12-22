@@ -9,6 +9,7 @@ categories:
   - biodiversity 
   - natural history
   - wildlife biology
+summary-en: "Seeds need to travel away from their parent plant, and they do it by wind, by bursting open, or by riding through an animal's gut. This post explains diploendozoochory, when a seed is eaten by one animal, which is then eaten by a second, so the seed travels through two guts before it lands."
 ---
 
 # Penyebaran benih

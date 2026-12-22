@@ -10,6 +10,7 @@ categories:
   - nature finance
   - monitoring
   - biodiversity
+summary-en: "A biodiversity credit is only as strong as the data behind it. A look at the IAPB framework for measuring biodiversity credits, the problem of imperfect detection in field monitoring, and who should hold the data."
 ---
 
 <!-- Saran: tambahkan foto kamera intai/perekam suara terpasang di pohon, lengkap dengan kredit © -->

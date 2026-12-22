@@ -11,6 +11,7 @@ categories:
   - seed dispersal
   - wildlife biology
 bibliography: references.bib
+summary-en: "Hornbills are the farmers of the tropical forest, carrying large seeds far from their parent trees. How they plant forests, why losing them could change which trees grow, and why Indonesia, home to many hornbill species, has a special responsibility for them."
 ---
 
 <!-- Saran: tambahkan foto rangkong dari lapangan di sini, lengkap dengan kredit © -->

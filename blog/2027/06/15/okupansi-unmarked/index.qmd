@@ -14,6 +14,7 @@ bibliography: references.bib
 # Kode belum dijalankan. Setelah dicoba dan berhasil, hapus dua baris di bawah ini lalu render.
 execute:
   eval: false
+summary-en: "Biodiversity survey guide, part 3: not detecting an animal doesn't mean it isn't there. An introduction to occupancy models for imperfect detection with the {unmarked} package in R, from detection histories to models with covariates."
 ---
 
 <!-- Saran: tambahkan foto satwa samar di kamera intai (misalnya hanya ekor atau mata yang menyala), lengkap dengan kredit © -->

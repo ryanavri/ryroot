@@ -10,6 +10,7 @@ categories:
   - palm oil
   - policy
   - restoration
+summary-en: "RSPO's Remediation and Compensation Procedure (RaCP) asks palm oil companies to repay an 'old debt' for forest cleared without a High Conservation Value assessment. How the debt is calculated from satellite imagery, how it is repaid, its criticisms, and what changes in version 2."
 ---
 
 <!-- Saran: tambahkan foto area konservasi di dalam konsesi sawit, atau peta perubahan tutupan lahan (LUCA), lengkap dengan kredit © -->

@@ -14,6 +14,7 @@ bibliography: references.bib
 # Kode belum dijalankan. Setelah dicoba dan berhasil, hapus dua baris di bawah ini lalu render.
 execute:
   eval: false
+summary-en: "Biodiversity survey guide, part 1: was your survey long enough? Build species accumulation curves and estimate how many species you missed with the {iNEXT} package in R, then compare sites fairly."
 ---
 
 <!-- Saran: tambahkan foto tim survei burung di titik hitung, lengkap dengan kredit © -->

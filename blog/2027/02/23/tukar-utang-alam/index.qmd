@@ -10,6 +10,7 @@ categories:
   - conservation
   - marine
   - policy
+summary-en: "How debt-for-nature swaps work: a country's debt is reduced in exchange for funding conservation. From earlier swaps for forests in Sumatra and Kalimantan to the newest one for coral reefs in eastern Indonesia, with some critical notes."
 ---
 
 <!-- Saran: tambahkan foto terumbu karang Kepala Burung/Raja Ampat atau Laut Banda, lengkap dengan kredit © -->

@@ -13,6 +13,7 @@ categories:
 # Kode belum dijalankan. Setelah dicoba dengan data EBD milikmu sendiri, hapus dua baris di bawah ini lalu render.
 execute:
   eval: false
+summary-en: "Ecological data series, part 3: work with eBird birdwatching data in R using the {auk} package. Filter complete checklists, calculate monthly encounter frequency, map checklists, and learn the caveats of this data."
 ---
 
 Melanjutkan seri [mengakses data ekologi](../../../../2024/04/16/ecologydatainr/index.qmd), kali ini kita akan bermain dengan data dari para pengamat burung, yaitu [eBird](https://ebird.org/home), yang dikelola oleh [Cornell Lab of Ornithology](https://www.birds.cornell.edu/home/).

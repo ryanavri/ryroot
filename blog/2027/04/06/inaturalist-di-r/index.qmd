@@ -13,6 +13,7 @@ categories:
 # Kode belum dijalankan. Setelah dicoba dan berhasil, hapus dua baris di bawah ini lalu render.
 execute:
   eval: false
+summary-en: "Ecological data series, part 2: download and explore iNaturalist citizen-science observations in R with the {rinat} package. Map the records, see which species are observed most, track trends over the years, and handle obscured coordinates and licences."
 ---
 
 Di tulisan [Mengakses Data Ekologi](../../../../2024/04/16/ecologydatainr/index.qmd), saya berjanji akan mengulas beberapa sumber data ekologi satu per satu. Setelah GBIF, sekarang giliran [iNaturalist](https://www.inaturalist.org/), salah satu platform sains warga terbesar di dunia.

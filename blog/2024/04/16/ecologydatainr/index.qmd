@@ -9,6 +9,7 @@ categories:
   - ecology
   - r
   - tutorial
+summary-en: "Practising data analysis is easier with real data. This post introduces open sources of species occurrence data and shows, with code, how to download records from GBIF directly into R. Later posts in the series cover iNaturalist, eBird and Movebank."
 ---
 
 Di [blog](https://ryroot.netlify.app/blog/2023/09/12/R_in_ecology/) sebelumnya, saya telah membahas penggunaan R sebagai perangkat lunak analisis data oleh para praktisi ekologi. Ketika kita mempelajari R untuk analisis data, seringkali kita memerlukan data ekologi yang sudah siap pakai untuk melatih kemampuan analisis sebelum menggunakan data yang sebenernya dari hasil penelitian kita. Oleh karena itu, tulisan ini akan fokus pada sumber-sumber data ekologi yang umum digunakan dan bagaimana Anda bisa mengaksesnya.

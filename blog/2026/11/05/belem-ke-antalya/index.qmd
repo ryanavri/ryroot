@@ -10,6 +10,7 @@ categories:
   - policy
   - forest
   - nature finance
+summary-en: "A look back at COP30 in Belém, the 'Forest COP' in the Amazon, and what forests actually got from it, plus what to watch for at COP31 in Antalya, Türkiye, and why it matters for Indonesia."
 ---
 
 <!-- Saran: tambahkan foto hutan Amazon/Indonesia atau suasana COP, lengkap dengan kredit © -->

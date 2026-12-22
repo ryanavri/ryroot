@@ -10,6 +10,7 @@ categories:
   - forest
   - palm oil
   - supply chain
+summary-en: "After two delays, the EU Deforestation Regulation takes effect on 30 December 2026. What it requires for palm oil, coffee, cocoa and other commodities, how it may affect Indonesian smallholders, and how satellites are becoming the forest police."
 ---
 
 <!-- Saran: tambahkan foto kebun sawit/kopi rakyat berbatasan dengan hutan, lengkap dengan kredit © -->

@@ -10,6 +10,7 @@ categories:
   - extinction
   - wildlife research
   - zoology
+summary-en: "In 2024 a DNA study suggested the Javan tiger, declared extinct, might still survive, and it was quickly challenged. Using that debate, I explain how species are declared extinct, why more than 300 'extinct' species have been rediscovered (so-called Lazarus species), and the dilemma conservationists face about announcing a rediscovery."
 ---
 
 ![Foto harimau jawa ©Andries Hoogerwerf](Panthera_tigris_sondaica_01.jpeg){fig-align="center" fig-alt="Foto lama harimau jawa"}

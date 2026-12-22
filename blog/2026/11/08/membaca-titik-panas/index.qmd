@@ -11,6 +11,7 @@ categories:
   - remote sensing
   - wildlife
 bibliography: references.bib
+summary-en: "Notes on the October 2026 forest and land fires in Indonesia. A hotspot count is not a fire count: I explain what satellite hotspots really measure, why peat fires burn out of sight, what smoke does to wildlife, and how this data can be used better."
 ---
 
 <!-- Saran: tambahkan foto atau peta sebaran hotspot di sini, lengkap dengan kredit © -->

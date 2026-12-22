@@ -11,6 +11,7 @@ categories:
   - climate
   - primates
 bibliography: references.bib
+summary-en: "Four days of extreme rain from Cyclone Senyar triggered landslides in Batang Toru and killed an estimated 7% of the Tapanuli orangutan, the rarest great ape. What the disaster teaches us about climate change, extinction risk, and the threats that remain."
 ---
 
 <!-- Saran: tambahkan foto orangutan tapanuli (Pongo tapanuliensis) atau citra satelit bekas longsor di Batang Toru, lengkap dengan kredit © -->

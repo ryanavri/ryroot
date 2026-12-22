@@ -11,6 +11,7 @@ categories:
   - conservation
   - mangrove
 bibliography: references.bib
+summary-en: "Mangroves store huge amounts of 'blue carbon' in their muddy soils, and Indonesia holds more of it than almost any other country. Why mangroves matter so much for the climate, and why planting seedlings is not the same as restoring a mangrove forest."
 ---
 
 <!-- Saran: tambahkan foto mangrove dari lapangan di sini, lengkap dengan kredit © -->

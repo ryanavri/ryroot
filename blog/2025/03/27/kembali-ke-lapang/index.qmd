@@ -10,6 +10,7 @@ categories:
   - conservation
   - ecology
 bibliography: references.bib
+summary-en: "Ecology is drifting from muddy boots to keyboards: more and more studies rely on remote data and models instead of fieldwork. I look at what is quietly lost when ecologists stop spending time in nature, and why we need to go back to the field."
 ---
 
 ## Ketika Ahli Ekologi Tak Lagi Menyatu dengan Alam

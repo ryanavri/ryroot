@@ -10,6 +10,7 @@ categories:
   - nature finance
   - policy
   - genetics
+summary-en: "Genetic sequences from our forests can be downloaded free and turned into products worth billions. The Cali Fund was set up so that companies using this digital sequence information (DSI) pay back to nature. What it is, how it works, and why its first contribution was only about US$10,000."
 ---
 
 <!-- Saran: tambahkan ilustrasi untai DNA dengan latar hutan, atau foto pengambilan sampel jaringan di lapangan, lengkap dengan kredit © -->

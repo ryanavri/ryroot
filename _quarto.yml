@@ -39,7 +39,7 @@ website:
         href: "index.qmd"
       - text: "Blog"
         file: blog/index.qmd
-      - text: "Portfolios"
+      - text: "Portfolio"
         href: portfolio/index.qmd  
       - text: "Gallery"
         href: gallery/index.qmd          

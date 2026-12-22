@@ -1,31 +1,172 @@
 ---
 title: "Portfolio"
+description: "Publications, teaching and workshop materials by Ryan Avriandy and Alya F. Purbahapsari."
+toc-depth: 2
 ---
+
+[Names in **bold** are ours. Full list on [{{< fa brands orcid >}} ORCID](https://orcid.org/0000-0001-9140-2037){.orcid-link}.]{.portfolio-intro}
 
 # Journal articles
 
-## 2023
+::: {.pub-list}
 
-Spencer, K.L., Deere, N.J., Aini, M., **Avriandy, R**., Campbell-Smith, G., Cheyne, S.M., Gaveau, D.L., Humle, T., Hutabarat, J., Loken, B. and Macdonald, D.W., (2023). Implications of large-scale infrastructure development for biodiversity in Indonesian Borneo. Science of the Total Environment, 866, p.161075. <a href='1-s2.0-S0048969722081785-main.pdf'>\[PDF\]</a>
+::: {.pub}
+[2026]{.pub-year}
 
-## 2022
+::: {.pub-body}
+[Habitat connectivity shapes biodiversity outcomes in Indonesia's community-managed forests]{.pub-title}
 
-**Purbahapsari, A. F**., & Batoarung, I. B. (2022). Geospatial Artificial Intelligence for Early Detection of Forest and Land Fires. KnE Social Sciences, 7(9), 312--327. https://doi.org/10.18502/kss.v7i9.10947.<a href='Icogpass_20220520.pdf'>\[PDF\]</a>
+[Hughes, L.J., Deere, N.J., Radinal, R., Primadona, E., Roddini, M., Massie, M., Seaman, D.J.I., Hutabarat, J., Budiharta, S., **Avriandy, R.**, Kiswayadi, D. & Struebig, M.J.]{.pub-authors}
 
-Sibarani, M.C., Albert, W.R., Ario, A., Ariyanto, T., **Avriandy, R**., Dinata, Y., Kharis, T., Kiswayadi, D., Nopandry, B., Novarino, W. and Radinal, 2022. Sumatra-wide assessment of spatiotemporal niche partitioning among small carnivore species. Mammalian Biology, 102(5-6), pp.2019-2032.<a href='s42991-022-00315-6.pdf'>\[PDF\]</a>
+[*Journal of Applied Ecology*, 63(8), e70518]{.pub-venue}
 
-## 2020
+[DOI](https://doi.org/10.1111/1365-2664.70518){.pub-btn}
+:::
+:::
 
-**Avriandy, R**., Pinondang, I. M., Rostro-García, S., Kamler, J. F., Gunaryadi, D., Kholiq, N., & Indarto, K. (2020). Small carnivore records from Meru Betiri National Park, East Java. Small Carnivore Conservation, 58, e58002. <a href='SCC2020-JavanSmCarnivores.pdf'>\[PDF\]</a>
+::: {.pub}
+[2026]{.pub-year}
 
-## 2015
+::: {.pub-body}
+[Conserving omnidirectional landscape connectivity under projected land-use change in Borneo]{.pub-title}
 
-**Purbahapsari, A. F**., Hernowo, J.B. and Prasetyo, L.B., (2015). Kesesuaian Habitat Elang Ular Bido (Spilornis cheela LATHAM, 1790) di Koridor Halimun Salak. Jurnal Penelitian Hutan Dan Konservasi Alam, 1790, pp.151-163. <a href='1363-3234-2-PB.pdf'>\[PDF\]</a>
+[Spencer, K.L., Deere, N.J., Seaman, D.J.I., Aini, M., Anirudh, N.B., **Avriandy, R.**, Campbell-Smith, G., Cheyne, S.M., Fredriksson, G., Huda, R. & Struebig, M.J.]{.pub-authors}
 
-------------------------------------------------------------------------
+[*Biological Conservation*, 320, 111902]{.pub-venue}
+
+[DOI](https://doi.org/10.1016/j.biocon.2026.111902){.pub-btn}
+:::
+:::
+
+::: {.pub}
+[2024]{.pub-year}
+
+::: {.pub-body}
+[Leopards on the edge: Assessing population status, habitat use, and threats in Southeast Asia]{.pub-title}
+
+[Rostro-García, S., Kamler, J.F., Sollmann, R., Balme, G., Sukmasuang, R., Godfrey, A., **Avriandy, R.**, Gunaryadi, D., Kholiq, N., Pinondang, I. & Macdonald, D.W.]{.pub-authors}
+
+[*Biological Conservation*, 299, 110810]{.pub-venue}
+
+[DOI](https://doi.org/10.1016/j.biocon.2024.110810){.pub-btn}
+:::
+:::
+
+::: {.pub}
+[2023]{.pub-year}
+
+::: {.pub-body}
+[Implications of large-scale infrastructure development for biodiversity in Indonesian Borneo]{.pub-title}
+
+[Spencer, K.L., Deere, N.J., Aini, M., **Avriandy, R.**, Campbell-Smith, G., Cheyne, S.M., Gaveau, D.L., Humle, T., Hutabarat, J., Loken, B. & Macdonald, D.W.]{.pub-authors}
+
+[*Science of the Total Environment*, 866, 161075]{.pub-venue}
+
+[DOI](https://doi.org/10.1016/j.scitotenv.2022.161075){.pub-btn} [PDF](1-s2.0-S0048969722081785-main.pdf){.pub-btn}
+:::
+:::
+
+::: {.pub}
+[2022]{.pub-year}
+
+::: {.pub-body}
+[Geospatial artificial intelligence for early detection of forest and land fires]{.pub-title}
+
+[**Purbahapsari, A.F.** & Batoarung, I.B.]{.pub-authors}
+
+[*KnE Social Sciences*, 7(9), 312–327]{.pub-venue}
+
+[DOI](https://doi.org/10.18502/kss.v7i9.10947){.pub-btn} [PDF](Icogpass_20220520.pdf){.pub-btn}
+:::
+:::
+
+::: {.pub}
+[2022]{.pub-year}
+
+::: {.pub-body}
+[Sumatra-wide assessment of spatiotemporal niche partitioning among small carnivore species]{.pub-title}
+
+[Sibarani, M.C., Albert, W.R., Ario, A., Ariyanto, T., **Avriandy, R.**, Dinata, Y., Kharis, T., Kiswayadi, D., Nopandry, B., Novarino, W., Radinal, et al.]{.pub-authors}
+
+[*Mammalian Biology*, 102(5–6), 2019–2032]{.pub-venue}
+
+[DOI](https://doi.org/10.1007/s42991-022-00315-6){.pub-btn} [PDF](s42991-022-00315-6.pdf){.pub-btn}
+:::
+:::
+
+::: {.pub}
+[2020]{.pub-year}
+
+::: {.pub-body}
+[Small carnivore records from Meru Betiri National Park, East Java]{.pub-title}
+
+[**Avriandy, R.**, Pinondang, I.M., Rostro-García, S., Kamler, J.F., Gunaryadi, D., Kholiq, N. & Indarto, K.]{.pub-authors}
+
+[*Small Carnivore Conservation*, 58, e58002]{.pub-venue}
+
+[PDF](SCC2020-JavanSmCarnivores.pdf){.pub-btn}
+:::
+:::
+
+::: {.pub}
+[2015]{.pub-year}
+
+::: {.pub-body}
+[Kesesuaian habitat elang ular bido (*Spilornis cheela* Latham, 1790) di Koridor Halimun Salak]{.pub-title}
+
+[**Purbahapsari, A.F.**, Hernowo, J.B. & Prasetyo, L.B.]{.pub-authors}
+
+[*Jurnal Penelitian Hutan dan Konservasi Alam*, 12(2), 151–163]{.pub-venue}
+
+[DOI](https://doi.org/10.20886/jphka.2015.12.2.151-163){.pub-btn} [PDF](1363-3234-2-PB.pdf){.pub-btn}
+:::
+:::
+
+:::
 
 # Books
 
-## 2018
+::: {.pub-list}
 
-Pinondang, I.M.R., Ariyanto, T., Lubis, M.I, Kheng, V., Surahmat, F., Suryometaram, S., Widodo, F.A., **Avriandy, R**. (2018). Protokol Survei Okupansi Harimau Sumatera, Direktorat Konservasi Keanekaragaman Hayati, DITJEN KSDAE-KLHK. Jakarta. <a href='BukuProtokolSurveiOkupansi_V13_TTD.pdf'>\[PDF\]</a>
+::: {.pub}
+[2018]{.pub-year}
+
+::: {.pub-body}
+[Protokol survei okupansi harimau sumatera]{.pub-title}
+
+[Pinondang, I.M.R., Ariyanto, T., Lubis, M.I., Kheng, V., Surahmat, F., Suryometaram, S., Widodo, F.A. & **Avriandy, R.**]{.pub-authors}
+
+[Direktorat Konservasi Keanekaragaman Hayati, Ditjen KSDAE–KLHK, Jakarta]{.pub-venue}
+
+[PDF](BukuProtokolSurveiOkupansi_V13_TTD.pdf){.pub-btn}
+:::
+:::
+
+:::
+
+# Teaching & workshops
+
+::: {.grid .project-grid}
+
+::: {.g-col-12 .g-col-md-6 .project-card}
+[Lokakarya · 2026]{.project-tag}
+
+[Estimasi kepadatan gajah dengan Random Encounter Model (REM)]{.project-title}
+
+Workshop slides on estimating Sumatran elephant density from camera traps with REM: assumptions, field data checks and analysis in R. Taman Nasional Kerinci Seblat, September 2026.
+
+[Open slides](https://ryanavri-rem-elephant.share.connect.posit.cloud/){.pub-btn}
+:::
+
+::: {.g-col-12 .g-col-md-6 .project-card}
+[Kelas · 2024]{.project-tag}
+
+[Kelas Konservasi #15: Mengelola foto dan video hasil camera trap]{.project-title}
+
+A class on handling the thousands of photos and videos a camera trap survey produces, using Sumatran tiger surveys as the example, before the data goes into analysis.
+
+<!-- TODO: put the course page link back when it is live again (old link https://ryanavri.quarto.pub/kelas-konservasi-fhk15/ has expired) -->
+[Watch recording](https://www.youtube.com/watch?v=kMySaFo_V1M){.pub-btn} [Course page (coming soon)]{.pub-btn .pub-btn-muted}
+:::
+
+:::

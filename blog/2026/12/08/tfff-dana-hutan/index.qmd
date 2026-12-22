@@ -10,6 +10,7 @@ categories:
   - forest
   - policy
   - climate
+summary-en: "The Tropical Forest Forever Facility pays tropical countries to keep their forests standing. How the fund works as an investment instead of a grant, its conditions, Indonesia's role as both recipient and US$1 billion contributor, and some critical notes."
 ---
 
 <!-- Saran: tambahkan foto tajuk hutan dataran rendah dari drone, atau diagram alur dana TFFF, lengkap dengan kredit © -->

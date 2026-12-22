@@ -1,43 +1,79 @@
 ---
 title: "Gallery"
+description: "Field trips, cycling and trekking videos from Indonesia."
+toc: false
 ---
 
-# Vlogs
+::: {.grid .gallery-grid}
 
-## Sungai Penuh
+::: {.g-col-12 .g-col-md-6 .gallery-card}
+{{< video https://www.youtube.com/embed/5_2gbNo92kc title="Sungai Penuh with Fauna & Flora" >}}
 
-{{< video https://www.youtube.com/watch?v=5_2gbNo92kc
-    title='Sungai Penuh with Fauna & Flora' 
->}}
+::: {.gallery-body}
+[Vlog]{.project-tag}
 
-------------------------------------------------------------------------
+[Sungai Penuh with Fauna & Flora]{.gallery-title}
 
-# Cycling
+[Sungai Penuh, Jambi · 2023]{.gallery-meta}
 
-## Mapay Kaluhur
+Memories from a biodiversity data analysis workshop with the MHS-KS team and Fauna & Flora.
+:::
+:::
 
-{{< video https://www.youtube.com/watch?v=XDm9x4CcjwI&t=74s
-    title='Cycling to Curug Nangka' 
->}}
+::: {.g-col-12 .g-col-md-6 .gallery-card}
+{{< video https://www.youtube.com/embed/XDm9x4CcjwI?start=74 title="Mapay Kaluhur: cycling to Curug Nangka" >}}
 
-------------------------------------------------------------------------
+::: {.gallery-body}
+[Cycling]{.project-tag}
 
-# Trekking
+[Mapay Kaluhur]{.gallery-title}
 
-## Bukit Paniisan
+[Curug Nangka, Bogor · 2023]{.gallery-meta}
 
-{{< video https://www.youtube.com/watch?v=WosdtRpf-0M
-    title='Trekking Bukit Paniisan' 
->}}
+A 35 km ride with Bikelanders Indonesia through villages and forest to the Curug Nangka waterfall.
+:::
+:::
 
-## Gunung Kencana
+::: {.g-col-12 .g-col-md-6 .gallery-card}
+{{< video https://www.youtube.com/embed/WosdtRpf-0M title="Trekking Bukit Paniisan" >}}
 
-{{< video https://www.youtube.com/watch?v=6SLz7ipog-s
-    title='Trekking Gunung Kencana' 
->}}
+::: {.gallery-body}
+[Trekking]{.project-tag}
 
-## Trekking Batanta & Salawati
+[Bukit Paniisan]{.gallery-title}
 
-{{< video https://www.youtube.com/watch?v=v9jLSJAmW_s
-    title='Ekplorasi Batanta & Salawati' 
->}}
+[Sentul, Bogor · 2023]{.gallery-meta}
+
+An 846 m hill close to Jakarta, popular with hikers and trail runners.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6 .gallery-card}
+{{< video https://www.youtube.com/embed/6SLz7ipog-s title="Trekking Gunung Kencana" >}}
+
+::: {.gallery-body}
+[Trekking]{.project-tag}
+
+[Gunung Kencana]{.gallery-title}
+
+[Puncak, Bogor · 2023]{.gallery-meta}
+
+A good first mountain in West Java, including the famous Sambalado climb.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6 .gallery-card}
+{{< video https://www.youtube.com/embed/v9jLSJAmW_s title="Exploring Batanta and Salawati" >}}
+
+::: {.gallery-body}
+[Trekking]{.project-tag}
+
+[Batanta & Salawati]{.gallery-title}
+
+[Raja Ampat, Papua Barat Daya · 2018]{.gallery-meta}
+
+Tracking the mountains of Batanta and Salawati islands.
+:::
+:::
+
+:::

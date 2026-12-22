@@ -14,6 +14,7 @@ bibliography: references.bib
 # Kode belum dijalankan. Setelah dicoba dan berhasil, hapus dua baris di bawah ini lalu render.
 execute:
   eval: false
+summary-en: "Biodiversity survey guide, part 2: turn tens of thousands of camera trap photos into one clean table with {camtrapR} in R. Read image metadata, define independent events, calculate survey effort and the relative abundance index (RAI)."
 ---
 
 <!-- Saran: tambahkan foto hasil kamera intai (misalnya kucing kuwuk atau kancil) dari survei, lengkap dengan kredit © -->

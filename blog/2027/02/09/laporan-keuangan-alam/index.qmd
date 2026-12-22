@@ -10,6 +10,7 @@ categories:
   - policy
   - business
   - biodiversity
+summary-en: "Nature is starting to appear in company financial reports. The ISSB is preparing guidance on disclosing nature-related risks: what it is, why ecologists should care and contribute, and how to spot greenwashing."
 ---
 
 <!-- Saran: tambahkan ilustrasi laporan tahunan perusahaan dengan latar hutan/sungai, lengkap dengan kredit © -->

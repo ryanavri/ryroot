@@ -10,6 +10,7 @@ categories:
   - leaflet
   - data-viz
   - strava
+summary-en: "A hands-on R tutorial: read a GPX track exported from Strava, plot its elevation and pace, and map the route on an interactive leaflet map."
 ---
 
 Banyak orang saat ini menggunakan Strava untuk berbagi pencapaian mereka ketika melakukan aktivitas olahraga. Dengan Strava, kamu dapat dengan mudah memantau dan berbagi rute saat *hiking*, berlari, bersepeda, berkuda hingga mengemudi. Selain itu, kamu bisa melihat rincian seperti jarak, waktu, dan kecepatan rata-rata. Yang lebih menarik, Strava memungkinkan kamu berinteraksi dengan komunitas olahraga, sehingga kamu dapat memotivasi teman-teman atau mengikuti pencapaian mereka.

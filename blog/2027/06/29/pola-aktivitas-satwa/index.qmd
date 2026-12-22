@@ -14,6 +14,7 @@ bibliography: references.bib
 # Kode belum dijalankan. Setelah dicoba dan berhasil, hapus dua baris di bawah ini lalu render.
 execute:
   eval: false
+summary-en: "Biodiversity survey guide, part 4: who is awake in the forest, and when? Estimate daily activity patterns from camera trap times and measure the overlap between species with the {activity} and {overlap} packages in R."
 ---
 
 <!-- Saran: tambahkan dua foto kamera intai, satu siang dan satu malam (inframerah), lengkap dengan kredit © -->

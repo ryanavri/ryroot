@@ -23,3 +23,7 @@ execute:
   echo: true
   message: true
   warning: true
+
+# English summary box (set summary-en in a post's front matter)
+filters:
+  - ../html/summary-en.lua

@@ -10,6 +10,7 @@ categories:
   - urban ecology
   - biodiversity
   - birdwatching
+summary-en: "You don't need a rainforest to do citizen science. Simple ways for city residents to record the biodiversity around their homes, and tips for making those observations useful as scientific data."
 ---
 
 <!-- Saran: tambahkan foto pengamatan di sekitar rumah atau tangkapan layar aplikasi di sini, lengkap dengan kredit © -->

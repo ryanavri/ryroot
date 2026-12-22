@@ -10,6 +10,7 @@ categories:
   - conservation
   - nature finance
   - policy
+summary-en: "Biodiversity credits are the new sibling of carbon credits. Starting from discussions at COP17, I explain how they are meant to work, why they should be a contribution to nature and not a licence to destroy it, and what Indonesia should watch out for."
 ---
 
 <!-- Saran: tambahkan foto atau ilustrasi di sini, lengkap dengan kredit © -->

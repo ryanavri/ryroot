@@ -11,6 +11,7 @@ categories:
   - conservation
   - nature connection
 bibliography: references.bib
+summary-en: "Cities are not ecological deserts. Birds, bats, dragonflies and plants live between the concrete. Why urban biodiversity matters for wildlife and for people, with a look at Indonesian cities."
 ---
 
 <!-- Saran: tambahkan foto satwa kota (burung, capung, kupu-kupu) dari sekitar rumah di sini, lengkap dengan kredit © -->

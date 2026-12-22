@@ -15,6 +15,7 @@ bibliography: references.bib
 # Kode belum dijalankan. Setelah dicoba dan berhasil, hapus dua baris di bawah ini lalu render.
 execute:
   eval: false
+summary-en: "Biodiversity survey guide, part 5: listen to the forest with passive acoustic recorders. Recorder settings, spectrograms and acoustic indices with the {seewave} and {soundecology} packages in R, and why indices need careful interpretation."
 ---
 
 <!-- Saran: tambahkan foto perekam (misalnya AudioMoth) terpasang di batang pohon, atau tangkapan layar spektrogram, lengkap dengan kredit © -->

@@ -11,6 +11,7 @@ categories:
   - nature connection
   - psychology
 bibliography: references.bib
+summary-en: "When did you last see fireflies? This post explains shifting baseline syndrome: each generation accepts a more degraded nature as normal, because it never saw what came before. Examples from around us, and ways to push back against this generational amnesia."
 ---
 
 <!-- Saran: tambahkan foto atau ilustrasi di sini, lengkap dengan kredit © -->

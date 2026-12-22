@@ -10,6 +10,7 @@ categories:
   - conservation
   - ecology
 bibliography: references.bib
+summary-en: "From Wells Cooke's bird-migration records in the 1880s to today's GBIF and iNaturalist, this post tells the story of citizen science: how observations by ordinary people became serious biodiversity data, and the challenges and potential it brings."
 ---
 
 # Awal Mula Konsep "Sains Warga"

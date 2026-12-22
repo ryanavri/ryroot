@@ -11,6 +11,7 @@ categories:
   - restoration
   - soil ecology
 bibliography: references.bib
+summary-en: "A restored ecosystem can look green above ground while life in the soil has not recovered. Drawing on new research and an example from Jambi, this post explains why below-ground biodiversity is often missed when we judge restoration."
 ---
 
 <!-- Saran: tambahkan foto sendiri di sini, misalnya serasah daun atau cacing tanah dari lapangan, lengkap dengan kredit © -->

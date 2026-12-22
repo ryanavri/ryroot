@@ -9,6 +9,7 @@ categories:
   - ecology
   - r
   - statistics
+summary-en: "Why so many ecologists analyse their data in R. I look at what R offers ecological research (free, reproducible and backed by a large community of packages), where it can be frustrating for beginners, and how to get started."
 ---
 
 # Mengapa menggunakan R?
